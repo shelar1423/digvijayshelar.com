@@ -39,6 +39,7 @@ function scan(text, baseUrl) {
   // absolute CDN urls (plain or JSON-escaped)
   const norm = text.replace(/\\\//g, "/").replace(/\\u002F/gi, "/");
   for (const m of norm.matchAll(/https:\/\/framerusercontent\.com\/[^"'`\s)<>,\\]+/g)) enqueue(m[0]);
+  for (const m of norm.matchAll(OFFLOAD)) enqueue(`${CDN}/assets/${m[1]}`);
   // relative module imports
   if (baseUrl) {
     for (const m of text.matchAll(/["'`](\.{1,2}\/[^"'`\s]+?\.(?:mjs|js|css|json|wasm))["'`]/g)) {
@@ -47,8 +48,12 @@ function scan(text, baseUrl) {
   }
 }
 
+// Framer's offloaded video CDN: .../<uuid>/<uuid>_<assetName> is the same file as framerusercontent.com/assets/<assetName>
+const OFFLOAD = /https:\/\/offload-assets\.framercoder\.com\/[0-9a-f-]+\/[0-9a-f-]+_([A-Za-z0-9_-]+\.[a-z0-9]+)/g;
+
 function rewrite(text) {
   return text
+    .replace(OFFLOAD, "/_cdn/assets/$1")
     .replaceAll("https://framerusercontent.com/", "/_cdn/")
     .replaceAll("https:\\/\\/framerusercontent.com\\/", "\\/_cdn\\/")
     .replaceAll("https://framerusercontent.com", "/_cdn");
