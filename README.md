@@ -1,14 +1,17 @@
 # digvijayshelar.com
 
-My portfolio, migrated off Framer hosting into a self-contained static site deployed on Vercel.
+My portfolio. It's a self-contained static site hosted on Vercel, with no dependency on Framer's servers.
 
 ## What's in here
 
-- `public/`: the complete site. There's one HTML file per page (24 pages plus `404.html`), and `public/_cdn/` holds every script, image, video and font the site uses. Nothing is loaded from Framer's servers.
-- `scripts/mirror.mjs`: rebuilds `public/` from the published Framer site.
+- `public/`: the complete site.
+  - One HTML file per page: `index.html` is `/`, `work.html` is `/work`, and so on (24 pages).
+  - `404.html`: the custom "page not found" page.
+  - `_cdn/`: every script, image, video and font the pages use.
+  - `_vendor/hero-icons/`: icons used by the icon component.
 - `vercel.json`: clean URLs (`/work` serves `work.html`) and long-lived caching for `/_cdn/`.
 
-The pages are Framer's own server-rendered output with its runtime, so every animation, hover, scroll effect, page transition and code component works the same as it did on Framer.
+Every push to `main` deploys to production automatically.
 
 ## Run locally
 
@@ -18,15 +21,12 @@ npm run dev
 
 Then open http://localhost:4321.
 
-## Updating the site
+## Editing
 
-**Option A: keep designing in Framer.** Publish in Framer, then run:
+- **Text:** each page's text is in its HTML file, and also in that page's script module in `public/_cdn/sites/…/`, which re-renders the page in the browser. When you change text, change it in both places.
+- **Images and videos:** replace the file in `public/_cdn/images/` or `public/_cdn/assets/` and keep the same file name.
+- **New pages or larger layout changes:** the pages are compiled output, so the cleanest route is rebuilding them as source components (for example, Next.js or Astro).
 
-```bash
-npm run mirror
-git add -A && git commit -m "Sync from Framer" && git push
-```
+## Notes
 
-Vercel deploys automatically on every push to `main`.
-
-**Option B: edit directly.** Change files in `public/` and push.
+- Some font links in the original pages contain stray `&#x27;` or `&quot;` characters and return 404. That bug was already on the Framer site; fixing those links is safe.

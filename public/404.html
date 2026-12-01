@@ -1,150 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <meta charset="utf-8" />
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover"
-  />
-  <title>Page Not Found | Framer</title>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Digvijay Shelar</title>
+  <meta name="robots" content="noindex">
+  <link href="/_cdn/images/3lrapNklbAVFuXD0cB4GKK7I.png" rel="icon">
+  <link rel="apple-touch-icon" href="/_cdn/images/TK2Gslbd5Kd9YB146zkpEZbTU.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    /* Mirrors FramerStudio's empty state styles, see static/static.go. */
-    @font-face {
-      font-display: swap;
-      font-family: "Inter Variable UI";
-      font-style: normal;
-      font-weight: 100 900;
-      src: url("https://app.framerstatic.com/InterVariable.latin-5EYCRJRY.woff2")
-        format("woff2");
-    }
+    @font-face { font-family: "Clash Display"; font-weight: 500; font-display: swap;
+      src: url("/_cdn/third-party-assets/fontshare/wf/2GQIT54GKQY3JRFTSHS4ARTRNRQISSAA/3CIP5EBHRRHE5FVQU3VFROPUERNDSTDF/JTSL5QESUXATU47LCPUNHZQBDDIWDOSW.woff2") format("woff2"); }
+    @font-face { font-family: "Clash Display"; font-weight: 600; font-display: swap;
+      src: url("/_cdn/third-party-assets/fontshare/wf/FPDAZ2S6SW4QMSRIIKNNGTPM6VIXYMKO/5HNPQ453FRLIQWV2FNOBUU3FKTDZQVSG/Z3MGHFHX6DCTLQ55LJYRJ5MDCZPMFZU6.woff2") format("woff2"); }
 
     :root {
-      --background: #fff;
-      --text: #666;
-      --text-title: #222;
-      --button-background: #f3f3f3;
-      --button-background-hover: #eee;
-      --button-text: #333;
-      --selection-background: rgba(0, 0, 0, 0.1);
-      --selection-text: #000;
+      --bg: #fcfcfc;
+      --ink: #121212;
+      --muted: rgba(18, 18, 18, .5);
+      --blue: #1c3fca;
+      --line: rgba(18, 18, 18, .08);
+      --display: "Clash Display", "Open Sans", system-ui, sans-serif;
+      --body: "Open Sans", system-ui, sans-serif;
     }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --background: #111;
-        --text: #999;
-        --text-title: #fff;
-        --button-background: #1f1f1f;
-        --button-background-hover: #262626;
-        --button-text: #fff;
-        --selection-background: rgba(255, 255, 255, 0.15);
-        --selection-text: #fff;
-        color-scheme: dark;
-      }
-    }
-
-    html {
-      height: 100%;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { min-height: 100%; }
     body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--body);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
       display: flex;
-      box-sizing: border-box;
-      padding: 24px;
-      min-height: 100%;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      margin: 0;
-      background-color: var(--background);
-      color: var(--text);
-      font-family:
-        "Inter Variable UI",
-        system-ui,
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Roboto,
-        Helvetica,
-        Arial,
-        sans-serif;
-      font-feature-settings:
-        "cv01" 1,
-        "cv05" 1,
-        "cv09" 1,
-        "cv11" 1;
     }
 
-    ::selection {
-      background-color: var(--selection-background);
-      color: var(--selection-text);
+    /* Header, same as the site */
+    header {
+      height: 64px;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 32px;
+      position: relative; z-index: 2;
     }
+    header img { height: 32px; width: auto; display: block; }
+    nav { display: flex; gap: 28px; align-items: center; }
+    nav a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; }
+    nav a:hover { color: var(--blue); }
+    nav a.resume { background: var(--ink); color: #fff; padding: 8px 18px; border-radius: 999px; }
+    nav a.resume:hover { color: #fff; opacity: .85; }
+
+    /* Hero, on the site's grid background */
+    main {
+      flex: 1;
+      position: relative;
+      display: flex; align-items: center;
+      padding: 64px 32px 96px;
+      overflow: hidden;
+    }
+    main::before {
+      content: ""; position: absolute; inset: 0;
+      background: url("/_cdn/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.png") center / cover no-repeat;
+      opacity: .9; z-index: 0;
+    }
+    .wrap { position: relative; z-index: 1; width: 100%; max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: center; }
+
+    .badge { display: inline-block; background: var(--blue); padding: 1px; margin-bottom: 28px; }
+    .badge span {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #fff; padding: 6px 14px 6px 11px;
+      color: var(--blue); font-size: 12.5px; font-weight: 600; letter-spacing: .01em; line-height: 1.3;
+    }
+    .badge span::before { content: ""; width: 6px; height: 6px; background: var(--blue); }
 
     h1 {
-      max-width: 200px;
-      margin: 15px 0 10px;
-      text-align: center;
-      text-wrap: balance;
-      color: var(--text-title);
-      font-size: 12px;
-      font-weight: 550;
-      line-height: 1;
+      font-family: var(--display); font-weight: 600; text-transform: uppercase;
+      font-size: clamp(40px, 6.2vw, 72px); line-height: 1.2; letter-spacing: .02em;
+      margin-bottom: 24px;
+    }
+    .lead { font-size: clamp(18px, 2vw, 24px); line-height: 1.5; font-weight: 500; color: var(--muted); max-width: 30ch; }
+    .shimmer {
+      background: linear-gradient(110deg, #563aa3 0%, #563aa3 22%, #8f3a97 35%, #4f5ab2 45%, #6f53b3 48%, #2e62a7 52%, #136b7d 63%, #563aa3 80%, #563aa3 100%);
+      background-size: 250% 100%;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: shimmer 6s linear infinite;
+    }
+    @keyframes shimmer { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 24px;
+      border-radius: 999px; font-size: 15px; font-weight: 600; text-decoration: none;
+      transition: transform .2s ease, opacity .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn.primary { background: var(--ink); color: #fff; }
+    .btn.secondary { background: #fff; color: var(--ink); border: 1px solid rgba(18,18,18,.15); }
+    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+
+    /* Right side: big 404 with the site's sparkle */
+    .art { position: relative; text-align: center; }
+    .num {
+      font-family: var(--display); font-weight: 600; line-height: .9;
+      font-size: clamp(110px, 17vw, 220px); letter-spacing: -.02em;
+      color: transparent; -webkit-text-stroke: 2px var(--ink);
+    }
+    .num b { color: var(--blue); -webkit-text-stroke: 0; font-weight: 600; }
+    .caption { font-family: var(--display); font-weight: 500; font-size: 22px; line-height: 1.2; margin-top: 16px; }
+    .spark { position: absolute; width: 40px; height: 40px; color: #c0392b; animation: float 4s ease-in-out infinite; }
+    .spark.one { top: -24px; right: 12%; }
+    .spark.two { bottom: 40px; left: 4%; width: 26px; height: 26px; color: var(--blue); animation-delay: -2s; }
+    @keyframes float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-10px) rotate(12deg); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .shimmer, .spark { animation: none; }
+      .btn { transition: none; }
     }
 
-    p {
-      max-width: 200px;
-      margin: 0;
-      font-size: 12px;
-      font-weight: 450;
-      letter-spacing: 0;
-      line-height: 1.4;
-      text-align: center;
-      text-wrap: balance;
-    }
-
-    a {
-      display: inline-flex;
-      height: 30px;
-      box-sizing: border-box;
-      padding: 0 10px;
-      margin-top: 15px;
-      background-color: var(--button-background);
-      border-radius: 8px;
-      color: var(--button-text);
-      font-size: 12px;
-      font-weight: 450;
-      letter-spacing: 0;
-      line-height: 1;
-      place-content: center;
-      place-items: center;
-      text-decoration: none;
-      transition: background-color 120ms ease;
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--text-title);
-      outline-offset: 2px;
-    }
-
-    a:hover {
-      background-color: var(--button-background-hover);
+    @media (max-width: 860px) {
+      header { padding: 0 16px; }
+      nav a:not(.resume) { display: none; }
+      main { padding: 40px 16px 64px; align-items: flex-start; }
+      .wrap { grid-template-columns: 1fr; gap: 32px; }
+      .art { order: -1; text-align: left; }
+      .spark.one { right: 8%; }
     }
   </style>
+</head>
+<body>
+  <header>
+    <a href="/" aria-label="Digvijay Shelar, home"><img src="/_cdn/images/a12jVgGhIrhjJ6PnwtYNAhY54.png" alt="DS" width="60" height="40"></a>
+    <nav aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/work">Work</a>
+      <a href="/playground">AI Playground</a>
+      <a class="resume" href="/work">See my work</a>
+    </nav>
+  </header>
 
-  <body>
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="14"
-      height="21"
-      fill="currentColor"
-      overflow="visible"
-      style="color: var(--text-title)"
-    >
-      <path d="M14 0v7H7L0 0ZM0 7h7l7 7H7v7l-7-7Z" />
-    </svg>
-    <h1>Page not found</h1>
-    <p>This page doesn’t exist or has moved.</p>
-    <a href="/">Back to home</a>
-  </body>
+  <main>
+    <div class="wrap">
+      <div>
+        <div class="badge"><span>Error 404 · Page not found</span></div>
+        <h1>Lost in the<br>multiverse?</h1>
+        <p class="lead">This page doesn't exist, or it has moved. Let's get you back to <span class="shimmer">designs with code</span>.</p>
+        <div class="actions">
+          <a class="btn primary" href="/">Back to home <span aria-hidden="true">→</span></a>
+          <a class="btn secondary" href="/work">Browse my work</a>
+        </div>
+      </div>
+
+      <div class="art" aria-hidden="true">
+        <svg class="spark one" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M8 6c6 6 18 6 24 0-6 6-6 22 0 28-6-6-18-6-24 0 6-6 6-22 0-28Z"/></svg>
+        <svg class="spark two" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M8 6c6 6 18 6 24 0-6 6-6 22 0 28-6-6-18-6-24 0 6-6 6-22 0-28Z"/></svg>
+        <div class="num">4<b>0</b>4</div>
+        <div class="caption">Even superheroes take<br>a wrong turn.</div>
+      </div>
+    </div>
+  </main>
+</body>
 </html>
