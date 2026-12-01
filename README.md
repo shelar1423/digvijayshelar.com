@@ -27,6 +27,3 @@ Then open http://localhost:4321.
 - **Images and videos:** replace the file in `public/_cdn/images/` or `public/_cdn/assets/` and keep the same file name.
 - **New pages or larger layout changes:** the pages are compiled output, so the cleanest route is rebuilding them as source components (for example, Next.js or Astro).
 
-## Notes
-
-- Some font links in the original pages contain stray `&#x27;` or `&quot;` characters and return 404. That bug was already on the Framer site; fixing those links is safe.
