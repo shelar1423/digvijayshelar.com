@@ -1,0 +1,8 @@
+{
+  "name": "digvijayshelar-com",
+  "private": true,
+  "scripts": {
+    "mirror": "node scripts/mirror.mjs",
+    "dev": "npx --yes serve@14.2.4 public -l 4321"
+  }
+}

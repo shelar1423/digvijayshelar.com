@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime.CNOWq4Kh.mjs";function t(e,t){return{description:`My UX design portfolio. Join me into my amazing world of UX`,favicon:`/_cdn/assets/3lrapNklbAVFuXD0cB4GKK7I.png`,robots:`max-image-preview:large`,socialImage:`/_cdn/assets/CfJqaeQESa1GDLSFvKAUAXV5Hx4.png`,title:`Digvijay Portfolio`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
+//# sourceMappingURL=shared-lib.8_Vgqsd7.mjs.map
