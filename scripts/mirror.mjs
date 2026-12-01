@@ -101,7 +101,10 @@ async function saveAsset(url) {
       }
     }
     // Disable Framer's on-page editor bar (only works on Framer hosting)
-    const out = rewrite(text).replace(/EditorBar:[A-Za-z_$][\w$]*===void 0\?/g, "EditorBar:!0?");
+    const out = rewrite(text)
+      .replace(/EditorBar:[A-Za-z_$][\w$]*===void 0\?/g, "EditorBar:!0?")
+      // Custom code that treats only http(s) URLs as absolute: our rewritten /_cdn/ paths are absolute too
+      .replaceAll("/^(https?:|data:)/", "/^(https?:|data:|\\/)/");
     await fs.writeFile(file, out);
   } else {
     await fs.writeFile(file, Buffer.from(await r.arrayBuffer()));
