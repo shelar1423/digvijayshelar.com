@@ -1,11 +1,17 @@
 :root {
+  --font-display: "Clash Display", "Open Sans", sans-serif;
+  --font-body: "Open Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --font-nav: "Manrope", system-ui, sans-serif;
+  --font-ui: "Sen", system-ui, sans-serif;
+
   --bg: #fcfcfc;
   --surface: #f6f6f6;
   --ink: #121212;
   --muted: rgba(18, 18, 18, 0.5);
+  --line: rgba(18, 18, 18, 0.1);
   --blue: #1c3fca;
-  --gutter: 80px;
-  --max: 1280px;
+  --grid-bg: url(/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.png);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -13,13 +19,9 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-body), system-ui, sans-serif;
+  font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
 }
 img, video { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
-
-@media (max-width: 809px) {
-  :root { --gutter: 16px; }
-}
