@@ -263,15 +263,15 @@ function WillowScene({
         const clipTop = new THREE.Plane(new THREE.Vector3(0, -1, 0), 0)
         const clipBottom = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0)
 
-        const intactMesh = new THREE.Mesh(
+        const intactMesh = new THREE.Mesh<THREE.BufferGeometry, THREE.MeshStandardMaterial>(
             new THREE.CylinderGeometry(0.15, 0.15, 3.5, 16),
             intactMat
         )
-        const topHalf = new THREE.Mesh(
+        const topHalf = new THREE.Mesh<THREE.BufferGeometry, THREE.MeshStandardMaterial>(
             new THREE.CylinderGeometry(0.15, 0.15, 1.75, 16),
             topMat
         )
-        const bottomHalf = new THREE.Mesh(
+        const bottomHalf = new THREE.Mesh<THREE.BufferGeometry, THREE.MeshStandardMaterial>(
             new THREE.CylinderGeometry(0.15, 0.15, 1.75, 16),
             botMat
         )
