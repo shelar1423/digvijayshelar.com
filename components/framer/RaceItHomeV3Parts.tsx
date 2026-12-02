@@ -26,7 +26,7 @@ export interface RaceItHomeCodedPageProps {
 }
 
 export const FU = "/media/images/"
-export const img = (id: string) => /^(https?:|data:)/.test(id) ? id : FU + id
+export const img = (id: string) => /^(https?:|data:|\/)/.test(id) ? id : FU + id
 
 // Cleaned pre-Blinkit camera stills, hosted on Framer to avoid third-party hosting.
 export const CLEAN_SHOTS = {

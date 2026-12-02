@@ -123,7 +123,7 @@ const css = `
 `
 
 function Styles(override?: string) {
-    return <style>{css}{override || ""}</style>
+    return <style>{css + (override || "")}</style>
 }
 
 /* helper: pick only fontFamily from a Framer font object */
