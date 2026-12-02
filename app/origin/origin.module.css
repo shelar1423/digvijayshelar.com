@@ -1,0 +1,28 @@
+.timelines {
+  width: 100%;
+  max-width: 1120px;
+  padding: 0 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+}
+.column { flex: 1 1 0; min-width: 300px; }
+
+.galleryTitle,
+.closing {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+.galleryTitle { padding: 48px 32px 0; }
+.closing { padding: 0 32px 48px; }
+
+@media (max-width: 809px) {
+  .timelines { padding: 0 16px; }
+  .column { flex-basis: 100%; }
+}
