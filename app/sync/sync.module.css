@@ -1,0 +1,6 @@
+.desktop { width: 100%; }
+.phone { width: 100%; display: none; }
+@media (max-width: 809px) {
+  .desktop { display: none; }
+  .phone { display: block; }
+}
