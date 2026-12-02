@@ -1,0 +1,59 @@
+.intro {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  padding: 24px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 72px;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: rgb(20, 20, 20);
+}
+
+.body {
+  max-width: 620px;
+  font-family: "General Sans", var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgb(138, 134, 126);
+}
+
+/* Lottie star: 951,178 on a 1440 desktop, i.e. 791px into the 1120 column, 96px below its top */
+.star {
+  position: absolute;
+  left: 791px;
+  top: 96px;
+  width: 200px;
+  height: 200px;
+  pointer-events: none;
+}
+
+.doodle {
+  position: absolute;
+  left: 700px;
+  top: 360px;
+  width: 150px;
+  height: 40px;
+  pointer-events: none;
+}
+
+@media (max-width: 1199px) {
+  .intro { max-width: none; padding: 104px 32px 40px; }
+  .title { font-size: 52px; }
+  .star { left: 630px; top: 66px; }
+  .doodle { left: 700px; }
+}
+
+@media (max-width: 809px) {
+  .intro { padding: 24px 20px 0; }
+  .title { font-size: 40px; }
+  .star { left: auto; right: 27px; top: 409px; width: 92px; height: 92px; }
+  .doodle { display: none; }
+}
