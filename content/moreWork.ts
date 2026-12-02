@@ -42,4 +42,5 @@ export const moreWork = {
     breezy: [{ ...card.svaroots, textColor: "rgb(255, 255, 255)" }, card.sync],
     svaroots: [card.breezy, card.sync],
     hotwheels: [card.breezy, card.sync],
+    hotwheelsSafe: [card.svaroots, card.sync],
 }

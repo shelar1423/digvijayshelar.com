@@ -4,12 +4,11 @@ import { addPropertyControls, ControlType, useIsStaticRenderer } from "@/lib/fra
 
 // Original brand artwork is embedded: no asset host or local preview is required.
 // Figma and Vercel: devicon. Claude Code mascot: thesvg. Octocat: GitHub Octodex.
-const GSAP_URL = "https://cdn.jsdelivr.net/npm/gsap@3.14.2/+esm"
 let gsapPromise: Promise<any> | undefined
 function loadGsap() {
     if (!gsapPromise) {
         // Framer supports runtime ESM imports for animation libraries.
-        gsapPromise = import(/* webpackIgnore: true */ GSAP_URL)
+        gsapPromise = import("gsap")
             .then((m: any) => m.gsap || m.default)
             .catch((error) => { gsapPromise = undefined; throw error })
     }

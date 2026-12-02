@@ -88,8 +88,8 @@ const IMG = {
     pathComposition: "/media/images/gso4jDnSmqxZn6Zoqi0QTsWaCg.png",
     breezyGif: "/media/images/8HWEPJ77W9jel6kUepmZbZ3SpZI.gif",
     // illustrations drawn for the case study in the game's style
-    breathDiffers: "https://files.catbox.moe/4sa42w.png",
-    calibrate: "https://files.catbox.moe/d75d03.png",
+    breathDiffers: "/media/hosted/4sa42w.png",
+    calibrate: "/media/hosted/d75d03.png",
     nextTime: "https://res.cloudinary.com/dv5hapwlg/image/upload/f_auto,q_auto,w_1600/v1790519340/4_wjrd3e.png",
 }
 
@@ -424,10 +424,10 @@ function Statement({
 // Decisions are shown as clear, illustrated states from Breezy's game world.
 type DecTone = "considered" | "rejected" | "cost" | "open"
 const DEC_NOTE: Record<DecTone, { label: string; color: string; bg: string; border: string; art: string }> = {
-    considered: { label: "What we considered", color: BLUE, bg: BLUE_SOFT, border: "rgb(197, 226, 220)", art: "https://files.catbox.moe/qk49kq.png" },
-    rejected: { label: "Why we rejected it", color: RED, bg: TINT_RED, border: "rgb(244, 215, 211)", art: "https://files.catbox.moe/f7arlc.png" },
-    cost: { label: "The tradeoff", color: AMBER, bg: TINT_AMBER, border: "rgb(240, 217, 187)", art: "https://files.catbox.moe/dvqr1d.png" },
-    open: { label: "Still open", color: PURPLE, bg: TINT_PURPLE, border: "rgb(223, 213, 245)", art: "https://files.catbox.moe/j1a92f.png" },
+    considered: { label: "What we considered", color: BLUE, bg: BLUE_SOFT, border: "rgb(197, 226, 220)", art: "/media/hosted/qk49kq.png" },
+    rejected: { label: "Why we rejected it", color: RED, bg: TINT_RED, border: "rgb(244, 215, 211)", art: "/media/hosted/f7arlc.png" },
+    cost: { label: "The tradeoff", color: AMBER, bg: TINT_AMBER, border: "rgb(240, 217, 187)", art: "/media/hosted/dvqr1d.png" },
+    open: { label: "Still open", color: PURPLE, bg: TINT_PURPLE, border: "rgb(223, 213, 245)", art: "/media/hosted/j1a92f.png" },
 }
 function Decision({
     title,
