@@ -1,4 +1,4 @@
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import Snapshot from "@/components/site/Snapshot"
 import SnapshotMount from "@/components/site/SnapshotMount"
 import PersonaVideoCard from "@/components/framer/Workshop/PersonaVideoCard"
@@ -6,6 +6,9 @@ import BhagyammaPersonaCard from "@/components/framer/BhagyammaPersonaCard"
 import RameshPersonaCard from "@/components/framer/Workshop/RameshPersonaCard"
 
 export const metadata: Metadata = { title: "Matkarma: Service Design Case Study | Digvijay Shelar" }
+
+// This page has only a desktop layout, so phones show it zoomed out, as on the original site.
+export const viewport: Viewport = { width: 1470 }
 
 const persona = { focalX: 0, focalY: 0, accentColor: "rgb(255, 119, 15)", gradientStrength: 88, borderRadius: 18 }
 

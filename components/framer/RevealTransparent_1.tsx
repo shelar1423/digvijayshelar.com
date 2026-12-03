@@ -88,6 +88,8 @@ export default function RevealTransparent({
                 console.warn("Reveal image: WebGL unavailable; showing the static photo.", error)
                 return
             }
+            // Draw the photos with their stored colours; the custom shaders do no colour conversion.
+            renderer.outputColorSpace = THREE.LinearSRGBColorSpace
             renderer.setClearColor(0x000000, 0)
             renderer.setSize(w, h)
             renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
@@ -180,7 +182,7 @@ export default function RevealTransparent({
             const baseTex = loader.load(revealImageUrl, (tex: any) => {
                 if (disposed) { tex.dispose(); return }
                 readyTimer = setTimeout(() => { if (!disposed) setIsReady(true) }, fadeInDelay * 1000)
-                tex.encoding = THREE.sRGBEncoding
+                tex.colorSpace = THREE.NoColorSpace
                 const img = tex.image, scale = Math.max(w / img.width, h / img.height)
                 const pw = img.width * scale, ph = img.height * scale
                 baseImg.geometry.dispose()
@@ -189,7 +191,7 @@ export default function RevealTransparent({
             })
             const revealTex = loader.load(baseImageUrl, (tex: any) => {
                 if (disposed) { tex.dispose(); return }
-                tex.encoding = THREE.sRGBEncoding
+                tex.colorSpace = THREE.NoColorSpace
             })
 
             baseImg = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: baseTex, transparent: true }))
