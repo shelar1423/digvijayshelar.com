@@ -284,7 +284,7 @@ export default function RaceItHomeResearch(props: { backHref?: string; style?: R
                 </Sec>
 
                 <Sec n="06" title="Who has a stake in the drop." lead="Every group the drop touches, and how closely each one needs to be involved." changed="Adult collectors sit at the centre, and Blinkit product, tech and Mattel are the groups to decide with. That is why the concept had to work inside the existing app rather than beside it.">
-                    <a href={img("zQ8MwRJxFYHl0H0OegvADfmvcc.png")} target="_blank" rel="noopener" aria-label="Open the full-size image"><img className="rr-img" src={img("zQ8MwRJxFYHl0H0OegvADfmvcc.png")} alt="Stakeholder map and an influence against interest matrix for the Hot Wheels drop" loading="lazy" /></a>
+                    <a href={img("zQ8MwRJxFYHl0H0OegvADfmvcc.webp")} target="_blank" rel="noopener" aria-label="Open the full-size image"><img className="rr-img" src={img("zQ8MwRJxFYHl0H0OegvADfmvcc.webp")} alt="Stakeholder map and an influence against interest matrix for the Hot Wheels drop" loading="lazy" /></a>
                     <p className="rr-small">Stakeholder map and an influence against interest matrix. Adult collectors are the primary user. Resellers sit in the map because they work against fair access, not because the concept addresses them.</p>
                 </Sec>
 
@@ -305,12 +305,12 @@ export default function RaceItHomeResearch(props: { backHref?: string; style?: R
                 <Sec n="08" title="Why Blinkit became our canvas." lead="Quick commerce told us where the experience could live. Blinkit gave us a precedent for how interaction could behave inside commerce." changed="We stopped treating Race It Home as a separate Hot Wheels destination. The interaction had to feel like something that could naturally live inside Blinkit.">
                     <div className="rr-phones">
                         <figure className="rr-phone" style={{ margin: 0 }}>
-                            <img src={img("6lRQqaRti0c1KWdaTcsLZdvA6y4.png")} alt="Blinkit Scream for Ice-Cream" loading="lazy" />
+                            <img src={img("6lRQqaRti0c1KWdaTcsLZdvA6y4.webp")} alt="Blinkit Scream for Ice-Cream" loading="lazy" />
                             <p className="rr-kicker">01 · Scream for ice cream</p>
                             <p className="rr-body">Interaction itself became part of the campaign. The user had to physically interact with the phone rather than simply tap a banner.</p>
                         </figure>
                         <figure className="rr-phone" style={{ margin: 0 }}>
-                            <img src={img("vHZt9I7rkf1Nn9s0yUV2aSrec.png")} alt="Blinkit doorbell sound preview on a product page" loading="lazy" />
+                            <img src={img("vHZt9I7rkf1Nn9s0yUV2aSrec.webp")} alt="Blinkit doorbell sound preview on a product page" loading="lazy" />
                             <p className="rr-kicker">02 · Doorbell sound preview</p>
                             <p className="rr-body">The product page already uses interaction to help someone experience a product before deciding to buy.</p>
                         </figure>
@@ -327,14 +327,14 @@ export default function RaceItHomeResearch(props: { backHref?: string; style?: R
                     <p className="rr-label">Hot Wheels products listed on quick commerce · National SKU count</p>
                     <div className="rr-sku">
                         {[
-                            ["rBMwZxhAjKvcanoECKs6OVEhbo.png", "Blinkit", 799],
-                            ["B9TwCSIcuNvBAPwDfwfoldDiNE0.png", "Swiggy Instamart", 457],
-                            ["tFPeIvzGllAZN2twvyyR8oPrgA.png", "Zepto", 383],
-                            ["7eQtyIp5VTVCcU1Xt21Xf8GPgk.png", "BigBasket", 240],
-                            ["O4J23EEpJWhAtjsVLINd1DpzXY.png", "Flipkart Minutes", 36],
+                            ["rBMwZxhAjKvcanoECKs6OVEhbo.webp", "Blinkit", 799],
+                            ["B9TwCSIcuNvBAPwDfwfoldDiNE0.webp", "Swiggy Instamart", 457],
+                            ["tFPeIvzGllAZN2twvyyR8oPrgA.webp", "Zepto", 383],
+                            ["7eQtyIp5VTVCcU1Xt21Xf8GPgk.webp", "BigBasket", 240],
+                            ["O4J23EEpJWhAtjsVLINd1DpzXY.webp", "Flipkart Minutes", 36],
                         ].map(([logo, name, v], i) => (
                             <div key={name as string}>
-                                <img src={img(logo as string)} alt="" />
+                                <img loading="lazy" decoding="async" src={img(logo as string)} alt="" />
                                 <span>{name}</span>
                                 <div className="rr-track" aria-hidden="true"><div className="rr-fill" style={{ width: ((v as number) / 799) * 100 + "%", background: i === 0 ? "#0c831f" : "#17181c" }} /></div>
                                 <em>{v}</em>
@@ -381,7 +381,7 @@ export default function RaceItHomeResearch(props: { backHref?: string; style?: R
                 <Sec n="11" title="The audience was already growing." lead="Search interest in Hot Wheels inside India has risen steadily for five years, and most of that rise happened in the last two." changed="Interest was already rising. The concept did not need to manufacture interest from zero.">
                     <div className="rr-box">
                         <p className="rr-label">Hot Wheels · Search interest in India · Sep 2021 – Sep 2026</p>
-                        <img src={img("eAYwE9ZKhJ6LMitkAETXaZpGo.png")} alt="Google Trends chart of Hot Wheels search interest in India, Sep 2021 to Sep 2026, rising sharply in the last two years" style={{ display: "block", width: "100%", height: "auto" }} loading="lazy" />
+                        <img src={img("eAYwE9ZKhJ6LMitkAETXaZpGo.webp")} alt="Google Trends chart of Hot Wheels search interest in India, Sep 2021 to Sep 2026, rising sharply in the last two years" style={{ display: "block", width: "100%", height: "auto" }} loading="lazy" />
                         <a className="rr-link" href="https://trends.google.com/trends/explore?date=today%205-y&geo=IN&q=Hot%20Wheels" target="_blank" rel="noopener">Google Trends, web search, India, past five years. Values are indexed 0–100 against the period peak, not absolute volume. ↗</a>
                     </div>
                     <p className="rr-label">Weekly search interest in India · Indexed 0 to 100</p>
@@ -416,9 +416,9 @@ export default function RaceItHomeResearch(props: { backHref?: string; style?: R
                 </Sec>
 
                 <Sec n="14" title="A lightweight production model could look like this." lead="How Lenskart’s 3D try-on appears to work from the outside, and the same model applied to a Hot Wheels drop." changed="We designed the experience around on-demand product assets rather than assuming every 3D model would ship inside the core app.">
-                    <a href={img("7BTqC7bSWiMM24WrG221GEcvU.png")} target="_blank" rel="noopener" aria-label="Open the full-size image"><img className="rr-img" src={img("7BTqC7bSWiMM24WrG221GEcvU.png")} alt="How Lenskart’s 3D try-on flow works, step by step" loading="lazy" /></a>
+                    <a href={img("7BTqC7bSWiMM24WrG221GEcvU.webp")} target="_blank" rel="noopener" aria-label="Open the full-size image"><img className="rr-img" src={img("7BTqC7bSWiMM24WrG221GEcvU.webp")} alt="How Lenskart’s 3D try-on flow works, step by step" loading="lazy" /></a>
                     <p className="rr-label">The technology behind it</p>
-                    <a href={img("ovbI4xhmwGJCc7ag0EtFiGwsx4.png")} target="_blank" rel="noopener" aria-label="Open the full-size image"><img className="rr-img" src={img("ovbI4xhmwGJCc7ag0EtFiGwsx4.png")} alt="Tech stack: ARCore, RealityKit, Cloudflare Workers, Three.js, React 18 with TypeScript, WebXR" loading="lazy" /></a>
+                    <a href={img("ovbI4xhmwGJCc7ag0EtFiGwsx4.webp")} target="_blank" rel="noopener" aria-label="Open the full-size image"><img className="rr-img" src={img("ovbI4xhmwGJCc7ag0EtFiGwsx4.webp")} alt="Tech stack: ARCore, RealityKit, Cloudflare Workers, Three.js, React 18 with TypeScript, WebXR" loading="lazy" /></a>
                     <p className="rr-small">This is a design hypothesis for how the experience could be delivered efficiently, not a reconstruction of Lenskart’s internal architecture.</p>
                     <div className="rr-rows">
                         {[
@@ -435,9 +435,9 @@ export default function RaceItHomeResearch(props: { backHref?: string; style?: R
                 <Sec n="15" title="Could we actually build it?" lead="The last check before committing. AR on the web is not one capability, so we planned for three outcomes instead of one." changed="AR became an enhancement rather than a requirement. Every device gets the race. Only the best ones get the room.">
                     <div className="rr-tiers">
                         {[
-                            ["Full AR · Android", "Android Chrome runs WebXR on Google’s ARCore. The track locks to your floor and stays put as you walk around.", "LMVWxYeFe8kiO6ZYTtUr4PMokZI.png"],
-                            ["Camera mode · iPhone", "iPhone Safari has no WebXR AR, so the track floats over the camera view. A native app would use ARKit.", "rzRqIUHFXVQPVXrsOHEZil2Vfk.png"],
-                            ["Plain 3D · Any device", "No camera, or camera access declined? The same race opens in 3D straight away.", "KfzzjAvD4jXjCudOAOVrCe7EmrM.png"],
+                            ["Full AR · Android", "Android Chrome runs WebXR on Google’s ARCore. The track locks to your floor and stays put as you walk around.", "LMVWxYeFe8kiO6ZYTtUr4PMokZI.webp"],
+                            ["Camera mode · iPhone", "iPhone Safari has no WebXR AR, so the track floats over the camera view. A native app would use ARKit.", "rzRqIUHFXVQPVXrsOHEZil2Vfk.webp"],
+                            ["Plain 3D · Any device", "No camera, or camera access declined? The same race opens in 3D straight away.", "KfzzjAvD4jXjCudOAOVrCe7EmrM.webp"],
                         ].map(([t, d, s]) => (
                             <div className="rr-tier" key={t}>
                                 <p className="rr-label">{t}</p>

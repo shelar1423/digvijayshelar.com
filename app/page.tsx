@@ -45,7 +45,7 @@ export default function Home() {
             />
 
             <FullScreenLoader
-                imageUrl="/media/images/TGAaDYhIvhM4hGeWR1KAOCAdnZg.png"
+                imageUrl="/media/images/TGAaDYhIvhM4hGeWR1KAOCAdnZg.webp"
                 logoSize={120}
                 barColor="rgb(220, 38, 38)"
                 loadDuration={1500}
@@ -88,7 +88,7 @@ export default function Home() {
                 cabinetEmail="digvijayux@gmail.com"
                 retroScreen
                 screenTexture={0.28}
-                marioImage="/media/images/ujp5UjWu51LTVB4wpnD1psUVcXk.gif"
+                marioImage="/media/images/ujp5UjWu51LTVB4wpnD1psUVcXk.webp"
                 marioLottieUrl=""
                 marioScale={1.75}
                 jumpSound="/media/assets/PRqd5rn1NTA5d1srTBuo6Zekl4.mp3"

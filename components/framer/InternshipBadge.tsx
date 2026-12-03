@@ -104,7 +104,7 @@ export default function InternshipBadge(props: Props) {
                                 justifyContent: "center",
                             }}
                         >
-                            <img src={image} alt="" style={{ width: "100%", height: "100%", objectFit: imageFit, display: "block" }} />
+                            <img loading="lazy" decoding="async" src={image} alt="" style={{ width: "100%", height: "100%", objectFit: imageFit, display: "block" }} />
                         </span>
                     )}
                 </Tag>

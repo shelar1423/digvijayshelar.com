@@ -1,4 +1,5 @@
 "use client"
+import { sized } from "@/lib/media"
 import * as React from "react"
 import { addPropertyControls, ControlType } from "@/lib/framer-compat"
 // @ts-ignore Framer code component module
@@ -21,25 +22,25 @@ type Img = { src: string; w: number; h: number }
 const im = (id: string, w: number, h: number): Img => ({ src: FU + id, w, h })
 
 const IMG: Record<string, Img> = {
-    heroGrid: im("m3qr72m2ikVNBervkO1x8XFXjvY.png", 4080, 1576),
-    heroBuilding: im("zuUfA5o4KA36l4dgcJKsrvUkg.png", 3000, 2336),
-    ia: im("SYqG7uLNnVkMjJb75CsWfr3QRg.png", 1254, 1254),
-    competitors: im("ITsd2Sxe9K0HHQrs5h6cL19WrP8.png", 1194, 200),
-    audit: im("SpHOCi357nktaA3A2Lng2XNn8s.png", 1568, 988),
-    inside: im("IHcv3yIkyjYitVWrHrGjYEKi2gk.png", 2888, 1262),
-    reddit: im("WVHHr42pRUffvpPi121HMKqAvE.png", 608, 224),
-    postCancel: im("22GbIp3QcIL8vNaayDsmOWq7qY.png", 2196, 432),
-    postRecurring: im("kUz2wON4NQIsgqIZslBEb87nMAc.png", 1610, 539),
-    postTransactions: im("uwtZKutrdcuMfooHVHZumqki1vc.png", 1610, 901),
-    beforeSpend: im("zqlwYcA7jIgRVKyQdxOgFIFgMsg.png", 1692, 930),
-    beforeEmi: im("gGv5pOoYZmxLSMEsaZOmnPtz4.png", 2688, 1396),
-    beforeSub: im("NHXsTiBs3aB0Jy0Ubu4EsywI0.png", 1536, 843),
-    realEmi: im("4JSUEo0ati5XlPGT99MfGEH8mI0.png", 1560, 516),
-    afterSpend: im("FrDQxT9VTfYvWeMHbBorfUq9HY.png", 1586, 992),
-    afterEmi: im("JYP3UeJwr4orA26zrRIJNoDkc.png", 2688, 1580),
-    afterSub: im("dLnpxUhDSLUHO6ZzQhHT3uRLYE.png", 1536, 961),
-    coinMan: im("kfz3GkaGzZCMAjA4qC3NdsEhQ.png", 1024, 1024),
-    cardholder: im("WGeOBMyJ2isPhVbTTkkxroglG6k.png", 960, 1280),
+    heroGrid: im("m3qr72m2ikVNBervkO1x8XFXjvY.webp", 4080, 1576),
+    heroBuilding: im("zuUfA5o4KA36l4dgcJKsrvUkg.webp", 3000, 2336),
+    ia: im("SYqG7uLNnVkMjJb75CsWfr3QRg.webp", 1254, 1254),
+    competitors: im("ITsd2Sxe9K0HHQrs5h6cL19WrP8.webp", 1194, 200),
+    audit: im("SpHOCi357nktaA3A2Lng2XNn8s.webp", 1568, 988),
+    inside: im("IHcv3yIkyjYitVWrHrGjYEKi2gk.webp", 2888, 1262),
+    reddit: im("WVHHr42pRUffvpPi121HMKqAvE.webp", 608, 224),
+    postCancel: im("22GbIp3QcIL8vNaayDsmOWq7qY.webp", 2196, 432),
+    postRecurring: im("kUz2wON4NQIsgqIZslBEb87nMAc.webp", 1610, 539),
+    postTransactions: im("uwtZKutrdcuMfooHVHZumqki1vc.webp", 1610, 901),
+    beforeSpend: im("zqlwYcA7jIgRVKyQdxOgFIFgMsg.webp", 1692, 930),
+    beforeEmi: im("gGv5pOoYZmxLSMEsaZOmnPtz4.webp", 2688, 1396),
+    beforeSub: im("NHXsTiBs3aB0Jy0Ubu4EsywI0.webp", 1536, 843),
+    realEmi: im("4JSUEo0ati5XlPGT99MfGEH8mI0.webp", 1560, 516),
+    afterSpend: im("FrDQxT9VTfYvWeMHbBorfUq9HY.webp", 1586, 992),
+    afterEmi: im("JYP3UeJwr4orA26zrRIJNoDkc.webp", 2688, 1580),
+    afterSub: im("dLnpxUhDSLUHO6ZzQhHT3uRLYE.webp", 1536, 961),
+    coinMan: im("kfz3GkaGzZCMAjA4qC3NdsEhQ.webp", 1024, 1024),
+    cardholder: im("WGeOBMyJ2isPhVbTTkkxroglG6k.webp", 960, 1280),
 }
 
 const LOGO_SVG = `<svg viewBox="0 0 434 85" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-0.41 -0.00)"><path d="M433.173 0H0V85H433.173V0Z" fill="white"/></g><g transform="translate(76.52 7.00)"><path d="M349.333 0H0V70.8333H349.333V0Z" fill="#004B8D"/></g><g transform="translate(98.50 25.50)"><path d="M0 33.4333V0H10.8992V11.3333H21.2394V0H32.1386V33.4333H21.2394V20.6833H10.8992V33.4333H0Z" fill="white"/></g><g transform="translate(137.15 25.78)"><path d="M10.8992 8.21667H13.6939C15.6501 8.21667 17.3269 8.5 18.1653 8.78333C19.0037 9.06667 19.5627 9.63333 19.8421 10.2C20.4011 10.7667 20.6805 11.6167 20.96 12.75C21.2394 13.8833 21.2395 15.0167 21.2395 16.15C21.2395 18.1333 20.96 19.8333 20.4011 20.9667C19.8421 22.3833 19.0037 23.2333 17.8859 23.8C17.3269 24.65 15.6501 24.9333 13.6939 24.9333H10.8992V8.21667ZM15.0912 33.15C17.6064 33.15 19.8421 32.8667 21.5189 32.5833C23.1957 32.0167 24.593 31.45 25.7109 30.8833C26.8288 30.0333 27.9467 29.1833 28.7851 28.05C29.6235 26.6333 30.4618 25.2167 31.0208 23.2333C31.5797 21.25 31.8592 18.9833 31.8592 16.4333C31.8592 12.75 31.3002 9.63333 29.9029 7.08333C28.5056 4.53333 26.5493 2.83333 24.0341 1.7C21.5189 0.566668 18.7243 0 15.0912 0H0V33.4333H15.0912V33.15Z" fill="white"/></g><g transform="translate(174.24 25.50)"><path d="M0 33.4333V0H25.7109V8.21667H10.8992V13.6H22.9162V21.8167H10.8992V33.4333H0Z" fill="white"/></g><g transform="translate(202.94 24.64)"><path d="M33.536 13.6H23.1957C22.9163 11.9 22.3573 10.4833 21.5189 9.63333C20.4011 8.78333 19.2832 8.21667 17.6064 8.21667C15.6501 8.21667 14.2528 9.06667 12.8555 10.4833C11.7376 11.9 10.8992 14.45 10.8992 17.85C10.8992 20.1167 11.1787 22.1 11.7376 23.2333C12.2965 24.3667 12.8555 25.5 13.9733 26.0667C14.8117 26.6333 15.9296 26.9167 17.3269 26.9167C19.0037 26.9167 20.4011 26.6333 21.2395 25.5C22.3573 24.65 22.9163 23.2333 22.9163 21.25H33.2565C32.977 23.2333 32.6976 24.9333 32.1386 26.6333C31.5797 28.05 30.4618 29.4667 29.0645 30.8833C27.6672 32.3 25.9904 33.4333 24.0341 34.2833C22.0779 35.1333 19.8421 35.4167 17.3269 35.4167C14.8117 35.4167 12.576 35.1333 10.3403 34.2833C8.10454 33.4333 6.42774 32.3 5.0304 31.1667C3.63307 29.75 2.51522 28.05 1.67682 26.35C0.55895 23.8 0 20.9667 0 17.85C0 15.3 0.279471 12.75 1.11787 10.4833C1.95627 8.21667 3.07415 6.23333 4.47148 4.81667C5.86881 3.4 7.5456 2.26667 9.2224 1.41667C12.0171 0.566667 14.5323 0 17.3269 0C19.8421 0 22.0779 0.283332 24.0341 1.13333C26.2699 1.98333 27.9466 2.83333 29.344 4.25C30.7413 5.66667 31.8592 7.36667 32.4181 9.06667C32.9771 10.4833 33.2565 11.9 33.536 13.6Z" fill="white"/></g><g transform="translate(257.12 25.50)"><path d="M13.9733 7.65C15.3707 7.65 16.4885 7.65 17.0474 7.93333C17.6064 8.21666 18.1653 8.5 18.7243 9.06667C19.0037 9.63333 19.2832 10.2 19.2832 10.7667C19.2832 11.6167 19.0037 12.4667 18.4448 12.75C17.8858 13.3167 16.4885 13.6 14.8117 13.6H10.6197V7.65H13.9733ZM16.768 33.4333C19.2832 33.4333 21.2395 33.4333 22.0779 33.15C23.1957 32.8667 24.3136 32.5833 25.4314 32.0167C26.5493 31.45 27.3877 30.8833 27.9466 30.3167C28.785 29.4667 29.344 28.6167 29.9029 27.4833C30.4619 26.35 30.4618 24.9333 30.4618 23.5167C30.4618 21.5333 29.9029 19.8333 29.0645 18.4167C27.9466 17 26.8288 16.15 25.152 15.5833C27.9466 13.8833 29.344 11.3333 29.344 8.5C29.344 5.38333 27.9466 3.11666 25.4314 1.7C23.4752 0.566665 20.4011 0 16.4885 0H0V33.4333H16.768ZM15.0912 19.55C17.3269 19.55 18.7243 19.8333 19.2832 20.4C19.8421 20.9667 20.4011 21.8167 20.4011 22.6667C20.4011 23.8 20.1216 24.3667 19.2832 24.9333C18.7243 25.5 17.3269 25.7833 15.0912 25.7833H10.6197V19.55H15.0912Z" fill="white"/></g><g transform="translate(291.03 25.50)"><path d="M20.6805 22.3833H13.6939L17.0475 10.2L20.6805 22.3833ZM10.3403 33.4333L11.4581 28.9H22.3573L23.7546 33.4333H34.6538L22.9163 0H11.7376L0 33.4333H10.3403Z" fill="white"/></g><g transform="translate(330.26 25.50)"><path d="M0 33.4333V0H10.0608L21.5189 18.1333V0H31.8592V33.4333H21.5189L10.3403 16.15V33.4333H0Z" fill="white"/></g><g transform="translate(369.28 25.50)"><path d="M0 33.4333V0H10.6197V11.05L20.4011 0H33.2565L21.2395 12.75L34.6539 33.4333H21.5189L13.4144 20.1167L10.6197 23.2333V33.4333H0Z" fill="white"/></g><g transform="translate(45.06 46.05)"><path d="M19.2832 19.55H0V31.7333H31.5797V0H19.2832V19.55Z" fill="#EC1C24"/></g><g transform="translate(6.64 6.59)"><path d="M12.2965 12.4667H31.3002V0H0V32.0167H12.2965V12.4667Z" fill="#EC1C24"/></g><g transform="translate(6.64 46.05)"><path d="M12.2965 19.55V0H0V31.7333H31.3002V19.55H12.2965Z" fill="#EC1C24"/></g><g transform="translate(45.06 6.59)"><path d="M0 0V12.4667H19.2832V32.0167H31.5797V0H0Z" fill="#EC1C24"/></g><g transform="translate(31.28 31.64)"><path d="M20.96 0H0V21.25H20.96V0Z" fill="#004B8D"/></g></svg>`
@@ -104,7 +105,7 @@ function srcSet(i: Img) {
     const long = Math.max(i.w, i.h)
     return [512, 1024, 2048]
         .filter((s) => s < long)
-        .map((s) => `${i.src}?scale-down-to=${s} ${Math.round((i.w * s) / long)}w`)
+        .map((s) => `${sized(i.src, Math.round((i.w * s) / long))} ${Math.round((i.w * s) / long)}w`)
         .concat(`${i.src} ${i.w}w`)
         .join(", ")
 }

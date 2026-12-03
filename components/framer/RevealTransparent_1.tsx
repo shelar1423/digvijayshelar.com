@@ -312,7 +312,7 @@ export default function RevealTransparent({
         <div ref={containerRef} style={{ width: "100%", height: "100%", minWidth: 250, minHeight: 250, backgroundColor: "transparent", cursor: "default", overflow: "hidden", touchAction: "none", position: "relative" }}>
             <div style={{ position: "absolute", inset: 0, backgroundColor: "transparent", opacity: isReady ? 0 : 1, transition: `opacity ${fadeInDuration}s ease-out`, pointerEvents: "none", zIndex: 10 }}>
                 {(revealImageUrl || baseImageUrl) && (
-                    <img src={revealImageUrl || baseImageUrl} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+                    <img loading="lazy" decoding="async" src={revealImageUrl || baseImageUrl} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
                 )}
             </div>
         </div>

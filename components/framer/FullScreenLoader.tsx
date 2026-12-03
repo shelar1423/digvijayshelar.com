@@ -19,7 +19,7 @@ export const LOADER_EVENT = "siteLoaderComplete"
  * @framerSupportedLayoutHeight auto
  */
 export default function FullScreenLoader({
-    imageUrl = "/media/images/rTMJwqjAbze0280TTpRbn8E91ws.png",
+    imageUrl = "/media/images/rTMJwqjAbze0280TTpRbn8E91ws.webp",
     logoSize = 120,
     barColor = "rgb(220, 38, 38)",
     loadDuration = 2200,

@@ -1,4 +1,5 @@
 "use client"
+import { sized } from "@/lib/media"
 import * as React from "react"
 import { addPropertyControls, ControlType } from "@/lib/framer-compat"
 // @ts-ignore Framer code component module
@@ -25,7 +26,7 @@ const LIVE = "https://svarootsdashboard.vercel.app"
 
 const FU = "/media/images/"
 type Img = { src: string; w: number; h: number }
-const im = (id: string, w: number, h: number): Img => ({ src: FU + id + ".png", w, h })
+const im = (id: string, w: number, h: number): Img => ({ src: FU + id + ".webp", w, h })
 
 const IMG: Record<string, Img> = {
     band: im("PaXDFdDtRXEaHuQqOYnyF2CtdMU", 96, 708),
@@ -136,7 +137,7 @@ function srcSet(i: Img) {
     const long = Math.max(i.w, i.h)
     return [512, 1024, 2048]
         .filter((s) => s < long)
-        .map((s) => `${i.src}?scale-down-to=${s} ${Math.round((i.w * s) / long)}w`)
+        .map((s) => `${sized(i.src, Math.round((i.w * s) / long))} ${Math.round((i.w * s) / long)}w`)
         .concat(`${i.src} ${i.w}w`)
         .join(", ")
 }
@@ -187,7 +188,7 @@ function Chips(p: { items: string[]; label: string }) {
 }
 
 function Band() {
-    return <div className="sv-band" aria-hidden="true"><div style={{ backgroundImage: `url(${IMG.band.src}?scale-down-to=512)` }} /></div>
+    return <div className="sv-band" aria-hidden="true"><div style={{ backgroundImage: `url(${sized(IMG.band.src, 512)})` }} /></div>
 }
 
 const ICON: Record<string, string> = {
@@ -528,7 +529,7 @@ export default function SvarootsPage(props: Props) {
                     <div className="sv-embed">
                         <LiveEmbed
                             url={LIVE + "/"}
-                            fallback="/media/images/uRD4sMTpwXg8zWMe3ZFTNdJm1E.png"
+                            fallback="/media/images/uRD4sMTpwXg8zWMe3ZFTNdJm1E.webp"
                             viewportWidth={1440}
                             viewportHeight={900}
                             title="Svaroots dashboard, live"

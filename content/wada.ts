@@ -299,19 +299,19 @@ export const wada: Record<string, any> = {
     "lede": "We immersed ourselves in three Wadas — observing how visitors moved.",
     "fieldImages": [
       {
-        "src": "/media/images/UuVCdBH75NWCms22K1pIt9LFHM.png"
+        "src": "/media/images/UuVCdBH75NWCms22K1pIt9LFHM.webp"
       },
       {
-        "src": "/media/images/tuNTGHRquoQlp7yYgbds4nTfl4Q.png"
+        "src": "/media/images/tuNTGHRquoQlp7yYgbds4nTfl4Q.webp"
       },
       {
-        "src": "/media/images/0LOC7d50Mxce7K00cz2uYUW2Nuo.png"
+        "src": "/media/images/0LOC7d50Mxce7K00cz2uYUW2Nuo.webp"
       },
       {
-        "src": "/media/images/bISbc8pIS2aUfhkwr6tWmnBc.png"
+        "src": "/media/images/bISbc8pIS2aUfhkwr6tWmnBc.webp"
       },
       {
-        "src": "/media/images/LllXrhheuTBLjCDU5No8qjKGdEU.png"
+        "src": "/media/images/LllXrhheuTBLjCDU5No8qjKGdEU.webp"
       }
     ],
     "obsTitle": "Four observations that shaped everything after",
@@ -342,10 +342,10 @@ export const wada: Record<string, any> = {
     "surveyDescription": "We supplemented contextual inquiry with a bilingual (English + Marathi) survey\nof Pune residents and visitors. The data confirmed following suspicions.",
     "surveyCharts": [
       {
-        "src": "/media/images/gpxf2PrXVXk2PW43xM2ltwNE10.png"
+        "src": "/media/images/gpxf2PrXVXk2PW43xM2ltwNE10.webp"
       },
       {
-        "src": "/media/images/g4G2gIb8beWrMjYh5D1m79fTTb8.png"
+        "src": "/media/images/g4G2gIb8beWrMjYh5D1m79fTTb8.webp"
       }
     ],
     "surveyChartObjectFit": "contain",
@@ -425,7 +425,7 @@ export const wada: Record<string, any> = {
         "frustrations": "No idea what I'm looking at\nNo QR codes or context\n15-minute photo stops",
         "quote": "I'd come back if there was a reason to.",
         "avatar": {
-          "src": "/media/images/mqJMX1DSemy4dqMXL7qQIAULHg.png"
+          "src": "/media/images/mqJMX1DSemy4dqMXL7qQIAULHg.webp"
         }
       },
       {
@@ -435,7 +435,7 @@ export const wada: Record<string, any> = {
         "frustrations": "Decay and garbage\nTourists without respect\nYounger gen not interested",
         "quote": "They take photos. They don't ask why the door is shaped that way.",
         "avatar": {
-          "src": "/media/images/9gZtdNafOgFOH97g5bcUpQ9Rfo.png"
+          "src": "/media/images/9gZtdNafOgFOH97g5bcUpQ9Rfo.webp"
         }
       }
     ],
@@ -443,7 +443,7 @@ export const wada: Record<string, any> = {
     "journeyTitle": "Where curiosity dies  a tourist's journey through a Wada.",
     "journeyDescription": "We mapped three journeys; the festival visit was the most revealing.",
     "journeyImage": {
-      "src": "/media/images/vttiI1KTuDlK1qMY1Zk2MEbPeSY.png"
+      "src": "/media/images/vttiI1KTuDlK1qMY1Zk2MEbPeSY.webp"
     },
     "journeyImageObjectFit": "contain",
     "journeyImageAspectRatio": "16/9",
@@ -600,7 +600,7 @@ export const wada: Record<string, any> = {
       }
     ],
     "ideationImage": {
-      "src": "/media/images/8UeXT5ejvqVmDcUn1wQ16xXRE.png"
+      "src": "/media/images/8UeXT5ejvqVmDcUn1wQ16xXRE.webp"
     },
     "bgColor": "rgb(255, 255, 255)",
     "cardBg": "rgb(250, 248, 243)",
@@ -669,7 +669,7 @@ export const wada: Record<string, any> = {
       }
     ],
     "conceptImage": {
-      "src": "/media/images/1AHyz8900jHt0IL74swXtIx4rg.png"
+      "src": "/media/images/1AHyz8900jHt0IL74swXtIx4rg.webp"
     },
     "conceptImageObjectFit": "contain",
     "conceptImageAspectRatio": "16/9",
@@ -804,13 +804,13 @@ export const wada: Record<string, any> = {
     "paddingBottom": 60,
     "paddingX": 56,
     "s1Caption": "01 · Onboarding",
-    "s1Image": "/media/images/OmWK1rWSXNACJKcyZZyWyp9TbYA.png",
+    "s1Image": "/media/images/OmWK1rWSXNACJKcyZZyWyp9TbYA.webp",
     "s2Caption": "02 · The map",
-    "s2Image": "/media/images/AWpET97RIqdB6YcklSeP9J8G6c.png",
+    "s2Image": "/media/images/AWpET97RIqdB6YcklSeP9J8G6c.webp",
     "s3Caption": "03 · Memory Collage",
-    "s3Image": "/media/images/S80HzqvLYf78O81qllkhhAtrb4.png",
+    "s3Image": "/media/images/S80HzqvLYf78O81qllkhhAtrb4.webp",
     "s4Caption": "04 · Completion",
-    "s4Image": "/media/images/SwZax0HiaYXP0M3dAld0G5jOBBc.png",
+    "s4Image": "/media/images/SwZax0HiaYXP0M3dAld0G5jOBBc.webp",
     "screenObjectFit": "contain",
     "screenAspectRatio": "9/19",
     "screenBorderRadius": 4,
@@ -849,7 +849,7 @@ export const wada: Record<string, any> = {
         "mode": "Phygital, in-situ",
         "bestFor": "Families, school groups",
         "image": {
-          "src": "/media/images/ehqD3c0x6BiLZ7aUTTfRITXTKMQ.png"
+          "src": "/media/images/ehqD3c0x6BiLZ7aUTTfRITXTKMQ.webp"
         }
       },
       {
@@ -859,7 +859,7 @@ export const wada: Record<string, any> = {
         "mode": "Event-led, ticketed",
         "bestFor": "Cultural audiences",
         "image": {
-          "src": "/media/images/JpZRennK7H5W2xlU8ZJSzbHZfus.png"
+          "src": "/media/images/JpZRennK7H5W2xlU8ZJSzbHZfus.webp"
         }
       }
     ],

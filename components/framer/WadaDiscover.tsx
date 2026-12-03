@@ -86,7 +86,7 @@ export default function WadaDiscover(props: WadaDiscoverProps) {
         maxWidth = 1280, paddingTop = 60, paddingBottom = 60, paddingX = 56, fieldImageHeight = 240,
     } = props
 
-    const defaultImg = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.jpg", alt: "Field" }
+    const defaultImg = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.webp", alt: "Field" }
 
     return (
         <div className="wada-discover" style={{ ...props.style, position: "relative", width: "100%", background: bgColor }}>
@@ -116,7 +116,7 @@ export default function WadaDiscover(props: WadaDiscoverProps) {
                         const img = fieldImages[i] || defaultImg
                         return (
                             <div key={i} style={{ borderRadius: 4, overflow: "hidden", ...(i === 0 ? { gridRow: "span 2" } : {}) }}>
-                                <img src={img.src} srcSet={img.srcSet} alt={img.alt || ""} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                                <img loading="lazy" decoding="async" src={img.src} srcSet={img.srcSet} alt={img.alt || ""} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                             </div>
                         )
                     })}
@@ -150,7 +150,7 @@ export default function WadaDiscover(props: WadaDiscoverProps) {
                             const img = surveyCharts[i] || defaultImg
                             return (
                                 <div key={i} style={{ width: "100%", aspectRatio: surveyChartAspectRatio, borderRadius: surveyChartBorderRadius, overflow: "hidden" }}>
-                                    <img src={img.src} srcSet={img.srcSet} alt={img.alt || ""} style={{ width: "100%", height: "100%", objectFit: surveyChartObjectFit }} />
+                                    <img loading="lazy" decoding="async" src={img.src} srcSet={img.srcSet} alt={img.alt || ""} style={{ width: "100%", height: "100%", objectFit: surveyChartObjectFit }} />
                                 </div>
                             )
                         })}

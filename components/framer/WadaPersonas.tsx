@@ -54,7 +54,7 @@ export default function WadaPersonas(props: WadaPersonasProps) {
         journeyEyebrow = "User journey · Ganesh Utsav visit",
         journeyTitle = "Where curiosity dies - a tourist's journey through a Wada during Ganesh festival.",
         journeyDescription = "We mapped three journeys; the festival visit was the most revealing.",
-        journeyImage = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.jpg", alt: "Journey map" },
+        journeyImage = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.webp", alt: "Journey map" },
         journeyImageObjectFit = "cover",
         journeyImageAspectRatio = "16/9",
         journeyImageBorderRadius = 4,
@@ -63,7 +63,7 @@ export default function WadaPersonas(props: WadaPersonasProps) {
         maxWidth = 1280, paddingTop = 60, paddingBottom = 60, paddingX = 56, cardGap = 32,
     } = props
 
-    const defaultAvatar = "/media/images/aNsAT3jCvt4zglbWCUoFe33Q.jpg"
+    const defaultAvatar = "/media/images/aNsAT3jCvt4zglbWCUoFe33Q.webp"
 
     return (
         <div className="wada-personas" style={{ ...props.style, position: "relative", width: "100%", background: bgColor }}>
@@ -95,7 +95,7 @@ export default function WadaPersonas(props: WadaPersonasProps) {
                         <div key={i} style={{ background: cardBg, border: `1px solid ${lineColor}`, padding: "36px 32px", display: "flex", flexDirection: "column" as const, gap: 24 }}>
                             <div className="wada-persona-header" style={{ display: "grid", gridTemplateColumns: "80px 1fr", gap: 20, alignItems: "center", paddingBottom: 24, borderBottom: `1px solid ${lineColor}` }}>
                                 <div style={{ width: 80, height: 80, borderRadius: "50%", overflow: "hidden", background: bgColor }}>
-                                    <img src={p.avatar?.src || defaultAvatar} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                                    <img loading="lazy" decoding="async" src={p.avatar?.src || defaultAvatar} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                                 </div>
                                 <div>
                                     <div style={{ ...bodyFont, color: inkColor, fontWeight: 700, fontSize: 22, letterSpacing: "-0.02em" }}>{p.name}</div>
@@ -131,7 +131,7 @@ export default function WadaPersonas(props: WadaPersonasProps) {
                     <p style={{ ...bodyFont, color: mutedColor, marginTop: 16, maxWidth: 700 }}>{journeyDescription}</p>
                     <div className="wada-journey-image" style={{ marginTop: 40, background: cardBg, border: `1px solid ${lineColor}`, padding: 40 }}>
                         <div style={{ width: "100%", aspectRatio: journeyImageAspectRatio, borderRadius: journeyImageBorderRadius, overflow: "hidden" }}>
-                            <img src={journeyImage.src} srcSet={journeyImage.srcSet} alt={journeyImage.alt || ""} style={{ width: "100%", height: "100%", objectFit: journeyImageObjectFit }} />
+                            <img loading="lazy" decoding="async" src={journeyImage.src} srcSet={journeyImage.srcSet} alt={journeyImage.alt || ""} style={{ width: "100%", height: "100%", objectFit: journeyImageObjectFit }} />
                         </div>
                     </div>
                 </div>

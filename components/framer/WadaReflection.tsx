@@ -57,7 +57,7 @@ export default function WadaReflection(props: WadaReflectionProps) {
         maxWidth = 1280, paddingTop = 60, paddingBottom = 60, paddingX = 56,
     } = props
 
-    const defaultImg = "/media/images/BYnxEV1zjYb9bhWh1IwBZ1ZoS60.jpg"
+    const defaultImg = "/media/images/BYnxEV1zjYb9bhWh1IwBZ1ZoS60.webp"
 
     return (
         <div className="wada-reflection" style={{ ...props.style, position: "relative", width: "100%" }}>
@@ -87,7 +87,7 @@ export default function WadaReflection(props: WadaReflectionProps) {
                         {altConcepts.map((c, i) => (
                             <div key={i} style={{ background: cardBg, border: `1px solid ${lineColor}`, overflow: "hidden" }}>
                                 <div style={{ width: "100%", aspectRatio: "4/3", overflow: "hidden" }}>
-                                    <img src={c.image?.src || defaultImg} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                                    <img loading="lazy" decoding="async" src={c.image?.src || defaultImg} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                                 </div>
                                 <div style={{ padding: "36px 32px 40px" }}>
                                     <span style={{ ...eyebrowFont, fontWeight: 700, color: maroonAccent, letterSpacing: "0.2em", textTransform: "uppercase" as const, marginBottom: 16, display: "block", fontSize: 11 }}>{c.tag}</span>

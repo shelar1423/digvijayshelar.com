@@ -37,7 +37,7 @@ export default function WadaHero(props: WadaHeroProps) {
         titleLine1 = "Reviving",
         titleLine2 = "Heritage",
         subtitle = "Pune's heartbeat, etched in stone and wood - and slowly fading from the public's everyday memory.",
-        heroImage = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.jpg", alt: "Hero" },
+        heroImage = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.webp", alt: "Hero" },
         bgColor,
         maroonAccent,
         inkColor,

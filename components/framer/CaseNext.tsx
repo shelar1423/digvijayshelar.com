@@ -159,7 +159,7 @@ export function CaseNext(props: any) {
 
             {src ? (
                 <div className="cn-thumb" style={{ borderRadius: Math.max(radius - 6, 8), border: `1px solid ${borderColor}` }}>
-                    <img src={src} srcSet={image?.srcSet} alt={image?.alt || title} style={{ objectFit: imageFit }} />
+                    <img loading="lazy" decoding="async" src={src} srcSet={image?.srcSet} alt={image?.alt || title} style={{ objectFit: imageFit }} />
                 </div>
             ) : null}
         </div>

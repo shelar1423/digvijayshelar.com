@@ -13,7 +13,7 @@ export default function PageGridBackground({ image, tileWidth = 1200, style }: {
     return <div aria-hidden="true" style={{
         width: "100%", height: "100%", ...style,
         pointerEvents: "none",
-        backgroundImage: `url("${image?.src || "/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.png"}")`,
+        backgroundImage: `url("${image?.src || "/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.webp"}")`,
         backgroundSize: `${tileWidth}px auto`,
         backgroundPosition: "center top",
         backgroundRepeat: "repeat",

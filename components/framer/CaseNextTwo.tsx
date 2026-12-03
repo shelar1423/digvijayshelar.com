@@ -56,7 +56,7 @@ const CASES: Record<string, any> = {
         textColor: "#111111",
         chipBg: "#111111",
         chipText: "#ffffff",
-        image: { src: "/media/images/lM1MHBgpS7cG6PJZiyrD3hBlIw.png" },
+        image: { src: "/media/images/lM1MHBgpS7cG6PJZiyrD3hBlIw.webp" },
     },
     breezy: {
         title: "Breezy",
@@ -68,7 +68,7 @@ const CASES: Record<string, any> = {
         textColor: "#111111",
         chipBg: "#111111",
         chipText: "#ffffff",
-        image: { src: "/media/images/asjfi0mAbGikEFKN6No7iOXfH0.png" },
+        image: { src: "/media/images/asjfi0mAbGikEFKN6No7iOXfH0.webp" },
     },
     svaroots: {
         title: "Svaroots",
@@ -81,7 +81,7 @@ const CASES: Record<string, any> = {
         textColor: "#F5F5F5",
         chipBg: "#ffffff",
         chipText: "#111111",
-        image: { src: "/media/images/OLP0fHzV0EgKrVbDywckzcz0x8.png" },
+        image: { src: "/media/images/OLP0fHzV0EgKrVbDywckzcz0x8.webp" },
     },
     hdfc: {
         title: "HDFC MyCards",
@@ -93,7 +93,7 @@ const CASES: Record<string, any> = {
         textColor: "#ffffff",
         chipBg: "#ffffff",
         chipText: "#004C8F",
-        image: { src: "/media/images/m3qr72m2ikVNBervkO1x8XFXjvY.png" },
+        image: { src: "/media/images/m3qr72m2ikVNBervkO1x8XFXjvY.webp" },
     },
 }
 

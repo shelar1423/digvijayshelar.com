@@ -533,7 +533,7 @@ function Card({ project, index, isLast, heightCss, stickyTop, tabWidth, isMobile
                             ) : imgSrc && String(imgSrc).includes("5faovxvFbuZ0ZJ8M4eUpXSQUS6M") ? (
                                 <SyncThumbnailMotion image={imgSrc} alt={title} />
                             ) : imgSrc ? (
-                                <img
+                                <img loading="lazy" decoding="async"
                                     src={imgSrc}
                                     alt={title}
                                     style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
@@ -562,7 +562,7 @@ function StickyBgImage({ src, fit, stickyTop }: any) {
                 pointerEvents: "none",
             }}
         >
-            <img
+            <img loading="lazy" decoding="async"
                 src={src}
                 alt=""
                 style={{
@@ -898,8 +898,8 @@ addPropertyControls(StackedProjectCards, {
 
 
 
-const ORIGINAL = "/media/images/CL6n25mhHo2a0y9hox8jqUwOeWs.png"
-const SCENE = "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 2324 1411\" preserveAspectRatio=\"xMidYMid slice\" width=\"100%\" height=\"100%\" role=\"img\" aria-label=\"HDFC Bank cards gently floating above the original tiled floor\">\n  <defs>\n    <path id=\"card-silhouette\" d=\"M 1302.3 409.0 L 1295.3 411.0 L 1011.3 551.0 L 853.3 627.0 L 844.3 635.0 L 842.3 639.0 L 842.3 649.0 L 901.3 826.0 L 901.3 830.0 L 895.3 842.0 L 895.3 844.0 L 890.3 854.0 L 886.3 866.0 L 883.3 871.0 L 883.3 873.0 L 881.3 876.0 L 881.3 878.0 L 879.3 881.0 L 879.3 883.0 L 877.3 886.0 L 877.3 888.0 L 875.3 891.0 L 871.3 903.0 L 868.3 908.0 L 866.3 914.0 L 867.3 923.0 L 874.3 931.0 L 881.3 934.0 L 940.3 951.0 L 936.3 957.0 L 888.3 1014.0 L 886.3 1018.0 L 886.3 1027.0 L 888.3 1032.0 L 893.3 1037.0 L 929.3 1062.0 L 1094.3 1175.0 L 1278.3 1303.0 L 1319.3 1331.0 L 1325.3 1334.0 L 1336.7 1334.0 L 1341.7 1332.0 L 1346.7 1328.0 L 1354.7 1316.0 L 1366.7 1301.0 L 1368.7 1297.0 L 1377.7 1286.0 L 1383.7 1276.0 L 1433.7 1209.0 L 1437.7 1202.0 L 1443.7 1195.0 L 1452.7 1181.0 L 1456.7 1177.0 L 1465.7 1163.0 L 1474.7 1152.0 L 1478.7 1145.0 L 1503.7 1112.0 L 1504.7 1109.0 L 1510.7 1101.0 L 1511.7 1094.0 L 1509.7 1088.0 L 1504.7 1083.0 L 1414.7 1024.0 L 1418.7 1012.0 L 1418.7 1009.0 L 1421.7 1002.0 L 1421.7 999.0 L 1424.7 992.0 L 1424.7 989.0 L 1427.7 982.0 L 1427.7 979.0 L 1431.7 969.0 L 1433.7 959.0 L 1436.7 952.0 L 1436.7 949.0 L 1441.7 934.0 L 1441.7 931.0 L 1443.7 928.0 L 1445.7 918.0 L 1448.7 911.0 L 1448.7 908.0 L 1454.7 890.0 L 1454.7 887.0 L 1456.7 884.0 L 1456.7 881.0 L 1459.7 874.0 L 1459.7 871.0 L 1461.7 867.0 L 1461.7 864.0 L 1463.7 860.0 L 1465.7 850.0 L 1469.7 840.0 L 1469.7 837.0 L 1478.7 810.0 L 1478.7 807.0 L 1482.7 797.0 L 1482.7 793.0 L 1483.7 792.0 L 1483.7 789.0 L 1482.7 788.0 L 1483.7 786.0 L 1481.7 782.0 L 1477.7 778.0 L 1473.7 776.0 L 1344.7 743.0 L 1423.7 705.0 L 1426.7 703.0 L 1431.7 697.0 L 1432.7 695.0 L 1432.7 691.0 L 1433.7 690.0 L 1433.7 686.0 L 1432.7 685.0 L 1432.7 682.0 L 1429.7 677.0 L 1429.7 675.0 L 1426.7 670.0 L 1426.7 668.0 L 1423.7 663.0 L 1423.7 661.0 L 1420.7 656.0 L 1418.7 649.0 L 1409.7 630.0 L 1407.7 623.0 L 1400.7 609.0 L 1398.7 602.0 L 1394.7 595.0 L 1394.7 593.0 L 1391.7 588.0 L 1391.7 586.0 L 1388.7 581.0 L 1388.7 579.0 L 1379.7 560.0 L 1379.7 558.0 L 1375.7 551.0 L 1375.7 549.0 L 1372.7 544.0 L 1372.7 542.0 L 1369.7 537.0 L 1369.7 535.0 L 1366.7 530.0 L 1363.7 521.0 L 1359.7 514.0 L 1357.7 507.0 L 1350.7 493.0 L 1350.7 491.0 L 1341.7 472.0 L 1339.7 465.0 L 1334.7 456.0 L 1334.7 454.0 L 1331.7 449.0 L 1331.7 447.0 L 1325.7 435.0 L 1325.7 433.0 L 1322.7 428.0 L 1319.7 419.0 L 1317.7 415.0 L 1313.7 411.0 L 1307.7 409.0 Z\"/>\n    <clipPath id=\"cards-clip\" clipPathUnits=\"userSpaceOnUse\"><use href=\"#card-silhouette\"/></clipPath>\n    <mask id=\"old-cards-erase\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"2324\" height=\"1411\"><use href=\"#card-silhouette\" fill=\"white\" stroke=\"white\" stroke-width=\"14\" stroke-linejoin=\"round\"/></mask>\n    <clipPath id=\"logo-clip\" clipPathUnits=\"userSpaceOnUse\"><rect x=\"686\" y=\"150\" width=\"874\" height=\"176\"/></clipPath>\n  </defs>\n  <!-- Keep every original background pixel outside the isolated card stack. -->\n  <image id=\"fixed-background\" href=\"/media/images/CL6n25mhHo2a0y9hox8jqUwOeWs.png\" x=\"0\" y=\"0\" width=\"2324\" height=\"1411\"/>\n  <!-- Reconstruct the clean surface only where the original cards occupied it. -->\n  <g id=\"clean-card-backdrop\" mask=\"url(#old-cards-erase)\">\n    <rect width=\"2324\" height=\"1411\" fill=\"#f1f7fd\"/>\n    <image id=\"fixed-floor\" href=\"/media/images/m3qr72m2ikVNBervkO1x8XFXjvY.png\" x=\"0\" y=\"806\" width=\"2324\" height=\"897.706\" preserveAspectRatio=\"none\"/>\n  </g>\n  <g id=\"fixed-logo\" clip-path=\"url(#logo-clip)\"><image href=\"/media/images/CL6n25mhHo2a0y9hox8jqUwOeWs.png\" x=\"0\" y=\"0\" width=\"2324\" height=\"1411\"/></g>\n  <g id=\"card-stack\"><image id=\"preserved-card-pixels\" href=\"/media/images/CL6n25mhHo2a0y9hox8jqUwOeWs.png\" x=\"0\" y=\"0\" width=\"2324\" height=\"1411\" clip-path=\"url(#cards-clip)\"/></g>\n</svg>"
+const ORIGINAL = "/media/images/CL6n25mhHo2a0y9hox8jqUwOeWs.webp"
+const SCENE = "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 2324 1411\" preserveAspectRatio=\"xMidYMid slice\" width=\"100%\" height=\"100%\" role=\"img\" aria-label=\"HDFC Bank cards gently floating above the original tiled floor\">\n  <defs>\n    <path id=\"card-silhouette\" d=\"M 1302.3 409.0 L 1295.3 411.0 L 1011.3 551.0 L 853.3 627.0 L 844.3 635.0 L 842.3 639.0 L 842.3 649.0 L 901.3 826.0 L 901.3 830.0 L 895.3 842.0 L 895.3 844.0 L 890.3 854.0 L 886.3 866.0 L 883.3 871.0 L 883.3 873.0 L 881.3 876.0 L 881.3 878.0 L 879.3 881.0 L 879.3 883.0 L 877.3 886.0 L 877.3 888.0 L 875.3 891.0 L 871.3 903.0 L 868.3 908.0 L 866.3 914.0 L 867.3 923.0 L 874.3 931.0 L 881.3 934.0 L 940.3 951.0 L 936.3 957.0 L 888.3 1014.0 L 886.3 1018.0 L 886.3 1027.0 L 888.3 1032.0 L 893.3 1037.0 L 929.3 1062.0 L 1094.3 1175.0 L 1278.3 1303.0 L 1319.3 1331.0 L 1325.3 1334.0 L 1336.7 1334.0 L 1341.7 1332.0 L 1346.7 1328.0 L 1354.7 1316.0 L 1366.7 1301.0 L 1368.7 1297.0 L 1377.7 1286.0 L 1383.7 1276.0 L 1433.7 1209.0 L 1437.7 1202.0 L 1443.7 1195.0 L 1452.7 1181.0 L 1456.7 1177.0 L 1465.7 1163.0 L 1474.7 1152.0 L 1478.7 1145.0 L 1503.7 1112.0 L 1504.7 1109.0 L 1510.7 1101.0 L 1511.7 1094.0 L 1509.7 1088.0 L 1504.7 1083.0 L 1414.7 1024.0 L 1418.7 1012.0 L 1418.7 1009.0 L 1421.7 1002.0 L 1421.7 999.0 L 1424.7 992.0 L 1424.7 989.0 L 1427.7 982.0 L 1427.7 979.0 L 1431.7 969.0 L 1433.7 959.0 L 1436.7 952.0 L 1436.7 949.0 L 1441.7 934.0 L 1441.7 931.0 L 1443.7 928.0 L 1445.7 918.0 L 1448.7 911.0 L 1448.7 908.0 L 1454.7 890.0 L 1454.7 887.0 L 1456.7 884.0 L 1456.7 881.0 L 1459.7 874.0 L 1459.7 871.0 L 1461.7 867.0 L 1461.7 864.0 L 1463.7 860.0 L 1465.7 850.0 L 1469.7 840.0 L 1469.7 837.0 L 1478.7 810.0 L 1478.7 807.0 L 1482.7 797.0 L 1482.7 793.0 L 1483.7 792.0 L 1483.7 789.0 L 1482.7 788.0 L 1483.7 786.0 L 1481.7 782.0 L 1477.7 778.0 L 1473.7 776.0 L 1344.7 743.0 L 1423.7 705.0 L 1426.7 703.0 L 1431.7 697.0 L 1432.7 695.0 L 1432.7 691.0 L 1433.7 690.0 L 1433.7 686.0 L 1432.7 685.0 L 1432.7 682.0 L 1429.7 677.0 L 1429.7 675.0 L 1426.7 670.0 L 1426.7 668.0 L 1423.7 663.0 L 1423.7 661.0 L 1420.7 656.0 L 1418.7 649.0 L 1409.7 630.0 L 1407.7 623.0 L 1400.7 609.0 L 1398.7 602.0 L 1394.7 595.0 L 1394.7 593.0 L 1391.7 588.0 L 1391.7 586.0 L 1388.7 581.0 L 1388.7 579.0 L 1379.7 560.0 L 1379.7 558.0 L 1375.7 551.0 L 1375.7 549.0 L 1372.7 544.0 L 1372.7 542.0 L 1369.7 537.0 L 1369.7 535.0 L 1366.7 530.0 L 1363.7 521.0 L 1359.7 514.0 L 1357.7 507.0 L 1350.7 493.0 L 1350.7 491.0 L 1341.7 472.0 L 1339.7 465.0 L 1334.7 456.0 L 1334.7 454.0 L 1331.7 449.0 L 1331.7 447.0 L 1325.7 435.0 L 1325.7 433.0 L 1322.7 428.0 L 1319.7 419.0 L 1317.7 415.0 L 1313.7 411.0 L 1307.7 409.0 Z\"/>\n    <clipPath id=\"cards-clip\" clipPathUnits=\"userSpaceOnUse\"><use href=\"#card-silhouette\"/></clipPath>\n    <mask id=\"old-cards-erase\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"2324\" height=\"1411\"><use href=\"#card-silhouette\" fill=\"white\" stroke=\"white\" stroke-width=\"14\" stroke-linejoin=\"round\"/></mask>\n    <clipPath id=\"logo-clip\" clipPathUnits=\"userSpaceOnUse\"><rect x=\"686\" y=\"150\" width=\"874\" height=\"176\"/></clipPath>\n  </defs>\n  <!-- Keep every original background pixel outside the isolated card stack. -->\n  <image id=\"fixed-background\" href=\"/media/images/CL6n25mhHo2a0y9hox8jqUwOeWs.webp\" x=\"0\" y=\"0\" width=\"2324\" height=\"1411\"/>\n  <!-- Reconstruct the clean surface only where the original cards occupied it. -->\n  <g id=\"clean-card-backdrop\" mask=\"url(#old-cards-erase)\">\n    <rect width=\"2324\" height=\"1411\" fill=\"#f1f7fd\"/>\n    <image id=\"fixed-floor\" href=\"/media/images/m3qr72m2ikVNBervkO1x8XFXjvY.webp\" x=\"0\" y=\"806\" width=\"2324\" height=\"897.706\" preserveAspectRatio=\"none\"/>\n  </g>\n  <g id=\"fixed-logo\" clip-path=\"url(#logo-clip)\"><image href=\"/media/images/CL6n25mhHo2a0y9hox8jqUwOeWs.webp\" x=\"0\" y=\"0\" width=\"2324\" height=\"1411\"/></g>\n  <g id=\"card-stack\"><image id=\"preserved-card-pixels\" href=\"/media/images/CL6n25mhHo2a0y9hox8jqUwOeWs.webp\" x=\"0\" y=\"0\" width=\"2324\" height=\"1411\" clip-path=\"url(#cards-clip)\"/></g>\n</svg>"
 
 type HdfcMotionProps = {
     image?: string | { src: string }
@@ -955,7 +955,7 @@ function HdfcThumbnailMotion({ image, alt = "HDFC MyCards", enabled = true, dura
     const still = isCanvas || !enabled || reduced
     return (
         <div ref={host} role="img" aria-label={alt} style={{ ...style, width: "100%", height: "100%", position: "relative", overflow: "hidden" }}>
-            {still ? <img src={src} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} /> : <>
+            {still ? <img loading="lazy" decoding="async" src={src} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} /> : <>
                 <style dangerouslySetInnerHTML={{ __html: `
                     #hdfc${id}-scene > svg { display:block; width:100%; height:100%; }
                     #hdfc${id}-card-stack {
@@ -1085,11 +1085,11 @@ function ProjectThumbnailVideo({ src, poster, alt }: { src: string; poster?: str
     React.useEffect(() => { setFailed(false); setFallbackFailed(false) }, [src])
     const style: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", display: "block", pointerEvents: "none" }
     return <div ref={host} style={{ width: "100%", height: "100%", position: "relative", overflow: "hidden" }}>
-        {poster && <img src={poster} alt={alt} style={style} />}
+        {poster && <img loading="lazy" decoding="async" src={poster} alt={alt} style={style} />}
         {(!canvas || !poster) && <video ref={video} src={src} poster={poster} aria-label={poster ? undefined : alt} aria-hidden={!!poster} muted loop playsInline preload="metadata" controls={false}
             onError={() => setFailed(true)} style={{ ...style, position: "absolute", inset: 0, opacity: failed || showFallback ? 0 : 1 }} />}
         {showFallback && (motionFallback ? <div aria-hidden={!!poster} style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>{motionFallback}</div> :
-            <img src={animation} alt={poster ? "" : alt} aria-hidden={!!poster} onError={() => setFallbackFailed(true)}
+            <img loading="lazy" decoding="async" src={animation} alt={poster ? "" : alt} aria-hidden={!!poster} onError={() => setFallbackFailed(true)}
                 style={{ ...style, position: "absolute", inset: 0 }} />)}
     </div>
 }
@@ -1143,7 +1143,7 @@ function SyncThumbnailMotion({ image, alt }: { image: string; alt: string }) {
     const state = running && backgroundReady ? "running" : "paused"
     return (
         <div ref={host} className="spc-breezy-media" style={{ width: "100%", height: "100%", position: "relative", overflow: "hidden" }}>
-            <img className="spc-breezy-photo" src={image} alt={alt} onLoad={() => setLoaded(true)}
+            <img loading="lazy" decoding="async" className="spc-breezy-photo" src={image} alt={alt} onLoad={() => setLoaded(true)}
                 style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             {!canvas && !reduced && loaded && !failed && <>
                 <style dangerouslySetInnerHTML={{ __html: `
@@ -1186,7 +1186,7 @@ function SyncThumbnailMotion({ image, alt }: { image: string; alt: string }) {
                     </defs>
                     <g mask={`url(#${id}-erase)`}>
                         <rect width={2324} height={1411} fill="#f1f7fd" />
-                        <image href="/media/images/lM1MHBgpS7cG6PJZiyrD3hBlIw.png"
+                        <image href="/media/images/lM1MHBgpS7cG6PJZiyrD3hBlIw.webp"
                             x={0} y={620} width={2324} height={1356} preserveAspectRatio="none"
                             onLoad={() => setBackgroundReady(true)} onError={() => setFailed(true)} />
                     </g>
@@ -1254,7 +1254,7 @@ function SvarootsThumbnailMotion({ image, alt }: { image: string; alt: string })
     const source = <image href={image} x={0} y={0} width={3840} height={2160} />
     return (
         <div ref={host} className="spc-breezy-media" style={{ width: "100%", height: "100%", position: "relative", overflow: "hidden" }}>
-            <img className="spc-breezy-photo" src={image} alt={alt} onLoad={() => setLoaded(true)}
+            <img loading="lazy" decoding="async" className="spc-breezy-photo" src={image} alt={alt} onLoad={() => setLoaded(true)}
                 style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             {!canvas && !reduced && loaded && <>
                 <style dangerouslySetInnerHTML={{ __html: `
@@ -1328,7 +1328,7 @@ function BreezyThumbnailVideo({ image, alt }: { image: string; alt: string }) {
     const [failed, setFailed] = React.useState(false)
     const screenMask = "url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%222934%22%20height%3D%222144%22%20viewBox%3D%220%200%202934%202144%22%3E%3Cdefs%3E%3Cfilter%20id%3D%22edge%22%20x%3D%22-5%25%22%20y%3D%22-5%25%22%20width%3D%22110%25%22%20height%3D%22110%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%220.85%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M521%20462%20L1666%20378%20C1687%20375%201695%20395%201698%20417%20L1834%201045%20C1838%201065%201828%201076%201804%201079%20L657%201238%20C636%201241%20623%201230%20619%201208%20L492%20500%20C488%20478%20498%20464%20521%20462%20Z%22%20fill%3D%22white%22%20stroke%3D%22white%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20filter%3D%22url(%23edge)%22%2F%3E%3C%2Fsvg%3E)"
     const canvas = RenderTarget.current() === RenderTarget.canvas
-    const src = "https://res.cloudinary.com/dv5hapwlg/video/upload/v1790406254/demo1_cvv7s3.mp4"
+    const src = "https://res.cloudinary.com/dv5hapwlg/video/upload/q_auto,w_1280/v1790406254/demo1_cvv7s3.mp4"
     const { blocked, active } = useThumbnailPlayback(video, host, src, canvas)
     const [fallbackFailed, setFallbackFailed] = React.useState(false)
     const animation = thumbnailAnimationUrl(src, 640)
@@ -1345,7 +1345,7 @@ function BreezyThumbnailVideo({ image, alt }: { image: string; alt: string }) {
 
     return (
         <div ref={host} className="spc-breezy-media" style={{ width: "100%", height: "100%", position: "relative", overflow: "hidden" }}>
-            <img className="spc-breezy-photo" src={image} alt={alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+            <img loading="lazy" decoding="async" className="spc-breezy-photo" src={image} alt={alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             {!canvas && (!failed || showFallback) && (
                 <div aria-hidden="true" style={{
                     position: "absolute", width: 2934, height: 2144, left: "50%", top: "50%",
@@ -1366,7 +1366,7 @@ function BreezyThumbnailVideo({ image, alt }: { image: string; alt: string }) {
                             onLoadedData={() => setReady(true)} onError={() => setFailed(true)}
                             style={{ width: "100%", height: "100%", objectFit: "cover", display: "block", opacity: failed || showFallback ? 0 : 1 }}
                         />
-                        {showFallback && <img src={animation} alt="" aria-hidden="true" className="spc-breezy-photo"
+                        {showFallback && <img loading="lazy" decoding="async" src={animation} alt="" aria-hidden="true" className="spc-breezy-photo"
                             onError={() => setFallbackFailed(true)}
                             style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", display: "block" }} />}
                     </div>
@@ -1384,7 +1384,7 @@ function HotWheelsThumbnailVideo({ image, alt }: { image: string; alt: string })
     const [ready, setReady] = React.useState(false)
     const [failed, setFailed] = React.useState(false)
     const canvas = RenderTarget.current() === RenderTarget.canvas
-    const src = "https://res.cloudinary.com/devwmmx5j/video/upload/v1790170031/ScreenRecording_09-23-2026_18-56-07_1_c8i5kl.mov"
+    const src = "https://res.cloudinary.com/devwmmx5j/video/upload/q_auto,w_1280/v1790170031/ScreenRecording_09-23-2026_18-56-07_1_c8i5kl.mp4"
     const { blocked, active } = useThumbnailPlayback(video, host, src, canvas)
     const [fallbackFailed, setFallbackFailed] = React.useState(false)
     const animation = thumbnailAnimationUrl(src, 320)
@@ -1401,7 +1401,7 @@ function HotWheelsThumbnailVideo({ image, alt }: { image: string; alt: string })
 
     return (
         <div ref={host} className="spc-breezy-media" style={{ width: "100%", height: "100%", position: "relative", overflow: "hidden" }}>
-            <img className="spc-breezy-photo" src={image} alt={alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+            <img loading="lazy" decoding="async" className="spc-breezy-photo" src={image} alt={alt} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             {!canvas && (!failed || showFallback) && (
                 <div aria-hidden="true" style={{
                     position: "absolute", width: 1672, height: 941, left: "50%", top: "50%",
@@ -1418,7 +1418,7 @@ function HotWheelsThumbnailVideo({ image, alt }: { image: string; alt: string })
                             onLoadedData={() => setReady(true)} onError={() => setFailed(true)}
                             style={{ width: "100%", height: "100%", objectFit: "cover", display: "block", opacity: failed || showFallback ? 0 : 1 }}
                         />
-                        {showFallback && <img src={animation} alt="" aria-hidden="true" className="spc-breezy-photo"
+                        {showFallback && <img loading="lazy" decoding="async" src={animation} alt="" aria-hidden="true" className="spc-breezy-photo"
                             onError={() => setFallbackFailed(true)}
                             style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", display: "block" }} />}
                     </div>

@@ -173,7 +173,7 @@ function ScreenTile({
                             style={{ width: "100%", height: "100%", objectFit: (objectFit as any) || "cover", display: "block" }}
                         />
                     ) : (
-                        <img
+                        <img loading="lazy" decoding="async"
                             src={image}
                             alt={caption}
                             style={{ width: "100%", height: "100%", objectFit: (objectFit as any) || "cover", display: "block" }}

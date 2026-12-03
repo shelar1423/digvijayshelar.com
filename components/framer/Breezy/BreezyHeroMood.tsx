@@ -32,12 +32,12 @@ type Region = "abroad" | "india"
 type Product = { name: string; tag: string; img: string; region: Region; good: string[]; gap: string; price: string }
 
 const PRODUCTS: Product[] = [
-    { name: "Happlyz Lorio", tag: "Smart breathing trainer for kids", img: fu("7QTx7yykNV6VIYTpy5MEe949CU.png"), region: "abroad", good: ["Digital games", "Adaptive feedback"], gap: "Needs its own branded device", price: "Highly expensive" },
-    { name: "Playphysio", tag: "Interactive breathing trainer", img: fu("p6krJfIS7W6Cz9sOvVAavZ0M1s.png"), region: "abroad", good: ["Game-based exercises", "Real-time feedback"], gap: "Built for long-term clinical use", price: "Expensive" },
-    { name: "OmniFlow", tag: "Digital respiratory training system", img: fu("okTqVmaYSwIlmPaAJvv3HGzuzg.png"), region: "abroad", good: ["App-based training", "Tracks progress"], gap: "Limited availability", price: "High cost" },
-    { name: "3-Ball Spirometer", tag: "Simple breathing exercise device", img: fu("pgHkn3M0ucrEd5YnkVNfDnRUdDU.png"), region: "india", good: ["Widely available", "Low cost"], gap: "No play, sterile and clinical", price: "₹100 to ₹500" },
-    { name: "Aerobika", tag: "Portable airway clearance device", img: fu("xoPcZR2uXgtGOS3nwlXCsfXRkhQ.png"), region: "india", good: ["Widely available in India", "Functional"], gap: "No emotional engagement", price: "Relatively expensive" },
-    { name: "Air Physio", tag: "Drug-free respiratory therapy device", img: fu("ovenSJGMjUN84YKeNjRnPXCRGbg.png"), region: "india", good: ["Drug-free therapy", "Effective"], gap: "Boring for children, imported", price: "Expensive" },
+    { name: "Happlyz Lorio", tag: "Smart breathing trainer for kids", img: fu("7QTx7yykNV6VIYTpy5MEe949CU.webp"), region: "abroad", good: ["Digital games", "Adaptive feedback"], gap: "Needs its own branded device", price: "Highly expensive" },
+    { name: "Playphysio", tag: "Interactive breathing trainer", img: fu("p6krJfIS7W6Cz9sOvVAavZ0M1s.webp"), region: "abroad", good: ["Game-based exercises", "Real-time feedback"], gap: "Built for long-term clinical use", price: "Expensive" },
+    { name: "OmniFlow", tag: "Digital respiratory training system", img: fu("okTqVmaYSwIlmPaAJvv3HGzuzg.webp"), region: "abroad", good: ["App-based training", "Tracks progress"], gap: "Limited availability", price: "High cost" },
+    { name: "3-Ball Spirometer", tag: "Simple breathing exercise device", img: fu("pgHkn3M0ucrEd5YnkVNfDnRUdDU.webp"), region: "india", good: ["Widely available", "Low cost"], gap: "No play, sterile and clinical", price: "₹100 to ₹500" },
+    { name: "Aerobika", tag: "Portable airway clearance device", img: fu("xoPcZR2uXgtGOS3nwlXCsfXRkhQ.webp"), region: "india", good: ["Widely available in India", "Functional"], gap: "No emotional engagement", price: "Relatively expensive" },
+    { name: "Air Physio", tag: "Drug-free respiratory therapy device", img: fu("ovenSJGMjUN84YKeNjRnPXCRGbg.webp"), region: "india", good: ["Drug-free therapy", "Effective"], gap: "Boring for children, imported", price: "Expensive" },
 ]
 
 const REGION = {

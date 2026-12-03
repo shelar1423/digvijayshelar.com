@@ -37,42 +37,42 @@ const LINE = "rgb(226, 232, 242)"
 
 const fu = (f: string) => `/media/images/${f}`
 const VIDEOS = [
-    "https://res.cloudinary.com/dv5hapwlg/video/upload/v1790406254/demo1_cvv7s3.mp4",
-    "https://res.cloudinary.com/dv5hapwlg/video/upload/v1790406272/demo2_utql1a.mp4",
-    "https://res.cloudinary.com/dv5hapwlg/video/upload/v1790406224/demo3_tscica.mp4",
-    "https://res.cloudinary.com/dv5hapwlg/video/upload/v1790406221/demo4_unmt4w.mp4",
+    "https://res.cloudinary.com/dv5hapwlg/video/upload/q_auto,w_1280/v1790406254/demo1_cvv7s3.mp4",
+    "https://res.cloudinary.com/dv5hapwlg/video/upload/q_auto,w_1280/v1790406272/demo2_utql1a.mp4",
+    "https://res.cloudinary.com/dv5hapwlg/video/upload/q_auto,w_1280/v1790406224/demo3_tscica.mp4",
+    "https://res.cloudinary.com/dv5hapwlg/video/upload/q_auto,w_1280/v1790406221/demo4_unmt4w.mp4",
 ]
 const VIDEO = (n: number) => VIDEOS[n - 1]
 
 const A = {
-    behaviours: fu("7lJ9IsB7rIVCUWRR3yKxYQQs4DE.png"),
-    lungs: fu("GfWNiXtm3XKSO6OflGnwDC3iZpI.png"),
-    kids: fu("GGLauAhINZIpwqWdjNW0Q1ADE0.png"),
-    doctor: fu("o1MjJsley3mvhMCdzDJ8z5XdVYw.png"),
-    confused: fu("YME4bdTqfX5NV5o4Qgo4fiQ2kw.png"),
-    lorio: fu("7QTx7yykNV6VIYTpy5MEe949CU.png"),
-    playphysio: fu("p6krJfIS7W6Cz9sOvVAavZ0M1s.png"),
-    omniflow: fu("okTqVmaYSwIlmPaAJvv3HGzuzg.png"),
-    spirometer: fu("pgHkn3M0ucrEd5YnkVNfDnRUdDU.png"),
-    aerobika: fu("xoPcZR2uXgtGOS3nwlXCsfXRkhQ.png"),
-    airphysio: fu("ovenSJGMjUN84YKeNjRnPXCRGbg.png"),
-    pubmed: fu("nAkKkGog40wP1xRTmGGgR8GrHXk.png"),
-    scholar: fu("WSCfjRNpb8om3U4sMuLVchgnbw.png"),
-    acm: fu("r0Wqj2gYIelJ9oUT8tGrSiuBYS0.png"),
-    sciencedirect: fu("cKRirwObiMKT1QICXpaIG4kNRuc.png"),
-    cochrane: fu("OtYzNxMUcSKxrPLIP79Vh7jPcng.png"),
-    oppKid: fu("W9S0nTKJl7nlBzIhKjLP7ajYBA.png"),
+    behaviours: fu("7lJ9IsB7rIVCUWRR3yKxYQQs4DE.webp"),
+    lungs: fu("GfWNiXtm3XKSO6OflGnwDC3iZpI.webp"),
+    kids: fu("GGLauAhINZIpwqWdjNW0Q1ADE0.webp"),
+    doctor: fu("o1MjJsley3mvhMCdzDJ8z5XdVYw.webp"),
+    confused: fu("YME4bdTqfX5NV5o4Qgo4fiQ2kw.webp"),
+    lorio: fu("7QTx7yykNV6VIYTpy5MEe949CU.webp"),
+    playphysio: fu("p6krJfIS7W6Cz9sOvVAavZ0M1s.webp"),
+    omniflow: fu("okTqVmaYSwIlmPaAJvv3HGzuzg.webp"),
+    spirometer: fu("pgHkn3M0ucrEd5YnkVNfDnRUdDU.webp"),
+    aerobika: fu("xoPcZR2uXgtGOS3nwlXCsfXRkhQ.webp"),
+    airphysio: fu("ovenSJGMjUN84YKeNjRnPXCRGbg.webp"),
+    pubmed: fu("nAkKkGog40wP1xRTmGGgR8GrHXk.webp"),
+    scholar: fu("WSCfjRNpb8om3U4sMuLVchgnbw.webp"),
+    acm: fu("r0Wqj2gYIelJ9oUT8tGrSiuBYS0.webp"),
+    sciencedirect: fu("cKRirwObiMKT1QICXpaIG4kNRuc.webp"),
+    cochrane: fu("OtYzNxMUcSKxrPLIP79Vh7jPcng.webp"),
+    oppKid: fu("W9S0nTKJl7nlBzIhKjLP7ajYBA.webp"),
     mech: [
-        fu("QdndT6NQMyXq5jNOfZ5DZqyFnYU.png"),
-        fu("MJyCLaiqXqMXU46tdQUmGaNuOQ.png"),
-        fu("Gga79nWwDskr95kaRYnXFxXatY.png"),
-        fu("G4vuc74SMI7H1dg7jDLRXHt7ehM.png"),
+        fu("QdndT6NQMyXq5jNOfZ5DZqyFnYU.webp"),
+        fu("MJyCLaiqXqMXU46tdQUmGaNuOQ.webp"),
+        fu("Gga79nWwDskr95kaRYnXFxXatY.webp"),
+        fu("G4vuc74SMI7H1dg7jDLRXHt7ehM.webp"),
     ],
     poster: [
-        fu("cLl1304QoH175OefDTPCbUxMeM.jpg"),
-        fu("3RxlqikfFVu98YwD9KpXQJ7ludQ.jpg"),
-        fu("5ywShz5g3C3eXFJsiOrynQUeLpA.jpg"),
-        fu("GZoKZ4QhNqdUIIK5gaZBtk.jpg"),
+        fu("cLl1304QoH175OefDTPCbUxMeM.webp"),
+        fu("3RxlqikfFVu98YwD9KpXQJ7ludQ.webp"),
+        fu("5ywShz5g3C3eXFJsiOrynQUeLpA.webp"),
+        fu("GZoKZ4QhNqdUIIK5gaZBtk.webp"),
     ],
     sketch: [
         fu("yGoXGRIKDNksGK9g9W7ChkDdLDw.svg"),
@@ -89,7 +89,7 @@ const SPRITE_IDS: Record<string, string[]> = {
     bird: ["Fi9VPsDXupIaH4SWAqjgnInUSzw", "AUAtwd7nxoDUkx1mJ3aE23F3Pk", "u9JNM17vzBmmWD59jKuYqEj6gGE", "Sy40zU7BXRB3EsAy7Pe8Vk34", "yrHAC4EbiiDEuX7YqthD0Jhf2I", "6ypwFB9lzWyEqoCEyhrFIdmTs", "4qsZSFbFmXUvX9HYmkFrhDCTWOI", "uPg1VFfY3CEw8VU20AC7x4wlg0", "zfps1XIVLqoRWcQF4pZ9P2P9aTA", "978YHVvPLyvp4Su6tR1Ahzde8"],
     butterfly: ["n40moLoURy38VSkrKLEfwqTOYdI", "6A9uvuWkMziadbjXsc84Web0c", "jyCWm5xT3ZwXp1EaHUcezK7LubQ", "w98rAs4iK8txcNy7S9YAP7D6Xo", "kqgeQikxKznpkNPY83vf4h3ETw", "CpKTpU3WsXn6kEkn4Vvff0O8", "sUeBlRq9VSsccjDqmeoMWPGhhWY", "Cki6VxEwKsQFzpM6TT1KgLgHCc", "LgMOg6N1X6V6MZ7c9T291Jw4TQ", "54NY1g4HvdjaGIwv6m4lyuPmk"],
 }
-const sprite = (k: string, i: number) => fu(SPRITE_IDS[k][i] + ".png")
+const sprite = (k: string, i: number) => fu(SPRITE_IDS[k][i] + ".webp")
 
 // shared bits
 
@@ -263,7 +263,7 @@ function BehViz({ k }: { k: string }) {
 export function BehaviourArt() {
     return (
         <Live className="bzp-beh" amount={0.3}>
-            <img
+            <img loading="lazy" decoding="async"
                 src={A.behaviours}
                 alt="Strength, Duration, Steadiness and Pattern: how strongly the child blows, how long the breath is maintained, how consistently the airflow is controlled, and how the child sequences their breaths."
                 style={{ display: "block", width: "100%", height: "auto" }}
@@ -326,7 +326,7 @@ export function ProblemBlock() {
                 <div className="bzp-2">
                     <div className="bzp-white">
                         <div className="bzp-stat">
-                            <img src={A.lungs} alt="" style={{ width: 86 }} />
+                            <img loading="lazy" decoding="async" src={A.lungs} alt="" style={{ width: 86 }} />
                             <div>
                                 <div className="bzp-big">7.9%</div>
                                 <p style={txt(14.5)}>
@@ -350,7 +350,7 @@ export function ProblemBlock() {
                     </div>
                     <div className="bzp-white">
                         <div className="bzp-stat">
-                            <img src={A.kids} alt="" style={{ width: 132 }} />
+                            <img loading="lazy" decoding="async" src={A.kids} alt="" style={{ width: 132 }} />
                             <div>
                                 <div className="bzp-big">1.6L+</div>
                                 <p style={txt(14.5)}>children included across 33 studies</p>
@@ -374,7 +374,7 @@ export function ProblemBlock() {
                 <div className="bzp-panel bzp-doc" style={{ background: TINT_BLUE }}>
                     <div className="bzp-cardtitle">A doctor explaining a child how to operate it</div>
                     <div className="bzp-doc-body">
-                        <img src={A.doctor} alt="A doctor explaining to a child" className="bzp-doc-img" />
+                        <img loading="lazy" decoding="async" src={A.doctor} alt="A doctor explaining to a child" className="bzp-doc-img" />
                         <div className="bzp-quotes">
                             {DOCTOR_LINES.map((q, i) => (
                                 <span
@@ -410,7 +410,7 @@ export function ProblemBlock() {
                                 </span>
                             ))}
                         </div>
-                        <img src={A.confused} alt="A confused child" className="bzp-kid-img" />
+                        <img loading="lazy" decoding="async" src={A.confused} alt="A confused child" className="bzp-kid-img" />
                         <span className="bzp-q" style={{ right: "36%", top: "8%", animationDelay: "0s" }}>
                             ?
                         </span>
@@ -451,7 +451,7 @@ export function PedsGames() {
                 <span style={txt(13.5, 400, INK_3)}>Referenced across</span>
                 {SOURCES.map(([n, src]) => (
                     <span key={n} className="bzp-logo" title={n}>
-                        <img src={src} alt={n} />
+                        <img loading="lazy" decoding="async" src={src} alt={n} />
                     </span>
                 ))}
             </div>
@@ -478,7 +478,7 @@ function Product({ p, c, tint, i }: { p: (typeof FOREIGN)[number] | (typeof INDI
     return (
         <div className="bzp-prod">
             <div className="bzp-prod-img" style={{ background: tint }}>
-                <img src={img} alt={name} style={{ animationDelay: `${i * 0.5}s` }} />
+                <img loading="lazy" decoding="async" src={img} alt={name} style={{ animationDelay: `${i * 0.5}s` }} />
             </div>
             <div style={{ padding: "16px 4px 4px" }}>
                 <div style={{ fontFamily: DISPLAY, fontWeight: 600, fontSize: 20, letterSpacing: "-0.02em", color: INK }}>
@@ -565,7 +565,7 @@ export function Opportunity() {
                         →
                     </span>
                     <span className="bzp-opp-glow" aria-hidden="true" />
-                    <img src={A.oppKid} alt="A child with an idea" className="bzp-opp-kid" />
+                    <img loading="lazy" decoding="async" src={A.oppKid} alt="A child with an idea" className="bzp-opp-kid" />
                     <span className="bzp-opp-arrow bzp-opp-out" aria-hidden="true">
                         →
                     </span>
@@ -659,7 +659,7 @@ function MarketRow({ name, ctrl, v, tag, c, r, me }: { name: string; ctrl: strin
             <div className="bzp-mm-name">
                 {me ? (
                     <span className="bzp-mm-av">
-                        <img src={sprite("frog", 1)} alt="" />
+                        <img loading="lazy" decoding="async" src={sprite("frog", 1)} alt="" />
                     </span>
                 ) : null}
                 <span style={{ minWidth: 0 }}>
@@ -898,7 +898,7 @@ function MechMedia({ i, m }: { i: number; m: (typeof MECHS)[number] }) {
                 onPointerMove={(e) => mode === "compare" && e.buttons === 1 && drag(e)}
                 onPointerDown={(e) => mode === "compare" && drag(e)}
             >
-                <img src={A.sketch[i]} alt={`First sketch: ${m.game}`} className="bzp-layer" />
+                <img loading="lazy" decoding="async" src={A.sketch[i]} alt={`First sketch: ${m.game}`} className="bzp-layer" />
                 <div
                     className="bzp-layer"
                     style={{
@@ -1054,7 +1054,7 @@ export function MechanicsBlock() {
                                 onClick={() => setT(i)}
                                 onKeyDown={onKey}
                             >
-                                <img src={A.mech[i]} alt="" className="bzp-mtab-img" />
+                                <img loading="lazy" decoding="async" src={A.mech[i]} alt="" className="bzp-mtab-img" />
                                 <span style={{ ...txt(14.5, 700, t === i ? INK : INK_3), lineHeight: 1.2 }}>{x.game}</span>
                             </button>
                         ))}
@@ -1171,7 +1171,7 @@ export function SpriteSheet() {
                                 setPick(0)
                             }}
                         >
-                            <img src={sprite(c.id, on ? 1 : 0)} alt="" className="bzp-cast-av" />
+                            <img loading="lazy" decoding="async" src={sprite(c.id, on ? 1 : 0)} alt="" className="bzp-cast-av" />
                             <span className="bzp-cast-txt">
                                 <span style={{ ...txt(16, 700, INK), lineHeight: 1.2 }}>{c.name}</span>
                                 <span style={txt(12.5, 600, c.c)}>{c.world}</span>
@@ -1192,7 +1192,7 @@ export function SpriteSheet() {
                 >
                     <div className="bzp-sp-hero">
                         <span className="bzp-sp-circle">
-                            <img key={ch.id + pick} src={sprite(ch.id, pick)} alt={`${ch.name}, ${label.toLowerCase()}`} className="bzp-sp-big" />
+                            <img loading="lazy" decoding="async" key={ch.id + pick} src={sprite(ch.id, pick)} alt={`${ch.name}, ${label.toLowerCase()}`} className="bzp-sp-big" />
                         </span>
                         <div style={{ ...txt(15, 600, INK), marginTop: 10 }} aria-live="polite">
                             {ch.name} · <span style={{ color: ch.c }}>{label}</span>
@@ -1563,7 +1563,7 @@ export function PartsStyle() {
 /* The game's own home screen (Figma: Homepage Background) as the ground the map sits on.
    The patch paints its logo out with the flat sky colour. */
 .bzp-ia-scene { position: absolute; left: 0; right: 0; bottom: 0; aspect-ratio: 1280 / 832; pointer-events: none;
-  background: url(/media/images/L4bpJAlekopQ8lKr7QSGk6BOY.png) center bottom / 100% auto no-repeat; }
+  background: url(/media/images/L4bpJAlekopQ8lKr7QSGk6BOY.webp) center bottom / 100% auto no-repeat; }
 .bzp-ia-scene::after { content: ""; position: absolute; left: 29.5%; top: 1.5%; width: 41%; height: 30%; background: rgb(187, 245, 255); }
 .bzp-ia svg { position: relative; z-index: 1; display: block; width: 100%; height: auto; max-width: 760px; margin: 0 auto; overflow: visible; }
 .bzp-ia-node rect { stroke: #fff; stroke-width: 2.5; filter: drop-shadow(0 3px 6px rgba(23, 60, 80, 0.12)); }

@@ -58,7 +58,7 @@ export default function WadaMarathon(props: WadaMarathonProps) {
             { layer: "LAYER 02", title: "Digital", description: "A companion app with map, stamps, AR frames, audio stories and a growing scrapbook collage." },
             { layer: "LAYER 03", title: "Gamification", description: "Passport, badges, hidden trails and seasonal collectibles create a pride > share > return loop." },
         ],
-        conceptImage = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.jpg", alt: "Concept" },
+        conceptImage = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.webp", alt: "Concept" },
         journeyEyebrow = "How it works",
         journeyTitle = "A seven-step ritual - designed to feel like joining a scavenger myth, not installing another tourism app.",
         steps = [
@@ -114,7 +114,7 @@ export default function WadaMarathon(props: WadaMarathonProps) {
                     ))}
                 </div>
                 <div style={{ marginTop: 80, width: "100%", aspectRatio: conceptImageAspectRatio, borderRadius: conceptImageBorderRadius, overflow: "hidden" }}>
-                    <img src={conceptImage.src} srcSet={conceptImage.srcSet} alt={conceptImage.alt || ""} style={{ width: "100%", height: "100%", objectFit: conceptImageObjectFit }} />
+                    <img loading="lazy" decoding="async" src={conceptImage.src} srcSet={conceptImage.srcSet} alt={conceptImage.alt || ""} style={{ width: "100%", height: "100%", objectFit: conceptImageObjectFit }} />
                 </div>
                 <div style={{ marginTop: 120 }}>
                     <div style={{ ...eyebrowFont, color: maroonAccent, textTransform: "uppercase" as const, letterSpacing: "0.22em", display: "inline-flex", alignItems: "center", gap: 12, marginBottom: 24 }}>

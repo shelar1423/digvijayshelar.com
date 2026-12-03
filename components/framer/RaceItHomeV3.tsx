@@ -92,7 +92,7 @@ const CAMERA_HANDS_CSS = `
 .rh-camera-frame>.rh-sub,.rh-camera-frame>.rh-phones{position:relative;z-index:1}
 .rh-camera-frame>.rh-phones{margin-top:8px}
 .rh-camera-em{color:inherit;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
-.rh-camera-hand{position:absolute;z-index:2;width:196px;height:196px;background-image:url("/media/images/CWTCo7jOpTIxZVM7okm4C5sXTUQ.png");background-size:200% 100%;background-repeat:no-repeat;pointer-events:none}
+.rh-camera-hand{position:absolute;z-index:2;width:196px;height:196px;background-image:url("/media/images/CWTCo7jOpTIxZVM7okm4C5sXTUQ.webp");background-size:200% 100%;background-repeat:no-repeat;pointer-events:none}
 .rh-camera-hand-left{left:-84px;bottom:-26px;background-position:left center}
 .rh-camera-hand-right{right:-50px;top:56px;background-position:right center}
 @media(max-width:800px){
@@ -157,7 +157,7 @@ function BlinkitFilm() {
             <style dangerouslySetInnerHTML={{ __html: FILM_CSS }} />
             <span className="rh-film-wrap">
             <span className="rh-film-peek" aria-hidden="true">
-                <img src="/media/images/3RCpip8nXtwd9BT4pQ5pe8ZGE.jpg" alt="" loading="lazy" />
+                <img src="/media/images/3RCpip8nXtwd9BT4pQ5pe8ZGE.webp" alt="" loading="lazy" />
             </span>
             <button type="button" ref={opener} className="rh-film rv" aria-haspopup="dialog" onClick={() => setOpen(true)}>
                 <span className="rh-film-thumb">
@@ -179,7 +179,7 @@ function BlinkitFilm() {
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
                     </button>
                     <div className="rh-film-box" onClick={(e) => e.stopPropagation()}>
-                        <iframe
+                        <iframe loading="lazy"
                             src={`https://www.youtube-nocookie.com/embed/${FILM_ID}?autoplay=1&rel=0&playsinline=1`}
                             title="How many Hot Wheels fit in a bus stop?"
                             allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
@@ -224,8 +224,8 @@ const MERGE_CSS = `
 `
 
 const MERGE_OLD: [string, string, string][] = [
-    ["N8JtgcmYpEYP2ouy0sezaxyY.png", "Campaign overview", "Cut"],
-    ["aA31EJwZ6g0T7tdzMFmFwlkrJo.png", "Car selection", "Cut"],
+    ["N8JtgcmYpEYP2ouy0sezaxyY.webp", "Campaign overview", "Cut"],
+    ["aA31EJwZ6g0T7tdzMFmFwlkrJo.webp", "Car selection", "Cut"],
 ]
 
 // [number, left %, top %, old screen, where it went] on the final result screen
@@ -258,7 +258,7 @@ function MergeMap() {
                 <p className="rh-kicker">Now · one result screen</p>
                 <div className="rh-mm-after" style={{ marginTop: 12 }}>
                     <div className="rh-mm-phone">
-                        <Phone src={img("SGTzrERCM1qWvfVFcGxRY7L9Y.png")} alt="The final result screen" />
+                        <Phone src={img("SGTzrERCM1qWvfVFcGxRY7L9Y.webp")} alt="The final result screen" />
                         {MERGE_PINS.map(([n, x, y]) => (
                             <span className="rh-mm-pin" key={n} style={{ left: x + "%", top: y + "%" }} aria-hidden="true">
                                 {n}
@@ -299,8 +299,8 @@ const RC_CSS = `
 
 function RewardCompare() {
     const items: [string, string, string, string, string][] = [
-        ["before", "Ji4C7QAR8EpKe6N8L37HLg6Rw.png", "₹25 Blinkit Cash", "Before", "₹25 Blinkit Cash, claimed on another screen. Not tied to the car."],
-        ["after", "SGTzrERCM1qWvfVFcGxRY7L9Y.png", "10% off Hot Wheels · 24h", "After", "10% off Hot Wheels for 24 hours, on the same screen as Shop now."],
+        ["before", "Ji4C7QAR8EpKe6N8L37HLg6Rw.webp", "₹25 Blinkit Cash", "Before", "₹25 Blinkit Cash, claimed on another screen. Not tied to the car."],
+        ["after", "SGTzrERCM1qWvfVFcGxRY7L9Y.webp", "10% off Hot Wheels · 24h", "After", "10% off Hot Wheels for 24 hours, on the same screen as Shop now."],
     ]
     return (
         <div className="rh-rc rv">
@@ -373,7 +373,7 @@ function LadderMap() {
             <style dangerouslySetInnerHTML={{ __html: LADDER_CSS }} />
             {note(LADDER_MARKS[0])}
             <div className="rh-lm-phone">
-                <Phone src={img("nbBJp4DlZHXdtdUUzo2SaxNUqRI.png")} alt="Rewards: the discount ladder and the District Pass" />
+                <Phone src={img("nbBJp4DlZHXdtdUUzo2SaxNUqRI.webp")} alt="Rewards: the discount ladder and the District Pass" />
                 {LADDER_MARKS.map(([n, x, y, w, h, , , , prize]) => (
                     <React.Fragment key={n}>
                         <span className={"rh-lm-box" + (prize ? " is-prize" : "")} style={{ left: x + "%", top: y + "%", width: w + "%", height: h + "%" }} aria-hidden="true" />
@@ -388,12 +388,12 @@ function LadderMap() {
 
 /* Edge cases for the race reward. Tap a case to see its screen. */
 const WHAT_IF: [string, string, string][] = [
-    ["…the cart already has items?", "The reward bar stays away. That spot belongs to the cart.", "cJQr5Ds4P1nWqJ3S1zfHxM.png"],
-    ["…they skip Shop now?", "Home shows it once. Then the listing stays quiet.", "5fOZTHVdumXWsS8iDorq2OLbc.png"],
-    ["…they race again on the same step?", "The 24 hours don’t extend. It’s a reason to buy, not to grind.", "6VPqOiuI7nCJKwiImwo1GAOPU.png"],
-    ["…they reach a higher step?", "The new percentage, and a fresh 24 hours.", "Rq1d1qUEla4hITcQoDlR6LKkU.png"],
-    ["…they open a car, then the cart?", "The bill takes off exactly what the card showed.", "IY17L3lw8WVt5IY5SpEkoD1t8zk.png"],
-    ["…24 hours pass?", "Prices go back to normal. The next race turns it on again.", "gz94U44hepttVuQsIYDYKSZWq8.png"],
+    ["…the cart already has items?", "The reward bar stays away. That spot belongs to the cart.", "cJQr5Ds4P1nWqJ3S1zfHxM.webp"],
+    ["…they skip Shop now?", "Home shows it once. Then the listing stays quiet.", "5fOZTHVdumXWsS8iDorq2OLbc.webp"],
+    ["…they race again on the same step?", "The 24 hours don’t extend. It’s a reason to buy, not to grind.", "6VPqOiuI7nCJKwiImwo1GAOPU.webp"],
+    ["…they reach a higher step?", "The new percentage, and a fresh 24 hours.", "Rq1d1qUEla4hITcQoDlR6LKkU.webp"],
+    ["…they open a car, then the cart?", "The bill takes off exactly what the card showed.", "IY17L3lw8WVt5IY5SpEkoD1t8zk.webp"],
+    ["…24 hours pass?", "Prices go back to normal. The next race turns it on again.", "gz94U44hepttVuQsIYDYKSZWq8.webp"],
 ]
 
 function WhatIf() {
@@ -407,7 +407,7 @@ function WhatIf() {
                     </p>
                     <p className="t-small">Six edge cases. Tap one to see the screen.</p>
                 </div>
-                <img className="rh-whatif-art" src={img("2Dsyxb34E2sw3aC3LYNlgzcjA.png")} alt="" loading="lazy" />
+                <img className="rh-whatif-art" src={img("2Dsyxb34E2sw3aC3LYNlgzcjA.webp")} alt="" loading="lazy" />
             </div>
             <div className="rh-whatif-body">
                 <div className="rh-whatif-phone">
@@ -446,9 +446,9 @@ const SKETCH_CSS = `
 
 // [sketch, the build it became, name, what happened to it]
 const SKETCHES: [string, string, string, string][] = [
-    ["EZQBppUKintJ2tMgLpcWvGtxk.png", "QdlvcD38UxkJcc2Qf1oN0dUrs.webp", "Feature cards", "Five tiles. Built, it felt like a separate app."],
-    ["ioppEEhNFnuquR5SNuA1T2IzrM.png", "7IWeJpRGyjPWpzkTEzO8dLFIwPM.webp", "Countdown reveal", "One mystery car under a cover. Focused, but nothing to shop."],
-    ["ZWJhViaeHIRpEtQPIsMwj5f10s.png", "BmFddhv3aOAsahC3h3wKMBUNE.webp", "Artwork behind everything", "Closer, but the big timer and price cards didn’t look like Blinkit."],
+    ["EZQBppUKintJ2tMgLpcWvGtxk.webp", "QdlvcD38UxkJcc2Qf1oN0dUrs.webp", "Feature cards", "Five tiles. Built, it felt like a separate app."],
+    ["ioppEEhNFnuquR5SNuA1T2IzrM.webp", "7IWeJpRGyjPWpzkTEzO8dLFIwPM.webp", "Countdown reveal", "One mystery car under a cover. Focused, but nothing to shop."],
+    ["ZWJhViaeHIRpEtQPIsMwj5f10s.webp", "BmFddhv3aOAsahC3h3wKMBUNE.webp", "Artwork behind everything", "Closer, but the big timer and price cards didn’t look like Blinkit."],
 ]
 
 function SketchCompare({ sketch, built, name }: { sketch: string; built: string; name: string }) {
@@ -510,7 +510,7 @@ function SketchCompare({ sketch, built, name }: { sketch: string; built: string;
             <img className="rh-sk-img" src={img(built)} alt={name + ", as built"} loading="lazy" />
             <span className="rh-sk-tag is-built">Built</span>
             <div className="rh-sk-top">
-                <img className="rh-sk-img" src={img(sketch)} alt={name + ", the paper sketch"} />
+                <img loading="lazy" decoding="async" className="rh-sk-img" src={img(sketch)} alt={name + ", the paper sketch"} />
                 <span className="rh-sk-tag is-sketch">Sketch</span>
             </div>
             <span className="rh-sk-line" aria-hidden="true">
@@ -665,7 +665,7 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                     </div>
                                     <div className="rh-spark-scene" role="group" aria-label="Vibha excitedly showing her Hot Wheels collection">
                                         <figure className="rh-spark-frame">
-                                            <img src={img("4MuWv4lyJ83qvFF5nO9Cu9fwQ.png")} alt="Vibha’s sealed Hot Wheels collection" loading="lazy" />
+                                            <img src={img("4MuWv4lyJ83qvFF5nO9Cu9fwQ.webp")} alt="Vibha’s sealed Hot Wheels collection" loading="lazy" />
                                             <figcaption>Vibha’s Hot Wheels collection, the one that started the question.</figcaption>
                                         </figure>
                                         <img className="rh-spark-vibha" src={VIBHA_SPARK} alt="Illustration of Vibha presenting her collection" loading="lazy" />
@@ -688,7 +688,7 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                 <div className="rh-vs">
                                     <div className="rh-person rh-person-play rv">
                                         <div className="rh-person-head">
-                                            <img src={img("rgLanhlVDWE3PurWYpV4NggvzGs.png")} alt="" />
+                                            <img loading="lazy" decoding="async" src={img("rgLanhlVDWE3PurWYpV4NggvzGs.webp")} alt="" />
                                             <div>
                                                 <p className="rh-kicker">Play</p>
                                                 <p className="t-h3">Me</p>
@@ -701,7 +701,7 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                     </span>
                                     <div className="rh-person rh-person-keep rv">
                                         <div className="rh-person-head">
-                                            <img src={img("2olECIZwDK6p9ebmny6P5W2fus.png")} alt="" />
+                                            <img loading="lazy" decoding="async" src={img("2olECIZwDK6p9ebmny6P5W2fus.webp")} alt="" />
                                             <div>
                                                 <p className="rh-kicker">Preserve</p>
                                                 <p className="t-h3">Vibha</p>
@@ -827,10 +827,10 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                     <Phones
                                         pw={220}
                                         items={[
-                                            { src: img("bR4bP18ECOsDpMaAur28nOUetA.png"), label: "AR placement", tone: "ink", cap: "The car dropped into the room on a detected surface." },
+                                            { src: img("bR4bP18ECOsDpMaAur28nOUetA.webp"), label: "AR placement", tone: "ink", cap: "The car dropped into the room on a detected surface." },
                                             {
-                                                src: img("bihBFTYlJgndzROmjFozTRC5Y04.png"),
-                                                video: "https://res.cloudinary.com/devwmmx5j/video/upload/v1790445904/ScreenRecording_09-26-2026_21-29-03_1_nkbsqc.mp4",
+                                                src: img("bihBFTYlJgndzROmjFozTRC5Y04.webp"),
+                                                video: "https://res.cloudinary.com/devwmmx5j/video/upload/q_auto,w_1280/v1790445904/ScreenRecording_09-26-2026_21-29-03_1_nkbsqc.mp4",
                                                 label: "Free driving",
                                                 tone: "ink",
                                                 cap: "Forward, back, left, right. No track and no objective.",
@@ -895,8 +895,8 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                             <Phones
                                                 pw={170}
                                                 items={[
-                                                    { src: img("kxq1bj1Mm4bwzYrVhTv0jil4YI.png"), label: "AR in your space", tone: "ink" },
-                                                    { src: img("Eu9U1Axcb5wGEH1kfVcqsQpdOn4.png"), label: "3D fallback", tone: "ink" },
+                                                    { src: img("kxq1bj1Mm4bwzYrVhTv0jil4YI.webp"), label: "AR in your space", tone: "ink" },
+                                                    { src: img("Eu9U1Axcb5wGEH1kfVcqsQpdOn4.webp"), label: "3D fallback", tone: "ink" },
                                                 ]}
                                             />
                                             <p className="t-small">Place the car in your room, rotate it and look closer. Use the 3D viewer when AR isn’t available.</p>
@@ -912,7 +912,7 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                             <Phones
                                                 pw={170}
                                                 items={[
-                                                    { src: img("LPvzuC5tvExTcm6iLwO26v6AM0.png"), label: "The start line" },
+                                                    { src: img("LPvzuC5tvExTcm6iLwO26v6AM0.webp"), label: "The start line" },
                                                     { src: CLEAN_SHOTS.loop, label: "The loop" },
                                                 ]}
                                             />
@@ -927,13 +927,13 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
 
                             <Sec n="06" title="Where would people find the race?" lead="Our survey gave us the first clue.">
                                 <div className="rh-card rh-seventy rv">
-                                    <img className="rh-seventy-img" src={img("nBHuSeI5Hzclv13sby0SgfUjc.png")} alt="" loading="lazy" />
+                                    <img className="rh-seventy-img" src={img("nBHuSeI5Hzclv13sby0SgfUjc.webp")} alt="" loading="lazy" />
                                     <div className="rh-seventy-copy" style={{ display: "flex", flexDirection: "column", gap: 12 }}>
                                         <Count to={70} suf="%" className="t-num" />
                                         <p className="t-lead t-strong">already buy Hot Wheels through quick-commerce platforms.</p>
                                         <div className="rh-logos">
-                                            {["rBMwZxhAjKvcanoECKs6OVEhbo.png", "tFPeIvzGllAZN2twvyyR8oPrgA.png", "B9TwCSIcuNvBAPwDfwfoldDiNE0.png", "7eQtyIp5VTVCcU1Xt21Xf8GPgk.png", "O4J23EEpJWhAtjsVLINd1DpzXY.png"].map((l) => (
-                                                <img key={l} src={img(l)} alt="" />
+                                            {["rBMwZxhAjKvcanoECKs6OVEhbo.webp", "tFPeIvzGllAZN2twvyyR8oPrgA.webp", "B9TwCSIcuNvBAPwDfwfoldDiNE0.webp", "7eQtyIp5VTVCcU1Xt21Xf8GPgk.webp", "O4J23EEpJWhAtjsVLINd1DpzXY.webp"].map((l) => (
+                                                <img loading="lazy" decoding="async" key={l} src={img(l)} alt="" />
                                             ))}
                                         </div>
                                         <p className="rh-note">From our survey, n = 37. We didn’t need to invent a new destination for the experience.</p>
@@ -944,14 +944,14 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                     <p className="t-body">Blinkit sells Hot Wheels through an official Mattel partnership, and has listed more of them than any other quick-commerce app.</p>
                                 </Sub>
                                 <div className="rh-collage rv" aria-label="Hot Wheels and Blinkit">
-                                    <img src={img("tNSrlVT40z10DkBKUQZwDQub1yk.png")} alt="Hot Wheels" loading="lazy" />
+                                    <img src={img("tNSrlVT40z10DkBKUQZwDQub1yk.webp")} alt="Hot Wheels" loading="lazy" />
                                     <div className="rh-blinkit-mark" aria-label="Blinkit, India's Last Minute App">
                                         <strong>
                                             blink<span>it</span>
                                         </strong>
                                         <small>India’s Last Minute App</small>
                                     </div>
-                                    <img src={img("YfocS0uixG4g6muUlkITEzHE5dI.png")} alt="Hot Wheels cars" loading="lazy" />
+                                    <img src={img("YfocS0uixG4g6muUlkITEzHE5dI.webp")} alt="Hot Wheels cars" loading="lazy" />
                                 </div>
                                 <SkuChart feedUrl={props.skuFeedUrl} />
 
@@ -960,9 +960,9 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                     <Phones
                                         pw={210}
                                         items={[
-                                            { src: img("6lRQqaRti0c1KWdaTcsLZdvA6y4.png"), label: "Scream for ice cream", cap: "Scream into the phone. The app turns how loud you were into the discount." },
+                                            { src: img("6lRQqaRti0c1KWdaTcsLZdvA6y4.webp"), label: "Scream for ice cream", cap: "Scream into the phone. The app turns how loud you were into the discount." },
                                             {
-                                                src: img("vHZt9I7rkf1Nn9s0yUV2aSrec.png"),
+                                                src: img("vHZt9I7rkf1Nn9s0yUV2aSrec.webp"),
                                                 video: vid("v1790169859/ScreenRecording_09-23-2026_18-53-04_1_cteuxk.mp4"),
                                                 label: "Doorbell sound preview",
                                                 cap: "Hear the bell on the product page, before deciding to buy it.",
@@ -1000,16 +1000,16 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                         m={3}
                                         pw={170}
                                         items={[
-                                            { src: img("N8JtgcmYpEYP2ouy0sezaxyY.png"), label: "Campaign overview", tone: "ink" },
-                                            { src: img("aA31EJwZ6g0T7tdzMFmFwlkrJo.png"), label: "Car selection", tone: "ink" },
-                                            { src: img("cWxilI1RBWptj46AbKpgJjL3ZhU.png"), label: "Racing rewards", tone: "ink" },
-                                            { src: img("oN3gySScuT4iAzWfazTSrzMKUD8.png"), label: "Leaderboard", tone: "ink" },
-                                            { src: img("6nTnWbiDogxYNhejKT55vXFUAIU.png"), label: "Invite a friend", tone: "ink" },
+                                            { src: img("N8JtgcmYpEYP2ouy0sezaxyY.webp"), label: "Campaign overview", tone: "ink" },
+                                            { src: img("aA31EJwZ6g0T7tdzMFmFwlkrJo.webp"), label: "Car selection", tone: "ink" },
+                                            { src: img("cWxilI1RBWptj46AbKpgJjL3ZhU.webp"), label: "Racing rewards", tone: "ink" },
+                                            { src: img("oN3gySScuT4iAzWfazTSrzMKUD8.webp"), label: "Leaderboard", tone: "ink" },
+                                            { src: img("6nTnWbiDogxYNhejKT55vXFUAIU.webp"), label: "Invite a friend", tone: "ink" },
                                         ]}
                                     />
                                 </div>
                                 <div className="rh-quote rv">
-                                    <img src={img("QZcXtHN5PYP26rmipr2AeqXFhWw.png")} alt="" loading="lazy" />
+                                    <img src={img("QZcXtHN5PYP26rmipr2AeqXFhWw.webp")} alt="" loading="lazy" />
                                     <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                                         <p className="rh-kicker c-muted">Feedback on the first version</p>
                                         <blockquote>“This feels like a Hot Wheels app, not something inside Blinkit.”</blockquote>
@@ -1028,7 +1028,7 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                             <Sec n="08" tone="yellow" title="Discovery shouldn’t depend on luck.">
                                 <div className="rh-entry">
                                     <figure className="rh-entry-phone rv">
-                                        <Phone src={img("FZmtPsvOz3utOFWtzS4jBCudxSE.jpg")} alt="The Race It Home banner on the Blinkit home screen" />
+                                        <Phone src={img("FZmtPsvOz3utOFWtzS4jBCudxSE.webp")} alt="The Race It Home banner on the Blinkit home screen" />
                                         <figcaption>Where the campaign lives. How it got this look comes next.</figcaption>
                                     </figure>
                                     <div className="rh-entry-side">
@@ -1117,23 +1117,23 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                 <Sub label="The campaign" title="What the campaign looks like">
                                     <p className="t-body">Players get three races a day, enough to try again and beat their score.</p>
                                 </Sub>
-                                <img className="rh-campaign-img rv" src={img("3mGuGYfLdTPvEhIdojzcx94ntM.png")} alt="3 days, 3 races a day, 1 immersive experience" loading="lazy" />
+                                <img className="rh-campaign-img rv" src={img("3mGuGYfLdTPvEhIdojzcx94ntM.webp")} alt="3 days, 3 races a day, 1 immersive experience" loading="lazy" />
                                 <style dangerouslySetInnerHTML={{ __html: `
 .rh-moments.rh-moments-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 @container rh (min-width:900px){.rh-moments.rh-moments-4{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr) 24px minmax(0,1fr) 24px minmax(0,1fr);gap:6px}}
 ` }} />
                                 {[
                                     [
-                                        { src: "FZmtPsvOz3utOFWtzS4jBCudxSE.jpg", l: "Blinkit home" },
-                                        { src: "ii8olItnp45i2B0OjHiRDSoDf5Q.jpg", l: "AR race" },
-                                        { src: "Ji4C7QAR8EpKe6N8L37HLg6Rw.png", l: "Result" },
-                                        { src: "2fakOiGGsUD7Jvf1sYooT05VRo4.jpg", l: "Rewards" },
+                                        { src: "FZmtPsvOz3utOFWtzS4jBCudxSE.webp", l: "Blinkit home" },
+                                        { src: "ii8olItnp45i2B0OjHiRDSoDf5Q.webp", l: "AR race" },
+                                        { src: "Ji4C7QAR8EpKe6N8L37HLg6Rw.webp", l: "Result" },
+                                        { src: "2fakOiGGsUD7Jvf1sYooT05VRo4.webp", l: "Rewards" },
                                     ],
                                     [
-                                        { src: "3iRTnL5VEyiNK9058hpw1LiJnTI.png", l: "After 3 daily races" },
-                                        { src: "R1FBegx22HLiFJZOcO6NdrI4A8E.png", l: "Shop" },
-                                        { src: "GRocuMHoEuwYYp4UfxSQ8r8Ks.png", l: "Product page" },
-                                        { src: "kxq1bj1Mm4bwzYrVhTv0jil4YI.png", l: "In your space" },
+                                        { src: "3iRTnL5VEyiNK9058hpw1LiJnTI.webp", l: "After 3 daily races" },
+                                        { src: "R1FBegx22HLiFJZOcO6NdrI4A8E.webp", l: "Shop" },
+                                        { src: "GRocuMHoEuwYYp4UfxSQ8r8Ks.webp", l: "Product page" },
+                                        { src: "kxq1bj1Mm4bwzYrVhTv0jil4YI.webp", l: "In your space" },
                                     ],
                                 ].map((row, r) => (
                                     <div className="rh-moments rh-moments-4" key={r}>
@@ -1161,7 +1161,7 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                         <p className="t-lead">Play creates the interest.</p>
                                         <p className="t-h2">Commerce stays one tap away.</p>
                                     </div>
-                                    <img src={img("8lgZOscTz84au1zTFl9hbNRGjw.png")} alt="Shop now button" loading="lazy" />
+                                    <img src={img("8lgZOscTz84au1zTFl9hbNRGjw.webp")} alt="Shop now button" loading="lazy" />
                                 </div>
                                 <p className="t-body">We kept stock, sold-out and delivery states out of scope. This concept is about the experience before someone buys.</p>
                                 <Sub label="Edge cases" title="AR is optional. The race stays available.">
@@ -1185,9 +1185,9 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
 ` }} />
                                 <div className="rh-edge4">
                                     {[
-                                        ["Camera access declined", "The 3D race opens automatically. No extra screen or tap.", "L7zScr0NdcWsOfnz1SmcryXLns.png", "M14 4h2l2 3h3v13H4M3 7h4l2-3M9 9a4 4 0 0 0 6 6M2 2l20 20"],
-                                        ["AR isn’t supported", "Go straight into 3D. Same car, track and scoring.", "LPvzuC5tvExTcm6iLwO26v6AM0.png", "M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM10 5h4M11 19h2M10 11l2-1 2 1v3l-2 1-2-1z"],
-                                        ["Tilt isn’t available", "Hold left or right to steer. Swipe up to jump.", "RKWtD0pcboOGVf14f7PIx29STI.jpg", "M9 13V5a2 2 0 0 1 4 0v6l4 1a4 4 0 0 1 3 4l-1 5H9l-5-7a2 2 0 0 1 3-2l2 1zM3 4l-2 2 2 2M20 4l2 2-2 2"],
+                                        ["Camera access declined", "The 3D race opens automatically. No extra screen or tap.", "L7zScr0NdcWsOfnz1SmcryXLns.webp", "M14 4h2l2 3h3v13H4M3 7h4l2-3M9 9a4 4 0 0 0 6 6M2 2l20 20"],
+                                        ["AR isn’t supported", "Go straight into 3D. Same car, track and scoring.", "LPvzuC5tvExTcm6iLwO26v6AM0.webp", "M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM10 5h4M11 19h2M10 11l2-1 2 1v3l-2 1-2-1z"],
+                                        ["Tilt isn’t available", "Hold left or right to steer. Swipe up to jump.", "RKWtD0pcboOGVf14f7PIx29STI.webp", "M9 13V5a2 2 0 0 1 4 0v6l4 1a4 4 0 0 1 3 4l-1 5H9l-5-7a2 2 0 0 1 3-2l2 1zM3 4l-2 2 2 2M20 4l2 2-2 2"],
                                     ].map(([t, b, shot, icon]) => (
                                         <div className="rh-card rh-edge-card rv" key={t} tabIndex={0} aria-label={t + ". " + b}>
                                             <span className="rh-edge-peek" aria-hidden="true">
@@ -1236,7 +1236,7 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                 title="Making the race pay for its spot"
                                 lead="A slot on Blinkit’s home screen has a monetary value. The race had to earn it back in orders, not just in plays."
                             >
-                                <Beat label="The question that changed it" src={img("nKXCEO6x9ebhY8lQNCNf7sTVgxY.png")} alt="Hands holding a phone with a race track, an arrow leading to a basket with a toy car and a 10% off tag">
+                                <Beat label="The question that changed it" src={img("nKXCEO6x9ebhY8lQNCNf7sTVgxY.webp")} alt="Hands holding a phone with a race track, an arrow leading to a basket with a toy car and a 10% off tag">
                                     <p className="t-lead">“How are you helping me convert?”</p>
                                     <p className="t-body">A designer asked this after playing the prototype, and they were right. The race paid out ₹25 Blinkit Cash, to spend on anything. Nothing pushed people to buy the car they had just raced.</p>
                                 </Beat>
@@ -1253,9 +1253,9 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                         m={3}
                                         pw={180}
                                         items={[
-                                            { src: img("nbBJp4DlZHXdtdUUzo2SaxNUqRI.png"), label: "Rewards", cap: "Points climb a discount ladder. The top 3 in each city win a District Pass." },
-                                            { src: img("9ZuALddG1gNHKMILBD8azCqjk.png"), label: "Shop", cap: "Every car shows the discounted price, and a card confirms: Race reward applied." },
-                                            { src: img("5fOZTHVdumXWsS8iDorq2OLbc.png"), label: "Skipped Shop now?", cap: "A pop-up on home, shown once." },
+                                            { src: img("nbBJp4DlZHXdtdUUzo2SaxNUqRI.webp"), label: "Rewards", cap: "Points climb a discount ladder. The top 3 in each city win a District Pass." },
+                                            { src: img("9ZuALddG1gNHKMILBD8azCqjk.webp"), label: "Shop", cap: "Every car shows the discounted price, and a card confirms: Race reward applied." },
+                                            { src: img("5fOZTHVdumXWsS8iDorq2OLbc.webp"), label: "Skipped Shop now?", cap: "A pop-up on home, shown once." },
                                         ]}
                                     />
                                 </div>
@@ -1419,11 +1419,11 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                         </div>
                                     </div>
                                     <figure className="rh-ai-fig">
-                                        <img className="rh-ai-img" style={{ aspectRatio: "1.88" }} src={img("twcSMfLpw2vjiwglUD3oFE52528.png")} alt="The Figma canvas: hundreds of audited screens" loading="lazy" />
+                                        <img className="rh-ai-img" style={{ aspectRatio: "1.88" }} src={img("twcSMfLpw2vjiwglUD3oFE52528.webp")} alt="The Figma canvas: hundreds of audited screens" loading="lazy" />
                                         <figcaption className="rh-note">Our canvas: every screen checked against Blinkit.</figcaption>
                                     </figure>
                                 </div>
-                                <Take img={img("mmrfTSO7gZkf8YLbbnduaJx49C8.png")} kicker="The takeaway">
+                                <Take img={img("mmrfTSO7gZkf8YLbbnduaJx49C8.webp")} kicker="The takeaway">
                                     Claude helped us build faster. We checked and refined each interaction ourselves.
                                 </Take>
 
@@ -1435,7 +1435,7 @@ export default function RaceItHomeV3(props: RaceItHomeCodedPageProps) {
                                 <div className="rh-try rv">
                                     <div className="rh-try-copy">
                                         <div className="rh-scan">
-                                            <img className="rh-qr" src={img("89g6NJidHhqAF8Y25eP9IgK4wU.png")} alt="QR code for the live prototype" loading="lazy" />
+                                            <img className="rh-qr" src={img("89g6NJidHhqAF8Y25eP9IgK4wU.webp")} alt="QR code for the live prototype" loading="lazy" />
                                             <div>
                                                 <p className="rh-kicker">Scan to race</p>
                                                 <a className="rh-src" href={LIVE} target="_blank" rel="noopener" style={{ fontSize: 15 }}>

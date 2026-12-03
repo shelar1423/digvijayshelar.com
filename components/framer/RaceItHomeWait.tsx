@@ -12,7 +12,7 @@ const FU = "/media/images/"
 const CAR = FU + "BPDEkD87FyEWbOLKLYxj4mCghA.webp"
 const HW_LOGO = FU + "N6uVW38b1GZyVn5yZBcxzD24M.webp"
 const MAP = FU + "SV6S21GVz40xzoZzUVL44gnejXY.svg"
-const RIDER = FU + "caqU3OQaqd2OYDUvhLA9MRhpnQ.png"
+const RIDER = FU + "caqU3OQaqd2OYDUvhLA9MRhpnQ.webp"
 const STORE_PIN = FU + "7FIcllYQXrhbaYJPTbzLtiVs9gI.svg"
 const HOME_PIN = FU + "9Pp87OQKNsTBEq3aaDVdlTIWwM.svg"
 // A transparent 750 x 1624 spacer, so the frame sizes exactly like the screenshots beside it.
@@ -167,7 +167,7 @@ function Frame(p: { children: React.ReactNode; label: string }) {
     return (
         <div className="rh-phone">
             <div className="rh-phone-screen" style={{ position: "relative" }}>
-                <img src={SPACER} alt={p.label} />
+                <img loading="lazy" decoding="async" src={SPACER} alt={p.label} />
                 <div className="rw-screen" aria-hidden="true">
                     <div className="rw-in">{p.children}</div>
                 </div>
@@ -180,7 +180,7 @@ function Partner() {
     return (
         <div className="rw-c">
             <div className="rw-who">
-                <img className="rw-face" src={RIDER} alt="" />
+                <img loading="lazy" decoding="async" className="rw-face" src={RIDER} alt="" />
                 <p className="rw-name">I’m Sangram, your delivery partner</p>
                 <span className="rw-call">
                     <IconPhoneCall s={u(24)} />
@@ -242,10 +242,10 @@ export function TakeoverScreen() {
                 <span className="rw-back">
                     <IconArrowLeft s={u(22)} />
                 </span>
-                <img className="rw-brand" src={HW_LOGO} alt="" />
+                <img loading="lazy" decoding="async" className="rw-brand" src={HW_LOGO} alt="" />
                 <p className="rw-h">Race It Home</p>
                 <p className="rw-sub">Race while your order arrives</p>
-                <img className="rw-car" src={CAR} alt="" />
+                <img loading="lazy" decoding="async" className="rw-car" src={CAR} alt="" />
                 <p className="rw-v">Win up to 20% off on Hot Wheels*</p>
                 <p className="rw-tc">*Valid for 24 hours after your race. T&C apply</p>
                 <span className="rw-cta">Race now</span>
@@ -301,7 +301,7 @@ export function CardScreen() {
                 <div className="rw-c">
                     <div className="rw-hd rw-top-align">
                         <span className="rw-ic rw-logo">
-                            <img src={HW_LOGO} alt="" />
+                            <img loading="lazy" decoding="async" src={HW_LOGO} alt="" />
                         </span>
                         <span className="rw-t">
                             <b>Waiting for your order?</b>

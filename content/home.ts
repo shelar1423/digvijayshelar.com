@@ -5,7 +5,7 @@
 
 const img = (name: string) => ({ src: `/media/images/${name}` })
 
-export const GRID_BG = "/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.png"
+export const GRID_BG = "/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.webp"
 
 export const featuredProjects = [
     {
@@ -14,7 +14,7 @@ export const featuredProjects = [
         description:
             "An immersive commerce experience case study about using AR and interaction design to make a product drop more engaging for the people who collect and play with it.",
         tags: "Immersive Commerce, Product Thinking, Interaction Design",
-        image: img("Lncsg1LBkT95Ra3yDhHDU0sioXk.png"),
+        image: img("Lncsg1LBkT95Ra3yDhHDU0sioXk.webp"),
         fileName: "",
         link: "/hotwheels",
         background: "rgb(255, 225, 105)",
@@ -28,7 +28,7 @@ export const featuredProjects = [
         description:
             "Simplifying card management and improving feature discoverability for over 61 million HDFC Bank cardholders through a more intuitive and user-centric experience.\n",
         tags: "Internship Project, NDA-compliant ",
-        image: img("CL6n25mhHo2a0y9hox8jqUwOeWs.png"),
+        image: img("CL6n25mhHo2a0y9hox8jqUwOeWs.webp"),
         video: "/media/assets/0zHgcuQB06a1UDzDRp0bhmUeps.mp4",
         fileName: "Fintech",
         link: "/hdfc",
@@ -43,7 +43,7 @@ export const featuredProjects = [
         description:
             "A breath-controlled game for children with asthma. A flute controller turns strength, duration, steadiness and pattern into four game mechanics.",
         tags: "UX Design,Game Design ,Physical Interaction",
-        image: img("c0ZrJ43E8YzlxtN3BDGgYTZvAY0.png"),
+        image: img("c0ZrJ43E8YzlxtN3BDGgYTZvAY0.webp"),
         fileName: "Healthcare",
         link: "/breezy",
         background: "rgb(93, 54, 156)",
@@ -57,7 +57,7 @@ export const featuredProjects = [
         description:
             "An agentic assistant for hot-desking offices. It reads the calendar, holds the desk, room and parking, and hands back what you stop needing.",
         tags: "Design for AI Agents, Mobile Experience, Sprint",
-        image: img("5faovxvFbuZ0ZJ8M4eUpXSQUS6M.png"),
+        image: img("5faovxvFbuZ0ZJ8M4eUpXSQUS6M.webp"),
         fileName: "Agentic AI",
         link: "/sync",
         background: "rgb(22, 63, 129)",
@@ -71,7 +71,7 @@ export const featuredProjects = [
         description:
             "A modular sneaker brand where stock is pairs, not products. The ops dashboard counts what can actually leave the warehouse.",
         tags: "Dashboard Design, Data Visualisation",
-        image: img("typ4xKlqShA8aih52kTc7jW5QyE.png"),
+        image: img("typ4xKlqShA8aih52kTc7jW5QyE.webp"),
         fileName: "Operations Dashboard",
         link: "/svaroots",
         background: "rgb(153, 55, 31)",
@@ -121,15 +121,15 @@ export const teammates = [
 
 export const beyondDesignCards = [
     { id: "philosophy", type: "text", quote: "Design is how it works,\nnot just how it looks.", accentColor: "rgb(18, 18, 18)", caption: "", tag: "Philosophy" },
-    { id: "gaming", type: "image", media: img("SUov23eCS25h4jRc5YxV06pjhbA.jpeg"), quote: "", accentColor: "rgb(0, 0, 0)", caption: "Playing Games", tag: "Gaming" },
-    { id: "travel", type: "image", media: img("5NbXD2Ica9C3uqnGeR022k4el0.gif"), quote: "", accentColor: "rgb(0, 0, 0)", caption: "Experiencing Sunset", tag: "Travel" },
+    { id: "gaming", type: "image", media: img("SUov23eCS25h4jRc5YxV06pjhbA.webp"), quote: "", accentColor: "rgb(0, 0, 0)", caption: "Playing Games", tag: "Gaming" },
+    { id: "travel", type: "image", media: img("5NbXD2Ica9C3uqnGeR022k4el0.webp"), quote: "", accentColor: "rgb(0, 0, 0)", caption: "Experiencing Sunset", tag: "Travel" },
     { id: "pets", type: "image", media: img("6rvZlDlRbDOWFPFY8COF447mh4.webp"), quote: "", accentColor: "rgb(0, 0, 0)", caption: "Play With PawMates", tag: "Pets" },
     { id: "thought", type: "text", quote: "Ship it.\nRefine it.\nRepeat.", accentColor: "rgb(31, 103, 241)", caption: "", tag: "Thought" },
 ]
 
 export const achievements = [
-    { id: "mlsa", quote: "Microsoft Learn\nStudent Ambassador", tag: "Chapter Lead", accentColor: "rgb(210, 70, 30)", icon: img("KCOpLiooqMh75REeuWdN1VMMk.png") },
-    { id: "potw", quote: "Featured on\nPackaging Of The World", tag: "Featured", accentColor: "rgb(31, 103, 241)", icon: img("VTkRIpXPM4LyamdlDJFeww4fw4Y.png") },
+    { id: "mlsa", quote: "Microsoft Learn\nStudent Ambassador", tag: "Chapter Lead", accentColor: "rgb(210, 70, 30)", icon: img("KCOpLiooqMh75REeuWdN1VMMk.webp") },
+    { id: "potw", quote: "Featured on\nPackaging Of The World", tag: "Featured", accentColor: "rgb(31, 103, 241)", icon: img("VTkRIpXPM4LyamdlDJFeww4fw4Y.webp") },
     { id: "plugin", quote: "Published Figma Plugin:\nDesign Token Generator", tag: "Figma Plugin", accentColor: "rgb(90, 57, 250)", icon: img("kOPm0h8ADqEnpoPm3h6yjHCHgMM.webp") },
-    { id: "sodacode", quote: "2nd Runner-Up\nSODA CODE", tag: "Hackathon", accentColor: "rgb(0, 148, 90)", icon: img("JXZkiBRYtAk3qn1F7eP6yTh6haU.jpeg") },
+    { id: "sodacode", quote: "2nd Runner-Up\nSODA CODE", tag: "Hackathon", accentColor: "rgb(0, 148, 90)", icon: img("JXZkiBRYtAk3qn1F7eP6yTh6haU.webp") },
 ]

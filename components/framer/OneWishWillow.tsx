@@ -8,12 +8,12 @@ import * as THREE from "three"
 // Legacy instances that set these via (now removed) property controls still win over defaults.
 const DEFAULT_ASSETS = {
     frontImg:
-        "/media/images/bJA97VXzHjWLT3fJenRunbJ7sw.png",
+        "/media/images/bJA97VXzHjWLT3fJenRunbJ7sw.webp",
     backImg:
-        "/media/images/7oM49B8ASUCcLan058djz90k.png",
+        "/media/images/7oM49B8ASUCcLan058djz90k.webp",
     bottomImg:
-        "/media/images/MICK05urwf32iI9v0TM27T7WOhw.png",
-    capImg: "/media/images/sbVkfQTCTa45FoyEIiJ6p59do8.png",
+        "/media/images/MICK05urwf32iI9v0TM27T7WOhw.webp",
+    capImg: "/media/images/sbVkfQTCTa45FoyEIiJ6p59do8.webp",
     willowStl:
         "/media/assets/8iGwEYD5A6H2ISEnu3zlukM4.stl",
     breakSound:
@@ -672,7 +672,7 @@ export default function OneWishWillow(props: any) {
                         padding: "18%",
                     }}
                 >
-                    <img
+                    <img loading="lazy" decoding="async"
                         src={frontSrc}
                         alt="One Wish Willow gift box"
                         style={{

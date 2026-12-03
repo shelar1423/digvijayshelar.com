@@ -8,7 +8,7 @@ export const workProjects = [
         description:
             "Simplifying card management and improving feature discoverability for over 61 million HDFC Bank cardholders through a more intuitive and user-centric experience.",
         tags: "Internship Project, NDA-compliant ",
-        image: img("wNIOAfH2qC7aQSlMloeYACEzGBM.png"),
+        image: img("wNIOAfH2qC7aQSlMloeYACEzGBM.webp"),
         fileName: "Fintech",
         link: "/hdfc",
         background: "rgb(231, 240, 251)",
@@ -21,7 +21,7 @@ export const workProjects = [
         description:
             "An immersive commerce experience case study about using AR and interaction design to make a product drop more engaging for the people who collect and play with it.",
         tags: "Immersive Commerce, Product Thinking, Interaction Design",
-        image: img("Lncsg1LBkT95Ra3yDhHDU0sioXk.png"),
+        image: img("Lncsg1LBkT95Ra3yDhHDU0sioXk.webp"),
         fileName: "",
         link: "/hotwheels",
         background: "rgb(255, 225, 103)",
@@ -34,7 +34,7 @@ export const workProjects = [
         description:
             "A breath-controlled game for children with asthma. A flute controller turns strength, duration, steadiness and pattern into four game mechanics.",
         tags: "UX Design,Game Design ,Physical Interaction",
-        image: img("c0ZrJ43E8YzlxtN3BDGgYTZvAY0.png"),
+        image: img("c0ZrJ43E8YzlxtN3BDGgYTZvAY0.webp"),
         fileName: "Healthcare",
         link: "/breezy",
         background: "rgb(93, 54, 156)",
@@ -47,7 +47,7 @@ export const workProjects = [
         description:
             "An agentic assistant for hot-desking offices. It reads the calendar, holds the desk, room and parking, and hands back what you stop needing.",
         tags: "Design for AI Agents, Mobile Experience, Sprint",
-        image: img("RaJQcLyoGqzz5zLT1mtPT0caFk.png"),
+        image: img("RaJQcLyoGqzz5zLT1mtPT0caFk.webp"),
         fileName: "Agentic AI",
         link: "/sync",
         background: "rgb(19, 64, 129)",
@@ -60,7 +60,7 @@ export const workProjects = [
         description:
             "A modular sneaker brand where stock is pairs, not products. The ops dashboard counts what can actually leave the warehouse.",
         tags: "Dashboard Design, Data Visualisation",
-        image: img("typ4xKlqShA8aih52kTc7jW5QyE.png"),
+        image: img("typ4xKlqShA8aih52kTc7jW5QyE.webp"),
         fileName: "Operations Dashboard",
         link: "/svaroots",
         background: "rgb(154, 55, 30)",
@@ -76,7 +76,7 @@ export const otherProjects = [
         description:
             "Designing a city-wide heritage experience that transforms passive sightseeing into meaningful cultural exploration through physical collectibles and digital interactions.",
         tags: "UX Research",
-        image: img("4SepPu31un3SzRrXyHi4zDdtaq8.jpeg"),
+        image: img("4SepPu31un3SzRrXyHi4zDdtaq8.webp"),
         fileName: "Heritage & Cultural Tourism",
         link: "/wada",
         background: "rgb(233, 179, 60)",

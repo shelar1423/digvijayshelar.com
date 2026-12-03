@@ -25,7 +25,7 @@ const CSS = `
 
 export default function LiveEmbed({
     url = "https://svarootsdashboard.vercel.app/",
-    fallback = "/media/images/uRD4sMTpwXg8zWMe3ZFTNdJm1E.png",
+    fallback = "/media/images/uRD4sMTpwXg8zWMe3ZFTNdJm1E.webp",
     viewportWidth = 1440,
     viewportHeight = 900,
     title = "Svaroots dashboard, live",
@@ -113,7 +113,7 @@ export default function LiveEmbed({
                         }}
                     >
                         {load && scale > 0 ? (
-                            <iframe
+                            <iframe loading="lazy"
                                 src={url}
                                 aria-label={title}
                                 allow="fullscreen; autoplay; clipboard-write"
@@ -129,7 +129,7 @@ export default function LiveEmbed({
                                 }}
                             />
                         ) : fallback ? (
-                            <img
+                            <img loading="lazy" decoding="async"
                                 src={fallback}
                                 alt=""
                                 style={{
@@ -189,7 +189,7 @@ export default function LiveEmbed({
 
 addPropertyControls(LiveEmbed, {
     url: { type: ControlType.String, title: "URL", defaultValue: "https://svarootsdashboard.vercel.app/" },
-    fallback: { type: ControlType.String, title: "Fallback image", defaultValue: "/media/images/uRD4sMTpwXg8zWMe3ZFTNdJm1E.png" },
+    fallback: { type: ControlType.String, title: "Fallback image", defaultValue: "/media/images/uRD4sMTpwXg8zWMe3ZFTNdJm1E.webp" },
     viewportWidth: { type: ControlType.Number, title: "Viewport W", defaultValue: 1440, min: 320, max: 2560 },
     viewportHeight: { type: ControlType.Number, title: "Viewport H", defaultValue: 900, min: 320, max: 1600 },
     title: { type: ControlType.String, title: "Title", defaultValue: "Svaroots dashboard, live" },

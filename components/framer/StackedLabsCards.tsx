@@ -233,7 +233,7 @@ function DemoOverlay({ demoUrl, onClose, isMobile, isTablet, t }: { demoUrl: str
                     <motion.div key="video" initial={{ opacity: 0, y: 20, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ duration: 0.42, ease: [0.22, 1, 0.36, 1] }} style={{ width: "100%", maxWidth: isMobile ? "100%" : isTablet ? 680 : 860, padding: isMobile ? "0 12px" : isTablet ? "0 24px" : "0 40px" }}>
                         <div style={{ position: "relative", width: "100%", paddingBottom: "56.25%", borderRadius: isMobile ? 8 : isTablet ? 10 : 14, overflow: "hidden", boxShadow: t.embedShadow }}>
                             {embedUrl ? (
-                                <iframe src={embedUrl} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: "none" }} allow="autoplay; fullscreen; picture-in-picture" allowFullScreen />
+                                <iframe loading="lazy" src={embedUrl} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: "none" }} allow="autoplay; fullscreen; picture-in-picture" allowFullScreen />
                             ) : (
                                 <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", background: t.embedFallbackBg, color: t.embedFallbackText, fontFamily: BODY_FONT, fontSize: isMobile ? 12 : 14 }}>No demo URL set.</div>
                             )}
@@ -360,7 +360,7 @@ function FolderCardVertical({ lab, index, isCanvas, isMobile, isTablet, onDemo, 
                             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
                         >
                             {thumbSrc ? (
-                                <img src={thumbSrc} alt={lab.title} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+                                <img loading="lazy" decoding="async" src={thumbSrc} alt={lab.title} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
                             ) : (
                                 <div style={{ width: "100%", height: "100%", background: `linear-gradient(145deg, ${t.thumbGradStart} 0%, ${t.thumbGradEnd} 100%)`, display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <span style={{ fontSize: 38, filter: "grayscale(0.2)" }}>{lab.emoji}</span>
@@ -427,7 +427,7 @@ function FolderCardHorizontal({ lab, index, isCanvas, onDemo, t, borderColor }: 
             <div style={{ background: borderColor, clipPath: clip, padding: "1.5px", display: "flex", width: "100%" }}>
                 <div style={{ background: bg, clipPath: clip, overflow: "hidden", display: "flex", flexDirection: "row", width: "100%", height: "100%" }}>
                     <div style={{ position: "relative", width: 110, minHeight: 120, flexShrink: 0, cursor: hasDemo ? "pointer" : "default", overflow: "hidden", background: t.thumbBg }} onClick={() => { if (!isCanvas && hasDemo) onDemo(lab.demoUrl) }}>
-                        {thumbSrc ? <img src={thumbSrc} alt={lab.title} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} /> : <div style={{ width: "100%", height: "100%", background: `linear-gradient(145deg, ${t.thumbGradStart} 0%, ${t.thumbGradEnd} 100%)`, display: "flex", alignItems: "center", justifyContent: "center" }}><span style={{ fontSize: 28, filter: "grayscale(0.2)" }}>{lab.emoji}</span></div>}
+                        {thumbSrc ? <img loading="lazy" decoding="async" src={thumbSrc} alt={lab.title} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} /> : <div style={{ width: "100%", height: "100%", background: `linear-gradient(145deg, ${t.thumbGradStart} 0%, ${t.thumbGradEnd} 100%)`, display: "flex", alignItems: "center", justifyContent: "center" }}><span style={{ fontSize: 28, filter: "grayscale(0.2)" }}>{lab.emoji}</span></div>}
                         <div style={{ position: "absolute", top: 6, left: 6, display: "flex", alignItems: "center", gap: 3, background: t.badgeBg, backdropFilter: "blur(8px)", borderRadius: 999, padding: "2px 6px", border: `1px solid ${s.color}30` }}>
                             <motion.div animate={{ scale: [1, 1.5, 1], opacity: [1, 0.3, 1] }} transition={{ duration: 2.2, repeat: Infinity }} style={{ width: 4, height: 4, borderRadius: "50%", background: s.color, flexShrink: 0 }} />
                             <span style={{ color: s.color, fontSize: 8, fontWeight: 500, fontFamily: MONO, letterSpacing: "0.1em", textTransform: "uppercase" }}>{s.label}</span>

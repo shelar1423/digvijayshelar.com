@@ -217,7 +217,7 @@ function CardReveal({ card, onClose, maxHeight }: { card:PersonalCard; onClose:(
                 </div>
             ) : (
                 <>
-                    {src ? <img src={src} alt={card.caption} style={{ width:"100%",height:128,objectFit:"cover",display:"block" }}/> : <div style={{ width:"100%",height:88,background:"rgb(28,16,4)",display:"flex",alignItems:"center",justifyContent:"center" }}><span style={{ fontSize:9,fontFamily:"'DM Mono', ui-monospace, Menlo, monospace",color:"rgba(255,180,100,0.3)",letterSpacing:"0.1em",textTransform:"uppercase",fontWeight:500 }}>Upload image in Framer</span></div>}
+                    {src ? <img loading="lazy" decoding="async" src={src} alt={card.caption} style={{ width:"100%",height:128,objectFit:"cover",display:"block" }}/> : <div style={{ width:"100%",height:88,background:"rgb(28,16,4)",display:"flex",alignItems:"center",justifyContent:"center" }}><span style={{ fontSize:9,fontFamily:"'DM Mono', ui-monospace, Menlo, monospace",color:"rgba(255,180,100,0.3)",letterSpacing:"0.1em",textTransform:"uppercase",fontWeight:500 }}>Upload image in Framer</span></div>}
                     {card.caption&&<div style={{ padding:"10px 12px 12px" }}><p style={{ margin:0,fontSize:13,fontFamily:"'Open Sans', sans-serif",fontWeight:600,color:"rgba(255,220,160,0.9)" }}>{card.caption}</p></div>}
                 </>
             )}
@@ -501,7 +501,7 @@ export default function BeyondDesignV2(rawProps: any) {
                         <Ground/>
                         {!isCanvas&&(
                             <div style={{ position:"absolute",left:mPos.x,top:mPos.y,width:MARIO_W,height:MARIO_H,transform:`scaleX(${mPos.facing})`,transformOrigin:"center center",zIndex:40,pointerEvents:"none" }}>
-                                {marioSrc ? <img src={marioSrc} alt="Mario" style={{ width:"100%",height:"100%",objectFit:"contain",imageRendering:"pixelated",display:"block" }}/> : <div style={{ fontSize:Math.round(38*effMarioScale),lineHeight:1,textAlign:"center",filter:"drop-shadow(2px 2px 0 rgba(0,0,0,0.4))" }}>🏃</div>}
+                                {marioSrc ? <img loading="lazy" decoding="async" src={marioSrc} alt="Mario" style={{ width:"100%",height:"100%",objectFit:"contain",imageRendering:"pixelated",display:"block" }}/> : <div style={{ fontSize:Math.round(38*effMarioScale),lineHeight:1,textAlign:"center",filter:"drop-shadow(2px 2px 0 rgba(0,0,0,0.4))" }}>🏃</div>}
                             </div>
                         )}
                         <AnimatePresence>
@@ -546,7 +546,7 @@ export default function BeyondDesignV2(rawProps: any) {
                                 <motion.div key={i} style={{ flex:isMobile?"1 1 45%":1,minWidth:0 }} whileHover={isCanvas?{}:{ y:-10, scale:1.03 }} transition={{ duration:0.22, ease:[0.22,1,0.36,1] }}>
                                     <div style={{ ...ACH_BLOCK(col),overflow:"hidden" }}>
                                         <div style={{ padding:"14px 14px 10px",display:"flex",flexDirection:"column",gap:8,minHeight:retroScreen?90:140 }}>
-                                            {iconSrc ? <div style={{ width:36,height:36,borderRadius:6,overflow:"hidden" }}><img src={iconSrc} alt="" style={{ width:"100%",height:"100%",objectFit:"cover" }}/></div> : <div style={{ width:36,height:36,borderRadius:6,background:"rgba(255,255,255,0.12)",display:"flex",alignItems:"center",justifyContent:"center" }}><span style={{ fontSize:16,opacity:0.4 }}>★</span></div>}
+                                            {iconSrc ? <div style={{ width:36,height:36,borderRadius:6,overflow:"hidden" }}><img loading="lazy" decoding="async" src={iconSrc} alt="" style={{ width:"100%",height:"100%",objectFit:"cover" }}/></div> : <div style={{ width:36,height:36,borderRadius:6,background:"rgba(255,255,255,0.12)",display:"flex",alignItems:"center",justifyContent:"center" }}><span style={{ fontSize:16,opacity:0.4 }}>★</span></div>}
                                             <p style={{ margin:0,flex:1,fontSize:14,fontFamily:"'Clash Display', 'Inter', sans-serif",fontWeight:700,color:"#fff",lineHeight:1.28,whiteSpace:"pre-line" }}>{ach.quote||"Achievement"}</p>
                                         </div>
                                         <div style={{ padding:"0 14px 10px",display:"flex",justifyContent:"flex-end" }}>

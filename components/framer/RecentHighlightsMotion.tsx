@@ -13,7 +13,7 @@ type Props = {
 
 const CSS = `
 .rh-motion { position:relative; isolation:isolate; color:#25232c; font-family:"Open Sans",Inter,Arial,sans-serif; container-type:inline-size; }
-.rh-motion:before { content:""; position:absolute; inset:-32px 0; z-index:-1; pointer-events:none; background-color:#fff; background-image:url("/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.png"); background-size:1200px auto; background-position:center top; background-repeat:repeat; }
+.rh-motion:before { content:""; position:absolute; inset:-32px 0; z-index:-1; pointer-events:none; background-color:#fff; background-image:url("/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.webp"); background-size:1200px auto; background-position:center top; background-repeat:repeat; }
 .rh-motion * { box-sizing:border-box; }
 .rh-inner { opacity:var(--exit-opacity,1); transform:translateY(var(--exit-y,0px)); }
 @media (prefers-reduced-motion:reduce) { .rh-inner { opacity:1!important; transform:none!important; } }

@@ -52,54 +52,54 @@ const CARD = "rgb(247, 249, 253)"
 const BLUE_SOFT = "rgb(231, 245, 243)"
 
 const IMG = {
-    hero: "/media/images/w5A5gFQ3xDXIOPdAO6Hd9R8x94.png",
-    productShot: "/media/images/c0ZrJ43E8YzlxtN3BDGgYTZvAY0.png",
-    realRig: "/media/images/QhoGZejGnTj0za16YRVzz0SQs8.png",
-    hardware: "/media/images/uy7vSdkGeRBAJWjgDkB4Lpw4aq0.png",
-    behaviours: "/media/images/7lJ9IsB7rIVCUWRR3yKxYQQs4DE.png",
-    principles: "/media/images/ySsqBzGtv9cAiCd95m10UkKvuio.png",
-    competitors: "/media/images/Nna71mpXc5lqAx0SOoXrN15DfxE.png",
-    childUsing: "/media/images/6po7EwRgA28vOkQHRi2n1zZPnDw.png",
-    recorderHand: "/media/images/TG4PifluHEDwHqvBBdYbNkAx15I.png",
-    chooseAPlace: "/media/images/eCDd16Txp9IvLystC8Qp8u25f4c.png",
-    gameLilypad: "/media/images/3rRQwvQAfrRpDK98oL7XB6LAJE.png",
-    gameCave: "/media/images/Ax9dcMsFfhqL5XHn15srPeo9SE.png",
-    gameBird: "/media/images/kw5OUgDLvuY7GfV4ObyRwM6PBN8.png",
-    gameGarden: "/media/images/NFRbqJQ7gdIOKwMpgjA2eJDCZog.png",
-    chamkiSingle: "/media/images/BjXQSAznObBNHqqEO687Jb2oqM.png",
-    fireflyAvatars: "/media/images/Ti6aJnN846OFYaPbn9T7JQf9FOg.png",
-    chamkiHome: "/media/images/WhBaJQ47iAwLNrx4WwKMScimkQ4.png",
-    charFrog: "/media/images/zaTNhCvgCqG9znUoNz8IDdEftc.png",
-    charOwl: "/media/images/dDXclXLeSRrxZyJEvDgDDdxyS4A.png",
-    charBird: "/media/images/Qud7QR0JaMHdhHVTW9gRERWYjc.png",
-    charButterfly: "/media/images/BzAvxP14b9eGYTU4JVaQNrSmeU.png",
-    caveA: "/media/images/1zUv36R9UXxmkLx52ox6EfDBdE.png",
-    caveB: "/media/images/PDEUaZ7Yc5Lxv4xcdEr9KWRRJRA.png",
-    caveC: "/media/images/UmXHtajKLB9Aq1o6RYuJ9uV23u4.png",
-    caveDark: "/media/images/f5IYHXEGxE0p3RxAUWA2W96jly0.png",
-    caveBubbles: "/media/images/UoVtupJ9GbnMZZAHRskQDrAh68.png",
-    calibration: "/media/images/8in6WV9fEeGyGogNYVRKPX67bZg.png",
-    photoTesting: "/media/images/1iHpB7UrUNkoKRJnGqR348qu1I.png",
-    photoArduino: "/media/images/xtz61mvVDHeuqHPutnNHKPf7Sc.png",
-    photoValues: "/media/images/NcI8WIARuT8pe7MaQYJ5eXFQAs.png",
-    photoFlatlay: "/media/images/tYA4CTi4m6yD39zVDzuMstAaOkg.png",
-    inputSelection: "/media/images/Wprz9EPOu2Y0bLnBjobuGPKOvw.png",
-    loopComposition: "/media/images/1nTIgeUBih2Hu0xW3tGDZ4qpXMQ.png",
-    pathComposition: "/media/images/gso4jDnSmqxZn6Zoqi0QTsWaCg.png",
-    breezyGif: "/media/images/8HWEPJ77W9jel6kUepmZbZ3SpZI.gif",
+    hero: "/media/images/w5A5gFQ3xDXIOPdAO6Hd9R8x94.webp",
+    productShot: "/media/images/c0ZrJ43E8YzlxtN3BDGgYTZvAY0.webp",
+    realRig: "/media/images/QhoGZejGnTj0za16YRVzz0SQs8.webp",
+    hardware: "/media/images/uy7vSdkGeRBAJWjgDkB4Lpw4aq0.webp",
+    behaviours: "/media/images/7lJ9IsB7rIVCUWRR3yKxYQQs4DE.webp",
+    principles: "/media/images/ySsqBzGtv9cAiCd95m10UkKvuio.webp",
+    competitors: "/media/images/Nna71mpXc5lqAx0SOoXrN15DfxE.webp",
+    childUsing: "/media/images/6po7EwRgA28vOkQHRi2n1zZPnDw.webp",
+    recorderHand: "/media/images/TG4PifluHEDwHqvBBdYbNkAx15I.webp",
+    chooseAPlace: "/media/images/eCDd16Txp9IvLystC8Qp8u25f4c.webp",
+    gameLilypad: "/media/images/3rRQwvQAfrRpDK98oL7XB6LAJE.webp",
+    gameCave: "/media/images/Ax9dcMsFfhqL5XHn15srPeo9SE.webp",
+    gameBird: "/media/images/kw5OUgDLvuY7GfV4ObyRwM6PBN8.webp",
+    gameGarden: "/media/images/NFRbqJQ7gdIOKwMpgjA2eJDCZog.webp",
+    chamkiSingle: "/media/images/BjXQSAznObBNHqqEO687Jb2oqM.webp",
+    fireflyAvatars: "/media/images/Ti6aJnN846OFYaPbn9T7JQf9FOg.webp",
+    chamkiHome: "/media/images/WhBaJQ47iAwLNrx4WwKMScimkQ4.webp",
+    charFrog: "/media/images/zaTNhCvgCqG9znUoNz8IDdEftc.webp",
+    charOwl: "/media/images/dDXclXLeSRrxZyJEvDgDDdxyS4A.webp",
+    charBird: "/media/images/Qud7QR0JaMHdhHVTW9gRERWYjc.webp",
+    charButterfly: "/media/images/BzAvxP14b9eGYTU4JVaQNrSmeU.webp",
+    caveA: "/media/images/1zUv36R9UXxmkLx52ox6EfDBdE.webp",
+    caveB: "/media/images/PDEUaZ7Yc5Lxv4xcdEr9KWRRJRA.webp",
+    caveC: "/media/images/UmXHtajKLB9Aq1o6RYuJ9uV23u4.webp",
+    caveDark: "/media/images/f5IYHXEGxE0p3RxAUWA2W96jly0.webp",
+    caveBubbles: "/media/images/UoVtupJ9GbnMZZAHRskQDrAh68.webp",
+    calibration: "/media/images/8in6WV9fEeGyGogNYVRKPX67bZg.webp",
+    photoTesting: "/media/images/1iHpB7UrUNkoKRJnGqR348qu1I.webp",
+    photoArduino: "/media/images/xtz61mvVDHeuqHPutnNHKPf7Sc.webp",
+    photoValues: "/media/images/NcI8WIARuT8pe7MaQYJ5eXFQAs.webp",
+    photoFlatlay: "/media/images/tYA4CTi4m6yD39zVDzuMstAaOkg.webp",
+    inputSelection: "/media/images/Wprz9EPOu2Y0bLnBjobuGPKOvw.webp",
+    loopComposition: "/media/images/1nTIgeUBih2Hu0xW3tGDZ4qpXMQ.webp",
+    pathComposition: "/media/images/gso4jDnSmqxZn6Zoqi0QTsWaCg.webp",
+    breezyGif: "/media/images/8HWEPJ77W9jel6kUepmZbZ3SpZI.webp",
     // illustrations drawn for the case study in the game's style
-    breathDiffers: "/media/hosted/4sa42w.png",
-    calibrate: "/media/hosted/d75d03.png",
+    breathDiffers: "/media/hosted/4sa42w.webp",
+    calibrate: "/media/hosted/d75d03.webp",
     nextTime: "https://res.cloudinary.com/dv5hapwlg/image/upload/f_auto,q_auto,w_1600/v1790519340/4_wjrd3e.png",
 }
 
 // Screen recordings of the cave iterations, looping.
 const VID = {
-    caveA: "https://res.cloudinary.com/devwmmx5j/video/upload/v1790427986/cave-rock_gu3mor.mp4",
-    caveB: "https://res.cloudinary.com/devwmmx5j/video/upload/v1790427987/cave-ribbon_ihx0ry.mp4",
-    caveC: "https://res.cloudinary.com/devwmmx5j/video/upload/v1790427987/cave-vines_w3efdb.mp4",
-    caveDark: "https://res.cloudinary.com/devwmmx5j/video/upload/v1790427988/owl-edges_swfslg.mp4",
-    caveBubbles: "https://res.cloudinary.com/devwmmx5j/video/upload/v1790427988/owl-bubbles_o1nzhp.mp4",
+    caveA: "https://res.cloudinary.com/devwmmx5j/video/upload/q_auto,w_1280/v1790427986/cave-rock_gu3mor.mp4",
+    caveB: "https://res.cloudinary.com/devwmmx5j/video/upload/q_auto,w_1280/v1790427987/cave-ribbon_ihx0ry.mp4",
+    caveC: "https://res.cloudinary.com/devwmmx5j/video/upload/q_auto,w_1280/v1790427987/cave-vines_w3efdb.mp4",
+    caveDark: "https://res.cloudinary.com/devwmmx5j/video/upload/q_auto,w_1280/v1790427988/owl-edges_swfslg.mp4",
+    caveBubbles: "https://res.cloudinary.com/devwmmx5j/video/upload/q_auto,w_1280/v1790427988/owl-bubbles_o1nzhp.mp4",
 }
 
 // primitives
@@ -254,7 +254,7 @@ function Vid({
         borderRadius: radius,
         background: "rgb(20, 18, 40)",
     }
-    if (still) return <img src={poster} alt={alt} style={box} />
+    if (still) return <img loading="lazy" decoding="async" src={poster} alt={alt} style={box} />
     const toggle = () => {
         const v = ref.current
         if (!v) return
@@ -424,10 +424,10 @@ function Statement({
 // Decisions are shown as clear, illustrated states from Breezy's game world.
 type DecTone = "considered" | "rejected" | "cost" | "open"
 const DEC_NOTE: Record<DecTone, { label: string; color: string; bg: string; border: string; art: string }> = {
-    considered: { label: "What we considered", color: BLUE, bg: BLUE_SOFT, border: "rgb(197, 226, 220)", art: "/media/hosted/qk49kq.png" },
-    rejected: { label: "Why we rejected it", color: RED, bg: TINT_RED, border: "rgb(244, 215, 211)", art: "/media/hosted/f7arlc.png" },
-    cost: { label: "The tradeoff", color: AMBER, bg: TINT_AMBER, border: "rgb(240, 217, 187)", art: "/media/hosted/dvqr1d.png" },
-    open: { label: "Still open", color: PURPLE, bg: TINT_PURPLE, border: "rgb(223, 213, 245)", art: "/media/hosted/j1a92f.png" },
+    considered: { label: "What we considered", color: BLUE, bg: BLUE_SOFT, border: "rgb(197, 226, 220)", art: "/media/hosted/qk49kq.webp" },
+    rejected: { label: "Why we rejected it", color: RED, bg: TINT_RED, border: "rgb(244, 215, 211)", art: "/media/hosted/f7arlc.webp" },
+    cost: { label: "The tradeoff", color: AMBER, bg: TINT_AMBER, border: "rgb(240, 217, 187)", art: "/media/hosted/dvqr1d.webp" },
+    open: { label: "Still open", color: PURPLE, bg: TINT_PURPLE, border: "rgb(223, 213, 245)", art: "/media/hosted/j1a92f.webp" },
 }
 function Decision({
     title,
@@ -525,15 +525,15 @@ function BreezyPlayableEmbed() {
     return (
         <div style={{ width: "100%" }}>
             <style dangerouslySetInnerHTML={{ __html: `@media(max-width:900px){.bz-game-mac{display:none!important}.bz-game-shot{display:block!important}}` }} />
-            <img className="bz-game-shot" src={IMG.chooseAPlace} alt="Breezy game preview" style={{ display: "none", width: "100%", height: "auto", borderRadius: 16 }} />
+            <img loading="lazy" decoding="async" className="bz-game-shot" src={IMG.chooseAPlace} alt="Breezy game preview" style={{ display: "none", width: "100%", height: "auto", borderRadius: 16 }} />
             <div className="bz-game-mac" style={{ width: "100%", padding: "0 3%", boxSizing: "border-box" }}>
                 <div style={{ position: "relative", width: "88%", margin: "0 auto", padding: "1.3% 1.3% 1.9%", boxSizing: "border-box", background: "#0b0b0c", borderRadius: "18px 18px 6px 6px" }}>
                     <div ref={screenRef} style={{ position: "relative", width: "100%", aspectRatio: "1440 / 817", background: "#000", borderRadius: 6, overflow: "hidden" }}>
                         {playing && scale > 0 ? (
-                            <iframe src={GAME_URL} aria-label="Breezy, live" allow="fullscreen; autoplay; clipboard-write" style={{ position: "absolute", top: 0, left: 0, width: 1440, height: 817, border: 0, transform: `scale(${scale})`, transformOrigin: "0 0" }} />
+                            <iframe loading="lazy" src={GAME_URL} aria-label="Breezy, live" allow="fullscreen; autoplay; clipboard-write" style={{ position: "absolute", top: 0, left: 0, width: 1440, height: 817, border: 0, transform: `scale(${scale})`, transformOrigin: "0 0" }} />
                         ) : (
                             <>
-                                <img src={IMG.chooseAPlace} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                                <img loading="lazy" decoding="async" src={IMG.chooseAPlace} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
                                 {!isCanvas && <button type="button" onClick={() => setPlaying(true)} aria-label="Play the Breezy prototype with sound" style={{ position: "absolute", inset: 0, zIndex: 2, border: 0, cursor: "pointer", background: "rgba(6,26,30,.24)", color: "#fff", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 9, fontFamily: BODY, textShadow: "0 2px 8px rgba(0,0,0,.6)" }}>
                                     <span style={{ fontSize: 26, fontWeight: 700 }}>▶ Play prototype</span>
                                     <span style={{ fontSize: 14, fontWeight: 600 }}>Sound starts when you play</span>
@@ -562,7 +562,7 @@ const CHAIN = [
 ]
 
 // Character sprites from the game (assets/char), hosted on Framer.
-const fu = (id: string) => `/media/images/${id}.png`
+const fu = (id: string) => `/media/images/${id}.webp`
 type Pose = "normal" | "waveA" | "waveB" | "happy" | "excited" | "sad"
 const SPRITES: Record<string, Record<Pose, string>> = {
     owl: {
@@ -720,20 +720,20 @@ function HeroScene() {
     const wing: Pose = (["normal", "waveA", "waveB", "waveA"] as Pose[])[tick]
     return (
         <div ref={ref} className={`bz-hero-scene ${active ? "bz-hero-active" : ""}`} role="img" aria-label="The Breezy forest: the bird and frog wave, the owl changes expression, and the butterfly flutters">
-            <img className="bz-hero-scene-bg" src={HERO_CLEAN} alt="" draggable={false} />
+            <img loading="lazy" decoding="async" className="bz-hero-scene-bg" src={HERO_CLEAN} alt="" draggable={false} />
             {(["bird", "owl", "frog"] as const).map((k) => {
                 const art = FIGMA_HERO[k]
                 return <div key={k} className={`bz-hero-char bz-hero-${k}`} aria-hidden="true" style={{ aspectRatio: `${art.w} / ${art.h}` }}>
                     <div className="bz-hero-figure">
-                        <img className="bz-figma-body" src={art.body} alt="" draggable={false} />
-                        {art.armBox && art.arm && <img className="bz-figma-arm" src={art.arm} alt="" draggable={false} style={{ left: `${(art.armBox.x / art.w) * 100}%`, top: `${(art.armBox.y / art.h) * 100}%`, width: `${(art.armBox.w / art.w) * 100}%`, height: `${(art.armBox.h / art.h) * 100}%` }} />}
-                        {FACE_NAMES.map((face) => <img key={face} className={`bz-figma-face bz-figma-face-${face}`} src={art.faces[face]} alt="" draggable={false} />)}
+                        <img loading="lazy" decoding="async" className="bz-figma-body" src={art.body} alt="" draggable={false} />
+                        {art.armBox && art.arm && <img loading="lazy" decoding="async" className="bz-figma-arm" src={art.arm} alt="" draggable={false} style={{ left: `${(art.armBox.x / art.w) * 100}%`, top: `${(art.armBox.y / art.h) * 100}%`, width: `${(art.armBox.w / art.w) * 100}%`, height: `${(art.armBox.h / art.h) * 100}%` }} />}
+                        {FACE_NAMES.map((face) => <img loading="lazy" decoding="async" key={face} className={`bz-figma-face bz-figma-face-${face}`} src={art.faces[face]} alt="" draggable={false} />)}
                     </div>
                 </div>
             })}
             <div className="bz-hero-char bz-hero-bfly" aria-hidden="true">
                 {(["normal", "waveA", "waveB"] as Pose[]).map((pose) => (
-                    <img key={pose} src={SPRITES.bfly[pose]} alt="" draggable={false} style={{ opacity: wing === pose ? 1 : 0 }} />
+                    <img loading="lazy" decoding="async" key={pose} src={SPRITES.bfly[pose]} alt="" draggable={false} style={{ opacity: wing === pose ? 1 : 0 }} />
                 ))}
             </div>
         </div>
@@ -782,7 +782,7 @@ function SpriteLoop({
             style={{ position: "relative", width: size, height: size, flex: `0 0 ${size}px` }}
         >
             {uniq.map((f) => (
-                <img
+                <img loading="lazy" decoding="async"
                     key={f}
                     src={SPRITES[k][f]}
                     alt=""
@@ -909,7 +909,7 @@ function BreezyBackToTop({ rootRef }: { rootRef: React.RefObject<HTMLDivElement 
 // Chapter rail: a quiet vertical track in the spirit of the Race It Home
 // track, with a frog that hops to the chapter you are reading. Wide screens
 // only, faint until hovered, and only while the case study is on screen.
-const SIDEBAR_LILY_PAD = "/media/images/x8YGErv76ZAEJe9eAjQ7USIdGnk.png"
+const SIDEBAR_LILY_PAD = "/media/images/x8YGErv76ZAEJe9eAjQ7USIdGnk.webp"
 
 const CHAPTERS = [
     ["01", "Breezy"],
@@ -984,8 +984,8 @@ function ChapterRail({ rootRef }: { rootRef: React.RefObject<HTMLDivElement | nu
                             className={i < on ? "bz-rail-done" : i === on ? "bz-rail-now" : undefined}
                         >
                             <span className="bz-rail-stop" aria-hidden="true">
-                                <img className="bz-rail-pad" src={SIDEBAR_LILY_PAD} alt="" />
-                                {i === on && <img className="bz-rail-active-frog" src={SPRITES.frog.normal} alt="" />}
+                                <img loading="lazy" decoding="async" className="bz-rail-pad" src={SIDEBAR_LILY_PAD} alt="" />
+                                {i === on && <img loading="lazy" decoding="async" className="bz-rail-active-frog" src={SPRITES.frog.normal} alt="" />}
                             </span>
                             <span className="bz-rail-label">
                                 <b>{n}</b> {l}
@@ -1577,15 +1577,15 @@ ${FONT_CSS}
 
 /* sprite cameos */
 .bzp-opp::before { content: ""; position: absolute; left: clamp(20px, 5%, 64px); bottom: 10px; width: 92px; height: 92px; z-index: 1;
-  background: url(/media/images/imgOqrJLi5tlGdY3xL762iimg.png) center / contain no-repeat; pointer-events: none; }
+  background: url(/media/images/imgOqrJLi5tlGdY3xL762iimg.webp) center / contain no-repeat; pointer-events: none; }
 .bzp-opp::after { content: ""; position: absolute; width: 0; height: 0; overflow: hidden;
-  background: url(/media/images/8EnuAxStnQn6WCVsFkngF5wQ8A.png), url(/media/images/rNVI1FJBupoVcVqawunBN0QwPLg.png), url(/media/images/1tQjK8mJhs2DYcgG3PLdQXrA.png); }
+  background: url(/media/images/8EnuAxStnQn6WCVsFkngF5wQ8A.webp), url(/media/images/rNVI1FJBupoVcVqawunBN0QwPLg.webp), url(/media/images/1tQjK8mJhs2DYcgG3PLdQXrA.webp); }
 .bz-on.bzp-opp::before { animation: bz-frogwave 2.4s steps(1) infinite; }
 @keyframes bz-frogwave {
-  0% { background-image: url(/media/images/imgOqrJLi5tlGdY3xL762iimg.png); }
-  15% { background-image: url(/media/images/8EnuAxStnQn6WCVsFkngF5wQ8A.png); } 30% { background-image: url(/media/images/rNVI1FJBupoVcVqawunBN0QwPLg.png); }
-  45% { background-image: url(/media/images/8EnuAxStnQn6WCVsFkngF5wQ8A.png); } 60% { background-image: url(/media/images/rNVI1FJBupoVcVqawunBN0QwPLg.png); }
-  75%, 100% { background-image: url(/media/images/1tQjK8mJhs2DYcgG3PLdQXrA.png); } }
+  0% { background-image: url(/media/images/imgOqrJLi5tlGdY3xL762iimg.webp); }
+  15% { background-image: url(/media/images/8EnuAxStnQn6WCVsFkngF5wQ8A.webp); } 30% { background-image: url(/media/images/rNVI1FJBupoVcVqawunBN0QwPLg.webp); }
+  45% { background-image: url(/media/images/8EnuAxStnQn6WCVsFkngF5wQ8A.webp); } 60% { background-image: url(/media/images/rNVI1FJBupoVcVqawunBN0QwPLg.webp); }
+  75%, 100% { background-image: url(/media/images/1tQjK8mJhs2DYcgG3PLdQXrA.webp); } }
 .bz-restart { position: relative; }
 .bz-restart-owl { position: absolute; top: 8px; right: clamp(16px, 3vw, 32px); display: flex; align-items: center; gap: 8px; }
 .bz-restart-say { background: #fff; border: 1px solid rgb(229, 234, 226); border-radius: 16px 16px 4px 16px; padding: 8px 14px;
@@ -2581,8 +2581,8 @@ ${FONT_CSS}
                                     <circle cx="179" cy="7" r="1.5" fill="#E5DED1" />
                                 </svg>
                                 <div style={{ position: "relative", transform: "rotate(-3deg)", border: "5px solid #FBF6EC", borderRadius: 5, boxShadow: "0 14px 28px rgba(54, 65, 70, .12), 0 2px 5px rgba(54, 65, 70, .10)", background: "#FAF5E8" }}>
-                                    <img src="/media/images/MSWxJBBjQDjCtuQ7PDleE4CN0.jpg" alt="" aria-hidden="true" width={1448} height={1086} loading="lazy" style={{ display: "block", width: "100%", height: "auto" }} />
-                                    <img src="/media/images/tD85C619dqw3aN9Cc5Kk7f8.jpg" alt="A childhood photograph of me resting on a bed" width={1280} height={960} loading="lazy" style={{ position: "absolute", left: "12%", top: "12%", width: "76%", height: "76%", objectFit: "contain", borderRadius: 2, boxShadow: "0 0 0 1px rgba(80, 70, 50, .08)" }} />
+                                    <img src="/media/images/MSWxJBBjQDjCtuQ7PDleE4CN0.webp" alt="" aria-hidden="true" width={1448} height={1086} loading="lazy" style={{ display: "block", width: "100%", height: "auto" }} />
+                                    <img src="/media/images/tD85C619dqw3aN9Cc5Kk7f8.webp" alt="A childhood photograph of me resting on a bed" width={1280} height={960} loading="lazy" style={{ position: "absolute", left: "12%", top: "12%", width: "76%", height: "76%", objectFit: "contain", borderRadius: 2, boxShadow: "0 0 0 1px rgba(80, 70, 50, .08)" }} />
                                 </div>
                             </div>
                             <figcaption style={{ marginTop: 26, textAlign: "center", fontSize: 13, lineHeight: 1.5, color: INK_2 }}>

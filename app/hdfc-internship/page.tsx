@@ -7,7 +7,7 @@ import { footer } from "@/content/footer"
 
 export const metadata: Metadata = { title: "HDFC MyCards: Product Design Internship | Digvijay Shelar" }
 
-const logo = (name: string, file: string) => ({ name, logo: { src: `/media/images/${file}.png` }, fit: "inherit", pad: -1 })
+const logo = (name: string, file: string) => ({ name, logo: { src: `/media/images/${file}.webp` }, fit: "inherit", pad: -1 })
 
 /** The earlier, longer write-up of the HDFC internship. */
 export default function Page() {
@@ -24,7 +24,7 @@ export default function Page() {
                 teamLabel="A team of 3 designers"
                 platform="Mobile web app"
                 toolsLabel="Figma, Claude"
-                heroImage={{ src: "/media/images/4N9ATOtDXxwo1JVU2L3k5t63Iw.png" }}
+                heroImage={{ src: "/media/images/4N9ATOtDXxwo1JVU2L3k5t63Iw.webp" }}
                 heroRatio={1.6}
                 heroFit="cover"
                 heroCaption=""

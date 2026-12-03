@@ -56,7 +56,7 @@ export default function Nav() {
             <div className={styles.bar} data-open={open}>
                 <div className={styles.row}>
                     <Link href="/" className={styles.logo} aria-label="Digvijay Shelar, home">
-                        <img src="/media/images/a12jVgGhIrhjJ6PnwtYNAhY54.png" alt="DS" width={60} height={40} />
+                        <img src="/media/images/a12jVgGhIrhjJ6PnwtYNAhY54.webp" alt="DS" width={60} height={40} />
                     </Link>
 
                     <nav className={styles.desktopLinks} aria-label="Main">

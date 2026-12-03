@@ -51,7 +51,7 @@ export const labs = [
         tags: "Figma Plugin",
         emoji: "",
         status: "live",
-        thumbnail: { src: "/media/images/68rZyouwG0Ku977TdOqrculWro.png" },
+        thumbnail: { src: "/media/images/68rZyouwG0Ku977TdOqrculWro.webp" },
         demoUrl: "https://youtu.be/8AK6aC_asCE?si=K-vI8TRWqkyOfMIm",
         liveUrl: "https://www.figma.com/community/plugin/1515717687593530643/design-token-generator",
         background: "rgb(210, 138, 255)",

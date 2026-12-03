@@ -32,7 +32,7 @@ const IMG: Record<string, Img> = {
     chCsr: im("zwAGfRIqz7GU4lJchqIU6jaWQ.webp", 560, 560),
     sceneYard: im("0CkuQKeXvDSJTUXeALnKzI6BI.webp", 760, 507),
     scenePile: im("lnTAB9ORc6q3It3Tec4vpYnpi20.webp", 480, 320),
-    field1: im("3hnboT9dCOITFOdLuh3AASPUff8.jpg", 1200, 1600),
+    field1: im("3hnboT9dCOITFOdLuh3AASPUff8.webp", 1200, 1600),
     field2: im("unscXLypaikGpTMOumyrQUb1iqo.svg", 411, 459),
     field3: im("wRPbg5TggYC0BAwttiCfxWk8Em8.svg", 398, 459),
 }

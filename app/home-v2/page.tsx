@@ -12,7 +12,7 @@ import { homeV2Projects } from "@/content/homeV2"
 
 export const metadata: Metadata = { title: "Digvijay Shelar" }
 
-const GRID = "/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.png"
+const GRID = "/media/images/FG8mlvDxt9bFwrDSJcxt9YaD6tk.webp"
 
 /** An earlier version of the home page, kept at /home-v2. */
 export default function Page() {
@@ -20,7 +20,7 @@ export default function Page() {
         <Snapshot name="home-v2">
             {/* Logo + progress bar shown while the page loads, then fades out */}
             <SnapshotMount selector=".framer-1f08wwk-container">
-                <FullScreenLoader imageUrl="/media/images/TGAaDYhIvhM4hGeWR1KAOCAdnZg.png" logoSize={120} barColor="rgb(220, 38, 38)" loadDuration={1500} />
+                <FullScreenLoader imageUrl="/media/images/TGAaDYhIvhM4hGeWR1KAOCAdnZg.webp" logoSize={120} barColor="rgb(220, 38, 38)" loadDuration={1500} />
             </SnapshotMount>
             <SnapshotMount selector=".framer-o8q6ac-container">
                 <KineticTextSwapper

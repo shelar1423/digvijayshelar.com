@@ -1,4 +1,5 @@
 "use client"
+import { sized } from "@/lib/media"
 import * as React from "react"
 import { addPropertyControls, ControlType, RenderTarget } from "@/lib/framer-compat"
 // @ts-ignore Framer code component module
@@ -20,67 +21,67 @@ type Img = { src: string; w: number; h: number }
 const im = (id: string, w: number, h: number): Img => ({ src: FU + id, w, h })
 
 const IMG: Record<string, Img> = {
-    heroBus: im("j5E5DtS5jY4qEU3MR0qsTk6wfs.png", 1536, 1024),
-    conductor: im("G63lq7FpnxgC9k0s3ZRyMIlQ.png", 1024, 1536),
-    tlKeypad: im("ULHwMSJaY9Dv9aHy47pmuvCfn0.png", 1254, 1254),
-    tlContract: im("KdcfQCYDE8ufEjXk4rqjFKrTeQ.png", 1254, 1254),
-    tlTouch: im("QBjUxsWC8UQB8hE7pGCBKD1imY.png", 1254, 1254),
-    tlUpi: im("as3lZuCrxeXya5GWkB2ikEx8sg.png", 1254, 1254),
-    aisle: im("JCD4Z1c5jSpveGN4cx19kTYXQs.png", 1536, 1024),
-    desk: im("oj8HWoj6wH7U1gkNu6ga68r16h4.png", 1536, 1024),
-    mStart: im("kdhbGICNV46Phc0xSwXHdvoPRc.png", 629, 1363),
-    mAdd: im("tABzDvgvMK1sEfSqY28OA5UJ10.png", 629, 1363),
-    mReview: im("DlPKFEgSMwj6Mi9FGf75J5luHY.png", 629, 1363),
-    field1: im("f4R70LphHdyFbkDqL6mOBT34Nkk.jpg", 787, 1400),
-    field2: im("OGE5M6J76C65zGAtnin8Rqzl20.png", 640, 856),
-    field3: im("BOfoeKXmw2ogjiWGT2tUQ4pQ6Y8.png", 640, 856),
-    ticket: im("1EKW40jVezNq5KCNKORucOMys.png", 1200, 1600),
-    screenToday: im("J0wf5sFkvLNYApBx8VK3SsprMMM.png", 886, 1420),
-    keys1: im("fxkLVQt5LhDhrEZUBE0cUPDgkXI.png", 1240, 600),
-    keys2: im("2QPEW6gtL832CBctPdcVkxGjZm0.png", 1240, 600),
-    seq1: im("qCvqlR80VGTVyqTebMJW2MpfWBc.png", 386, 830),
-    seq2: im("qC7Y9k7PmOk7wtVqnlsL6Pui94.png", 386, 830),
-    seq3: im("ehaVJnSyNHIJPOPHLyzeOLNNGA.png", 386, 830),
-    seq4: im("X6fmkuj4Ytj9bMgA0qZffo9jU.png", 386, 830),
-    seq5: im("7NVntqCmRwgFIhdd8Q6Y7dPF00.png", 386, 830),
-    seq6: im("JnsST8iuZFPYdgXX7GFJfQpBkz0.png", 386, 830),
-    seq7: im("r4ZarH2Imqxul1yoDYUo3inQM.png", 386, 830),
-    seq8: im("JTyzGSi2H5LVWRiBBNIEBCTg75s.png", 386, 830),
-    loop1: im("hDcBGR4ziInsItW9uNcRvZtEm8.png", 444, 760),
-    loop2: im("TPCXZikefK99OM5K0TdSjjOM.png", 444, 760),
-    loop3: im("5o9mTEY7hcqFkuiFspVvXAX3OQ.png", 444, 760),
-    loop4: im("RcSf1KsLsTdJfpgtsSovw8WhQ.png", 444, 760),
-    skDest1: im("MkvP9lAxnFpraehq1Cv0yhS7pSM.png", 1050, 1400),
-    skDest2: im("edr4GWGFSRAky2aPRrNW64Djo.png", 1400, 1050),
-    skCount1: im("GMtCAvMMpDYmEV8nrfMTwdR4NDU.png", 1400, 1050),
-    skCount2: im("CvFCKNyL50MCiXOy103YhnOBdUg.png", 1400, 1050),
-    skCount3: im("r5h70ACpYDWekQIbo4MllH8yJVc.png", 1400, 1050),
-    skAct1: im("FCbXQeXwmM0MqMDluxtPktDo.png", 1400, 1050),
-    skAct2: im("XwXgmQPaJYnMLkWG2WVZyMvvU5U.png", 1400, 1050),
-    skAct3: im("tPbZ9d0GAswryCzYI2mVsnpFFqA.png", 1400, 1050),
-    wf1: im("r6E9JuSScFkj7FAjq34tFam7g4.png", 450, 900),
-    wf2: im("waJxHeXWTasisS3WIm5PrZT2cE.png", 450, 900),
-    wf3: im("m8eJLlDoXXAxyOzyiF1vW35Qv0.png", 360, 640),
-    wf4: im("n8yYnvILOnnpU8hB5XRRgfCGMQU.png", 360, 640),
-    grandma: im("PKEyOtp3WZroBPT6sTJgbZdXYPk.png", 1050, 1400),
-    glareToday: im("PFUbThVMPhTaXFXwOKwQ7Z4mKos.png", 600, 1120),
-    glareMine: im("yx4JyybzmDElgGZ3BtR7UAWcRE.png", 720, 1280),
-    upiReview: im("0AyKJldJQtMXnUp0wb4tUJ9N4.png", 720, 1280),
-    upiQR: im("YgFkTogXYfuXTADVIR9odeXHgg.png", 720, 1280),
-    upiStatus: im("gqhC8PrEakaKMu82nXMWJzS35j0.png", 720, 1280),
-    upiPaid: im("alAK3zivMMuS6CKmP9uhPUiNPo.png", 720, 1280),
-    focusForm: im("doJC7ThaeYnfGTZQ8tFDt5Amw.png", 376, 656),
-    focusPad: im("gF1Hnh64TC4Gj560n4XicyuT9k0.png", 630, 1124),
-    typeStops: im("5nMxE1RYiV3B2WjsyKF4sqDrUA.png", 630, 1124),
-    typeMixed: im("B3UvbSAChBAWBUZsAAEXfzJX0jg.png", 630, 1124),
-    typePass: im("tWka4bo4FMfCmNMlWn9bqvdErg.png", 630, 1124),
-    fbCount: im("AP0OODDBhn4nQmzXwiwf2oQ9zVk.png", 720, 1280),
-    fbUndo: im("34WdhRQvoS0Um7VWNmWf6Sgnkc.png", 630, 1124),
-    fbPrinted: im("jSic3CaqbMsImROQobL4khTTQ0w.png", 720, 1280),
-    errGps: im("ZJKaKbViRv8KTf7IIpOxeuzxKVY.png", 630, 1124),
-    errUpi: im("3KmTRbFS5S64HHVbCEH3drLKYyg.png", 630, 1124),
-    errPrint: im("5Mx9kqLduDeypi02vCoyr9Pw1Q.png", 630, 1124),
-    errPaper: im("q9NHxSepjPwlhrhUKdZwyOTMM.png", 630, 1124),
+    heroBus: im("j5E5DtS5jY4qEU3MR0qsTk6wfs.webp", 1536, 1024),
+    conductor: im("G63lq7FpnxgC9k0s3ZRyMIlQ.webp", 1024, 1536),
+    tlKeypad: im("ULHwMSJaY9Dv9aHy47pmuvCfn0.webp", 1254, 1254),
+    tlContract: im("KdcfQCYDE8ufEjXk4rqjFKrTeQ.webp", 1254, 1254),
+    tlTouch: im("QBjUxsWC8UQB8hE7pGCBKD1imY.webp", 1254, 1254),
+    tlUpi: im("as3lZuCrxeXya5GWkB2ikEx8sg.webp", 1254, 1254),
+    aisle: im("JCD4Z1c5jSpveGN4cx19kTYXQs.webp", 1536, 1024),
+    desk: im("oj8HWoj6wH7U1gkNu6ga68r16h4.webp", 1536, 1024),
+    mStart: im("kdhbGICNV46Phc0xSwXHdvoPRc.webp", 629, 1363),
+    mAdd: im("tABzDvgvMK1sEfSqY28OA5UJ10.webp", 629, 1363),
+    mReview: im("DlPKFEgSMwj6Mi9FGf75J5luHY.webp", 629, 1363),
+    field1: im("f4R70LphHdyFbkDqL6mOBT34Nkk.webp", 787, 1400),
+    field2: im("OGE5M6J76C65zGAtnin8Rqzl20.webp", 640, 856),
+    field3: im("BOfoeKXmw2ogjiWGT2tUQ4pQ6Y8.webp", 640, 856),
+    ticket: im("1EKW40jVezNq5KCNKORucOMys.webp", 1200, 1600),
+    screenToday: im("J0wf5sFkvLNYApBx8VK3SsprMMM.webp", 886, 1420),
+    keys1: im("fxkLVQt5LhDhrEZUBE0cUPDgkXI.webp", 1240, 600),
+    keys2: im("2QPEW6gtL832CBctPdcVkxGjZm0.webp", 1240, 600),
+    seq1: im("qCvqlR80VGTVyqTebMJW2MpfWBc.webp", 386, 830),
+    seq2: im("qC7Y9k7PmOk7wtVqnlsL6Pui94.webp", 386, 830),
+    seq3: im("ehaVJnSyNHIJPOPHLyzeOLNNGA.webp", 386, 830),
+    seq4: im("X6fmkuj4Ytj9bMgA0qZffo9jU.webp", 386, 830),
+    seq5: im("7NVntqCmRwgFIhdd8Q6Y7dPF00.webp", 386, 830),
+    seq6: im("JnsST8iuZFPYdgXX7GFJfQpBkz0.webp", 386, 830),
+    seq7: im("r4ZarH2Imqxul1yoDYUo3inQM.webp", 386, 830),
+    seq8: im("JTyzGSi2H5LVWRiBBNIEBCTg75s.webp", 386, 830),
+    loop1: im("hDcBGR4ziInsItW9uNcRvZtEm8.webp", 444, 760),
+    loop2: im("TPCXZikefK99OM5K0TdSjjOM.webp", 444, 760),
+    loop3: im("5o9mTEY7hcqFkuiFspVvXAX3OQ.webp", 444, 760),
+    loop4: im("RcSf1KsLsTdJfpgtsSovw8WhQ.webp", 444, 760),
+    skDest1: im("MkvP9lAxnFpraehq1Cv0yhS7pSM.webp", 1050, 1400),
+    skDest2: im("edr4GWGFSRAky2aPRrNW64Djo.webp", 1400, 1050),
+    skCount1: im("GMtCAvMMpDYmEV8nrfMTwdR4NDU.webp", 1400, 1050),
+    skCount2: im("CvFCKNyL50MCiXOy103YhnOBdUg.webp", 1400, 1050),
+    skCount3: im("r5h70ACpYDWekQIbo4MllH8yJVc.webp", 1400, 1050),
+    skAct1: im("FCbXQeXwmM0MqMDluxtPktDo.webp", 1400, 1050),
+    skAct2: im("XwXgmQPaJYnMLkWG2WVZyMvvU5U.webp", 1400, 1050),
+    skAct3: im("tPbZ9d0GAswryCzYI2mVsnpFFqA.webp", 1400, 1050),
+    wf1: im("r6E9JuSScFkj7FAjq34tFam7g4.webp", 450, 900),
+    wf2: im("waJxHeXWTasisS3WIm5PrZT2cE.webp", 450, 900),
+    wf3: im("m8eJLlDoXXAxyOzyiF1vW35Qv0.webp", 360, 640),
+    wf4: im("n8yYnvILOnnpU8hB5XRRgfCGMQU.webp", 360, 640),
+    grandma: im("PKEyOtp3WZroBPT6sTJgbZdXYPk.webp", 1050, 1400),
+    glareToday: im("PFUbThVMPhTaXFXwOKwQ7Z4mKos.webp", 600, 1120),
+    glareMine: im("yx4JyybzmDElgGZ3BtR7UAWcRE.webp", 720, 1280),
+    upiReview: im("0AyKJldJQtMXnUp0wb4tUJ9N4.webp", 720, 1280),
+    upiQR: im("YgFkTogXYfuXTADVIR9odeXHgg.webp", 720, 1280),
+    upiStatus: im("gqhC8PrEakaKMu82nXMWJzS35j0.webp", 720, 1280),
+    upiPaid: im("alAK3zivMMuS6CKmP9uhPUiNPo.webp", 720, 1280),
+    focusForm: im("doJC7ThaeYnfGTZQ8tFDt5Amw.webp", 376, 656),
+    focusPad: im("gF1Hnh64TC4Gj560n4XicyuT9k0.webp", 630, 1124),
+    typeStops: im("5nMxE1RYiV3B2WjsyKF4sqDrUA.webp", 630, 1124),
+    typeMixed: im("B3UvbSAChBAWBUZsAAEXfzJX0jg.webp", 630, 1124),
+    typePass: im("tWka4bo4FMfCmNMlWn9bqvdErg.webp", 630, 1124),
+    fbCount: im("AP0OODDBhn4nQmzXwiwf2oQ9zVk.webp", 720, 1280),
+    fbUndo: im("34WdhRQvoS0Um7VWNmWf6Sgnkc.webp", 630, 1124),
+    fbPrinted: im("jSic3CaqbMsImROQobL4khTTQ0w.webp", 720, 1280),
+    errGps: im("ZJKaKbViRv8KTf7IIpOxeuzxKVY.webp", 630, 1124),
+    errUpi: im("3KmTRbFS5S64HHVbCEH3drLKYyg.webp", 630, 1124),
+    errPrint: im("5Mx9kqLduDeypi02vCoyr9Pw1Q.webp", 630, 1124),
+    errPaper: im("q9NHxSepjPwlhrhUKdZwyOTMM.webp", 630, 1124),
 }
 
 /* ---------- content ---------- */
@@ -330,7 +331,7 @@ function srcSet(i: Img) {
     const long = Math.max(i.w, i.h)
     return [512, 1024, 2048]
         .filter((s) => s < long)
-        .map((s) => `${i.src}?scale-down-to=${s} ${Math.round((i.w * s) / long)}w`)
+        .map((s) => `${sized(i.src, Math.round((i.w * s) / long))} ${Math.round((i.w * s) / long)}w`)
         .concat(`${i.src} ${i.w}w`)
         .join(", ")
 }
@@ -386,7 +387,7 @@ function Device(p: { k: string; alt: string; className?: string; sizes?: string;
 
 const UI = "'Noto Sans', 'Schibsted Grotesk', sans-serif"
 const TM_FONTS = ``
-const DEVICE = "/media/images/kdhbGICNV46Phc0xSwXHdvoPRc.png"
+const DEVICE = "/media/images/kdhbGICNV46Phc0xSwXHdvoPRc.webp"
 
 const FROM = { n: "07", name: "Loni Kalbhor" }
 const NEXT_STOP = { n: "08", name: "Camp", a: 10, c: 5 }
@@ -611,7 +612,7 @@ function ConductorTicketMachine() {
                         </div>
                     </div>)}
                     {!ticket && <span className={"tm-stub" + (hasTorn ? " is-torn" : "")}><PaperHead /></span>}
-                    <img className="tm-body" src={DEVICE + "?scale-down-to=1024"} alt="" draggable={false} />
+                    <img loading="lazy" decoding="async" className="tm-body" src={sized(DEVICE, 1024)} alt="" draggable={false} />
                     <div className="tm-screen" ref={screen}>
                         <div className="u" style={{ transform: `scale(${scale})` }}>
                             {step === "form" && (

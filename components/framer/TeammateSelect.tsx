@@ -369,7 +369,7 @@ export default function TeammateSelect(props: TeammateSelectProps) {
                                                 {t.video ? (
                                                     <video src={t.video} poster={t.character?.src} autoPlay muted loop playsInline preload="metadata" />
                                                 ) : (
-                                                    <span className="ts-tile">{t.character?.src && <img src={t.character.src} srcSet={t.character.srcSet} alt="" />}</span>
+                                                    <span className="ts-tile">{t.character?.src && <img loading="lazy" decoding="async" src={t.character.src} srcSet={t.character.srcSet} alt="" />}</span>
                                                 )}
                                             </span>
                                         </span>
@@ -383,7 +383,7 @@ export default function TeammateSelect(props: TeammateSelectProps) {
                                                             <i aria-hidden="true" />
                                                             {t.role}
                                                         </span>
-                                                        {t.logo ? <img className="ts-logo" src={t.logo} alt={t.company || ""} /> : t.company ? <span className="ts-co">{t.company}</span> : null}
+                                                        {t.logo ? <img loading="lazy" decoding="async" className="ts-logo" src={t.logo} alt={t.company || ""} /> : t.company ? <span className="ts-co">{t.company}</span> : null}
                                                     </span>
                                                 </span>
                                             )}
@@ -408,7 +408,7 @@ const DEFAULT_TEAMMATES: Teammate[] = [
         quest: "During my HDFC Bank internship",
         excerpt: "He consistently shows a willingness to learn, explore new possibilities, and turn ideas into practical solutions.",
         quote: "Digvijay Shelar has been a valuable addition to our team during his two-month internship. He is highly creative, brings fresh perspectives, and demonstrates a strong understanding of the latest technologies and innovative solutions. His dedication, enthusiasm, and commitment to delivering quality work are truly commendable. He consistently shows a willingness to learn, explore new possibilities, and turn ideas into practical solutions. I wish him all the very best for his future endeavors.",
-        character: { src: "/media/images/UaeN6iEjhucvoTB3YcXivKbyk8.png" },
+        character: { src: "/media/images/UaeN6iEjhucvoTB3YcXivKbyk8.webp" },
         logo: HDFC_LOGO,
         link: "https://www.linkedin.com/in/suresh-sonawane-4b83a6256/",
     },
@@ -420,7 +420,7 @@ const DEFAULT_TEAMMATES: Teammate[] = [
         quest: "During my HDFC Bank internship",
         excerpt: "What stood out to me was his ability to bring visual clarity to his designs while keeping usability and user needs in mind.",
         quote: "I had the pleasure of working with Digvijay during his 3-month internship at HDFC, and I was impressed by his strong UI design skills and thoughtful approach to product design.\n\nHe has a great eye for visual design, a good understanding of UI principles, and the ability to think beyond aesthetics to consider the overall product experience. What stood out to me was his ability to bring visual clarity to his designs while keeping usability and user needs in mind.\n\nHe is a curious, capable designer with a lot of potential, and I’m confident he will continue to grow and make meaningful contributions to any team he joins. I’d happily recommend him to teams looking for a designer with strong visual skills and a solid foundation in product thinking.",
-        character: { src: "/media/images/kbh7UbasEERiiIGJaJqF64gfHIk.png" },
+        character: { src: "/media/images/kbh7UbasEERiiIGJaJqF64gfHIk.webp" },
         logo: HDFC_LOGO,
         link: "https://www.linkedin.com/in/nishant-saxena-0b98ab186/",
     },
@@ -432,7 +432,7 @@ const DEFAULT_TEAMMATES: Teammate[] = [
         quest: "On HDFC CASA Statement Design and MyCards",
         excerpt: "He was always prompt, proactive, and brought fresh perspectives to the table.",
         quote: "I had the opportunity to work with Digvijay on two projects, HDFC CASA Statement Design and MyCards, and what stood out to me was his enthusiasm, creativity, and ability to turn ideas into action quickly. He was always prompt, proactive, and brought fresh perspectives to the table. His knowledge of AI and design tools, combined with his curiosity and willingness to experiment, made collaborating with him a great experience. I’m confident he’ll be a valuable addition to any team, bringing fresh ideas, energy, and a genuine passion for design.",
-        character: { src: "/media/images/K1ecufpZhCY9ftdRBIB1KhsjxM.png" },
+        character: { src: "/media/images/K1ecufpZhCY9ftdRBIB1KhsjxM.webp" },
         logo: HDFC_LOGO,
         link: "https://www.linkedin.com/in/nandini-biswas/",
     },

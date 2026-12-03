@@ -36,7 +36,7 @@ export default function Hero() {
                         <div className={styles.titles}>
                             <InternshipBadge
                                 label="Former Intern @ HDFC Bank"
-                                image="/media/images/yBZrb0A6fflp7CrS16rSSbyfhY.png"
+                                image="/media/images/yBZrb0A6fflp7CrS16rSSbyfhY.webp"
                                 imageFit="contain"
                                 href="/hdfc"
                                 dotColor="rgb(28, 63, 202)"
@@ -83,8 +83,8 @@ export default function Hero() {
                                 autoRevealYSpeed={0.4}
                                 autoRevealXRange={60}
                                 autoRevealYRange={20}
-                                baseImageUrl="/media/images/qSpWDEPithEdyR80kEmgwGPM.png"
-                                revealImageUrl="/media/images/lpnoqoJ5dBlln5kSgZreJU2geE.png"
+                                baseImageUrl="/media/images/qSpWDEPithEdyR80kEmgwGPM.webp"
+                                revealImageUrl="/media/images/lpnoqoJ5dBlln5kSgZreJU2geE.webp"
                                 blobRadius={0.3}
                                 blobFadeSpeed={2.5}
                                 colorBgVec3="1.0,1.0,1.0"
@@ -109,7 +109,7 @@ export default function Hero() {
                     className={styles.wop}
                     aria-label="Featured on Wall of Portfolios"
                 >
-                    <img src="/media/images/gw4m3I0W8SPyvXWtCvTRI8p0mNc.png" alt="" />
+                    <img src="/media/images/gw4m3I0W8SPyvXWtCvTRI8p0mNc.webp" alt="" />
                 </a>
             </section>
 

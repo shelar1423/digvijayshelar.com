@@ -631,7 +631,7 @@ function AppTile({ app, size = 72, fit = "contain", pad = 0, accent }: any) {
                 }}
             >
                 {src ? (
-                    <img
+                    <img loading="lazy" decoding="async"
                         src={src}
                         srcSet={app.logo.srcSet}
                         alt=""
@@ -982,7 +982,7 @@ function IconSlot({
             }}
         >
             {src ? (
-                <img
+                <img loading="lazy" decoding="async"
                     src={src}
                     srcSet={img?.srcSet}
                     alt=""
@@ -3757,7 +3757,7 @@ export default function MyCardsCaseStudy(props: any) {
                                 }}
                             >
                                 {heroSrc ? (
-                                    <img
+                                    <img loading="lazy" decoding="async"
                                         src={heroSrc}
                                         srcSet={heroImage?.srcSet}
                                         alt={heroImage?.alt || title}

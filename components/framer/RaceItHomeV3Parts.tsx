@@ -30,9 +30,9 @@ export const img = (id: string) => /^(https?:|data:|\/)/.test(id) ? id : FU + id
 
 // Cleaned pre-Blinkit camera stills, hosted on Framer to avoid third-party hosting.
 export const CLEAN_SHOTS = {
-    chase: "/media/images/YCojgg7c4O7dVHT1ckEIfxE5Y.png",
-    jump: "/media/images/KS9SAaHW5qRO7A8Sy0rNVnShAo.png",
-    loop: "/media/images/3qOTelflFIEj8QAQ9Q94CEvpIVg.png",
+    chase: "/media/images/YCojgg7c4O7dVHT1ckEIfxE5Y.webp",
+    jump: "/media/images/KS9SAaHW5qRO7A8Sy0rNVnShAo.webp",
+    loop: "/media/images/3qOTelflFIEj8QAQ9Q94CEvpIVg.webp",
 }
 
 export const CLOUD = "https://res.cloudinary.com/devwmmx5j/video/upload/"
@@ -202,7 +202,7 @@ function Zoom(p: { src: string; video?: string; alt?: string; onClose: () => voi
             {p.video ? (
                 <video ref={clip} className="rh-zoom-shot" src={p.video} poster={p.src} muted autoPlay loop playsInline aria-label={p.alt || "Screen recording"} onClick={(e) => e.stopPropagation()} />
             ) : (
-                <img className="rh-zoom-shot" src={p.src} alt={p.alt || ""} onClick={(e) => e.stopPropagation()} />
+                <img loading="lazy" decoding="async" className="rh-zoom-shot" src={p.src} alt={p.alt || ""} onClick={(e) => e.stopPropagation()} />
             )}
         </div>,
         document.body
@@ -394,7 +394,7 @@ export function SkuChart(p: { feedUrl?: string }) {
                     const n = snapshot.counts[b.name]
                     return (
                         <div className="rh-bar-row" key={b.name}>
-                            <img src={img(b.logo)} alt={b.name} />
+                            <img loading="lazy" decoding="async" src={img(b.logo)} alt={b.name} />
                             <span className="rh-track-bar">
                                 <span className="rh-bar" style={{ width: `${(n / max) * progress * 100}%`, background: b.c }} />
                             </span>
@@ -457,9 +457,9 @@ export function reducedMotion() {
 /* ---------- content ---------- */
 
 export const SURVEY = [
-    { icon: "jiO2BiuktX2safntysTO1gacLA0.png", to: 54, c: "#0C831F", t: "open the car and play with it", short: "Open it" },
-    { icon: "PbEVjRwX1NqUA2dlwCxunkGdc3g.png", to: 24, c: "#F8CB46", t: "prefer keeping it sealed", short: "Keep sealed" },
-    { icon: "8eS7Tdjaa5eWpuAguAMxJy72E.png", to: 16, c: "#697079", t: "buy two, one to open and one to preserve", short: "Buy two" },
+    { icon: "jiO2BiuktX2safntysTO1gacLA0.webp", to: 54, c: "#0C831F", t: "open the car and play with it", short: "Open it" },
+    { icon: "PbEVjRwX1NqUA2dlwCxunkGdc3g.webp", to: 24, c: "#F8CB46", t: "prefer keeping it sealed", short: "Keep sealed" },
+    { icon: "8eS7Tdjaa5eWpuAguAMxJy72E.webp", to: 16, c: "#697079", t: "buy two, one to open and one to preserve", short: "Buy two" },
 ]
 
 export const PRINCIPLES = [
@@ -575,7 +575,7 @@ export function PrincipleArt({ kind }: { kind: string }) {
 
 export const EVIDENCE = [
     {
-        im: "KVwYhAttsifOo8Lz2ulK6hbePlM.png",
+        im: "KVwYhAttsifOo8Lz2ulK6hbePlM.webp",
         stat: <Count to={38.6} dec={1} suf="M" />,
         t: "Virtual try-ons at Lenskart in India during FY25",
         d: "Millions of people were already trying products virtually.",
@@ -583,7 +583,7 @@ export const EVIDENCE = [
         href: "https://static.lenskart.com/media/desktop/corporate/LenskartSolutionsLimited-RHP_signed.pdf",
     },
     {
-        im: "ZzjnRqxTJnDVwH6XMV3tJXaL80M.png",
+        im: "ZzjnRqxTJnDVwH6XMV3tJXaL80M.webp",
         stat: <span>1 in 3</span>,
         t: "Indian shoppers prefer virtual trials",
         d: "Half of these users report significantly higher online spending.",
@@ -591,7 +591,7 @@ export const EVIDENCE = [
         href: "https://www.deloitte.com/in/en/about/press-room/indias-e-commerce-market-set-to-reach--250-billion-by-2030.html",
     },
     {
-        im: "YOP3vXWcm9YTM4XY7XpKXcwHz8.png",
+        im: "YOP3vXWcm9YTM4XY7XpKXcwHz8.webp",
         stat: <Count to={250} suf="M+" />,
         t: "Monthly Snapchat users in India, 2025",
         d: "Nearly 80% of Indian Snapchatters use Lenses daily.",
@@ -605,10 +605,10 @@ export const CONTROLS = [
         n: "01",
         t: "Launch",
         hint: "A lever you pull",
-        before: "YazBoEHDGqo3dyp4XPzlnZ2Lw.png",
+        before: "YazBoEHDGqo3dyp4XPzlnZ2Lw.webp",
         after: cleanLaunchPoster,
         afterVideo: cleanLaunchVideo,
-        ill: "VUIXcA5M8siyL8XENbrukKcoyg.png",
+        ill: "VUIXcA5M8siyL8XENbrukKcoyg.webp",
         was: "The race simply began.",
         now: "A lever you pull.",
         why: "Pulling back and releasing the lever mirrors launching a real toy car, so the gesture explains what happens next.",
@@ -617,10 +617,10 @@ export const CONTROLS = [
         n: "02",
         t: "Steer",
         hint: "Tilt the phone",
-        before: "Qlo4FxIy5cF4FVpKCYWS8T3xPV4.png",
+        before: "Qlo4FxIy5cF4FVpKCYWS8T3xPV4.webp",
         after: cleanSteerPoster,
         afterVideo: cleanSteerVideo,
-        ill: "0BCdFhj93JQZL4MsWBrGDAuEPU.png",
+        ill: "0BCdFhj93JQZL4MsWBrGDAuEPU.webp",
         was: "Tap left to steer left, tap right to steer right.",
         now: "Tilt the phone to steer, with a guide that shows which way.",
         why: "Turning the whole phone feels like turning the car, and keeps the screen clear for the race.",
@@ -629,10 +629,10 @@ export const CONTROLS = [
         n: "03",
         t: "Jump",
         hint: "Tip the phone up",
-        before: "4atNq8UVkN8Ve4mijxSjdM4O8.png",
+        before: "4atNq8UVkN8Ve4mijxSjdM4O8.webp",
         after: cleanJumpPoster,
         afterVideo: cleanJumpVideo,
-        ill: "bDx9Uno3By8CQsKOjCMlCR0pmeE.png",
+        ill: "bDx9Uno3By8CQsKOjCMlCR0pmeE.webp",
         was: "Aim at the hoop to boost your speed.",
         now: "Tip the phone up as the rings meet to jump the fire hoop.",
         why: "Real Hot Wheels tracks have ramps and hoops to jump through. Tipping the phone up lifts the car’s nose off the ramp, and the closing rings show when.",
@@ -640,7 +640,7 @@ export const CONTROLS = [
 ]
 
 export const CAMERA = [
-    { src: "L7zScr0NdcWsOfnz1SmcryXLns.png", t: "Launch", angle: "Road ahead", cap: "See the road ahead before launching." },
+    { src: "L7zScr0NdcWsOfnz1SmcryXLns.webp", t: "Launch", angle: "Road ahead", cap: "See the road ahead before launching." },
     { src: CLEAN_SHOTS.chase, t: "Race", angle: "Chase cam", cap: "Follow the car and see upcoming obstacles." },
     { src: CLEAN_SHOTS.jump, t: "Jump", angle: "Behind the car", cap: "Follow the car over the ramp." },
     { src: CLEAN_SHOTS.loop, t: "Loop", angle: "Side on", cap: "Keep the full loop in view." },
@@ -648,11 +648,11 @@ export const CAMERA = [
 
 // Dated fallback while the optional daily feed is unavailable.
 export const BARS = [
-    { logo: "rBMwZxhAjKvcanoECKs6OVEhbo.png", name: "Blinkit", n: 799, c: "#F6CB37" },
-    { logo: "B9TwCSIcuNvBAPwDfwfoldDiNE0.png", name: "Swiggy Instamart", n: 457, c: "#F57C25" },
-    { logo: "tFPeIvzGllAZN2twvyyR8oPrgA.png", name: "Zepto", n: 383, c: "#743CBF" },
-    { logo: "7eQtyIp5VTVCcU1Xt21Xf8GPgk.png", name: "BigBasket", n: 240, c: "#78B83D" },
-    { logo: "O4J23EEpJWhAtjsVLINd1DpzXY.png", name: "Flipkart Minutes", n: 36, c: "#2874F0" },
+    { logo: "rBMwZxhAjKvcanoECKs6OVEhbo.webp", name: "Blinkit", n: 799, c: "#F6CB37" },
+    { logo: "B9TwCSIcuNvBAPwDfwfoldDiNE0.webp", name: "Swiggy Instamart", n: 457, c: "#F57C25" },
+    { logo: "tFPeIvzGllAZN2twvyyR8oPrgA.webp", name: "Zepto", n: 383, c: "#743CBF" },
+    { logo: "7eQtyIp5VTVCcU1Xt21Xf8GPgk.webp", name: "BigBasket", n: 240, c: "#78B83D" },
+    { logo: "O4J23EEpJWhAtjsVLINd1DpzXY.webp", name: "Flipkart Minutes", n: 36, c: "#2874F0" },
 ]
 
 export const WORKFLOW = [
@@ -664,7 +664,7 @@ export const WORKFLOW = [
         t: "Build and develop",
         d: "Built the prototype, racing controls and 3D integration, then checked them against the UI.",
         chips: ["React", "Three.js", "WebXR", "TypeScript"],
-        im: "spKUIeMwALwC3bcEPFCodrZOw.png",
+        im: "spKUIeMwALwC3bcEPFCodrZOw.webp",
         ratio: "1.604",
     },
     {
@@ -675,7 +675,7 @@ export const WORKFLOW = [
         t: "Analyze and design",
         d: "Created 3D assets and checked the UI against Blinkit screens. We used those references to keep the components consistent.",
         chips: ["UI audit", "3D assets", "Visual direction", "Consistency"],
-        im: "rUQ67FufIuGduVGUbnzM0RMW9I.png",
+        im: "rUQ67FufIuGduVGUbnzM0RMW9I.webp",
         ratio: "1.442",
         plain: true,
     },
@@ -687,15 +687,15 @@ export const WORKFLOW = [
         t: "Test, deploy and learn",
         d: "Tested the same build on several platforms to compare deployment and performance.",
         chips: ["Vercel", "Netlify", "Cloudflare"],
-        im: "H7qfSmt6RKafmKlVl2R4niQlUo.png",
+        im: "H7qfSmt6RKafmKlVl2R4niQlUo.webp",
         ratio: "1.604",
     },
 ]
 
 export const OUTCOMES = [
-    ["01", "Return", "Do players come back for race two or three?", "Share of first-race players who start a second and third race", "M8zPOeBpQ2W1eNIfWudocJb3cKQ.png"],
-    ["02", "Invite", "Do shared races bring in another player?", "Invite-to-play conversion", "9zCuxzQzFg7KxjqqgObTDD32C8A.png"],
-    ["03", "Shop", "Do racers go on to explore or buy a car?", "Product views, add-to-cart and purchase after a race", "u2lXLsKzB2V9cQUySG8nTTfWIpg.png"],
+    ["01", "Return", "Do players come back for race two or three?", "Share of first-race players who start a second and third race", "M8zPOeBpQ2W1eNIfWudocJb3cKQ.webp"],
+    ["02", "Invite", "Do shared races bring in another player?", "Invite-to-play conversion", "9zCuxzQzFg7KxjqqgObTDD32C8A.webp"],
+    ["03", "Shop", "Do racers go on to explore or buy a car?", "Product views, add-to-cart and purchase after a race", "u2lXLsKzB2V9cQUySG8nTTfWIpg.webp"],
 ]
 
 export const TEST = {
@@ -725,7 +725,7 @@ export const MATCH: { tag: string; src: string; alt: string; ours?: boolean; reg
     },
     {
         tag: "Blinkit · Scream for Ice-Cream",
-        src: "/media/images/zRmSpJJcqcVRx6BAXSnqOpzDbo.png",
+        src: "/media/images/zRmSpJJcqcVRx6BAXSnqOpzDbo.webp",
         alt: "Blinkit Scream for Ice-Cream storefront with campaign lettering, a Play Now button and ice-cream categories",
         regions: [[16, 28.5, 68, 14.3, 1], [35, 43.2, 32, 5.2, 2], [1, 52.5, 98, 20.5, 3]],
     },
@@ -778,14 +778,14 @@ export const HERO = {
     bg: "/media/images/TpxyizuiqChai5wsyqbKRBWcww.webp",
     // Hot Wheels and Blinkit marks from the Figma "Frame 6" lockup, uploaded to Framer as
     // transparent PNGs (the flattened frame export had a black matte behind Hot Wheels).
-    hw: "/media/images/UJPHqd6OAxVHRd2xyznwOc06EQ.png",
-    blinkit: "/media/images/3RSP51nAaclEvMsM9zpZkGPOBr4.png",
+    hw: "/media/images/UJPHqd6OAxVHRd2xyznwOc06EQ.webp",
+    blinkit: "/media/images/3RSP51nAaclEvMsM9zpZkGPOBr4.webp",
 }
 // [screenshot, left, top, rotation] on the 1920 × 1080 stage, placed as on the original cover
 export const HERO_PHONES: [string, number, number, number][] = [
-    ["ii8olItnp45i2B0OjHiRDSoDf5Q.jpg", 872, 190, -11],
-    ["kxq1bj1Mm4bwzYrVhTv0jil4YI.png", 1180, 140, 0],
-    ["FZmtPsvOz3utOFWtzS4jBCudxSE.jpg", 1478, 176, 17],
+    ["ii8olItnp45i2B0OjHiRDSoDf5Q.webp", 872, 190, -11],
+    ["kxq1bj1Mm4bwzYrVhTv0jil4YI.webp", 1180, 140, 0],
+    ["FZmtPsvOz3utOFWtzS4jBCudxSE.webp", 1478, 176, 17],
 ]
 // Logo vectors from the Figma "logo mask" layer, uploaded to Framer (CORS-enabled, so the
 // shine sweep can use it as a mask).
@@ -880,14 +880,14 @@ export function HeroBanner() {
         >
             <style dangerouslySetInnerHTML={{ __html: BANNER_CSS }} />
             <div className="hb-stage" style={{ transform: `scale(${k})`, visibility: k ? "visible" : "hidden" }} aria-hidden="true">
-                <img className="hb-bg" src={HERO.bg} alt="" />
+                <img loading="lazy" decoding="async" className="hb-bg" src={HERO.bg} alt="" />
                 <div className="hb-lockup">
                     <span className="hb-crop" style={{ width: 188.4, height: 74.55 }}>
-                        <img src={HERO.hw} alt="" style={{ height: "202.18%", top: "-47.45%" }} />
+                        <img loading="lazy" decoding="async" src={HERO.hw} alt="" style={{ height: "202.18%", top: "-47.45%" }} />
                     </span>
                     <span className="hb-x">x</span>
                     <span className="hb-crop" style={{ width: 153.6, height: 66.18 }}>
-                        <img src={HERO.blinkit} alt="" style={{ height: "232.09%", top: "-64.93%" }} />
+                        <img loading="lazy" decoding="async" src={HERO.blinkit} alt="" style={{ height: "232.09%", top: "-64.93%" }} />
                     </span>
                 </div>
                 {SPEED.map(([y, w, h, t, c], i) => (
@@ -895,7 +895,7 @@ export function HeroBanner() {
                 ))}
                 {HERO_PHONES.map(([src, x, y, r]) => (
                     <div key={src} className="hb-phone" style={{ left: x, top: y, transform: `rotate(${r}deg)` }}>
-                        <img src={img(src)} alt="" />
+                        <img loading="lazy" decoding="async" src={img(src)} alt="" />
                     </div>
                 ))}
                 <div className="hb-logo-pos">
@@ -904,7 +904,7 @@ export function HeroBanner() {
                         <div className="hb-rig">
                             <span className="hb-glow" style={{ left: -16.1, top: 287, width: 231, height: 231 }} />
                             <span className="hb-glow" style={{ left: 718.9, top: 42, width: 196, height: 196 }} />
-                            <img className="hb-logo" src={LOGO_URL} alt="" />
+                            <img loading="lazy" decoding="async" className="hb-logo" src={LOGO_URL} alt="" />
                             <div className="hb-shine">
                                 <span className="hb-hl" />
                             </div>
@@ -1152,7 +1152,7 @@ export function LivePhone(p: { url: string; attempt: number; statusBg: string; s
                         </div>
                         <div className="hm-live-page">
                             <span className="hm-live-loading">Loading the prototype</span>
-                            {near && <iframe key={p.attempt} src={p.url} title="Race It Home live prototype" allow="camera; xr-spatial-tracking; accelerometer; gyroscope; fullscreen; autoplay" />}
+                            {near && <iframe loading="lazy" key={p.attempt} src={p.url} title="Race It Home live prototype" allow="camera; xr-spatial-tracking; accelerometer; gyroscope; fullscreen; autoplay" />}
                         </div>
                         <span className="hm-live-island" aria-hidden="true" />
                         <span className="hm-live-home" style={{ background: p.statusInk }} aria-hidden="true" />

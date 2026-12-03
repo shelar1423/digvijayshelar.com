@@ -46,7 +46,7 @@ export default function WadaIdeate(props: WadaIdeateProps) {
             { num: "03", title: "Affinity", description: "Grouped overlapping ideas; surfaced themes around participation.", count: "9 clusters" },
             { num: "04", title: "Dot voting", description: "Team voted on impact & feasibility. Three concepts emerged.", count: "3 winners" },
         ],
-        ideationImage = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.jpg", alt: "Ideation" },
+        ideationImage = { src: "/media/images/GfGkADagM4KEibNcIiRUWlfrR0.webp", alt: "Ideation" },
         bgColor, cardBg, maroonAccent, terracotta, inkColor, mutedColor, lineColor,
         headingFont, bodyFont, eyebrowFont, ledeFont,
         maxWidth = 1280, paddingTop = 60, paddingBottom = 60, paddingX = 56,
@@ -86,7 +86,7 @@ export default function WadaIdeate(props: WadaIdeateProps) {
                     ))}
                 </div>
                 <div style={{ marginTop: 56, width: "100%", aspectRatio: "16/9", borderRadius: 4, overflow: "hidden" }}>
-                    <img src={ideationImage.src} srcSet={ideationImage.srcSet} alt={ideationImage.alt || ""} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                    <img loading="lazy" decoding="async" src={ideationImage.src} srcSet={ideationImage.srcSet} alt={ideationImage.alt || ""} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                 </div>
             </div>
         </div>
