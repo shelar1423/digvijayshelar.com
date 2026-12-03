@@ -14,8 +14,8 @@ const DEFAULT_ASSETS = {
     bottomImg:
         "/media/images/MICK05urwf32iI9v0TM27T7WOhw.webp",
     capImg: "/media/images/sbVkfQTCTa45FoyEIiJ6p59do8.webp",
-    willowStl:
-        "/media/assets/8iGwEYD5A6H2ISEnu3zlukM4.stl",
+    // Compact, compressed copy of the original 12 MB STL (same triangles).
+    willowStl: "/media/assets/willow.mesh",
     breakSound:
         "/media/assets/9WKVkAeBUen5Wmv5c6M1ESyVU.mp3",
 }
@@ -76,10 +76,51 @@ function parseSTL(buffer: ArrayBuffer): THREE.BufferGeometry {
     return geo
 }
 
+type MeshoptDecoderApi = {
+    ready: Promise<void>
+    decodeVertexBuffer(target: Uint8Array, count: number, size: number, source: Uint8Array): void
+    decodeIndexBuffer(target: Uint8Array, count: number, size: number, source: Uint8Array): void
+}
+
+/**
+ * Reads the compact "WMS1" mesh (welded vertices, 16-bit positions,
+ * meshopt-compressed buffers) and rebuilds flat-shaded geometry, which looks
+ * the same as the STL it was made from. Anything else is parsed as STL.
+ */
+async function parseMesh(buffer: ArrayBuffer): Promise<THREE.BufferGeometry> {
+    const magic = new TextDecoder().decode(new Uint8Array(buffer, 0, Math.min(4, buffer.byteLength)))
+    if (magic !== "WMS1") return parseSTL(buffer)
+    const view = new DataView(buffer)
+    const vertexCount = view.getUint32(4, true)
+    const indexCount = view.getUint32(8, true)
+    const min = [0, 1, 2].map((k) => view.getFloat32(12 + k * 4, true))
+    const step = [0, 1, 2].map((k) => view.getFloat32(24 + k * 4, true))
+    const vbBytes = view.getUint32(36, true)
+    const ibBytes = view.getUint32(40, true)
+    // @ts-ignore: the decoder ships with three; its types point at a package we don't install
+    const { MeshoptDecoder } = (await import("three/examples/jsm/libs/meshopt_decoder.module.js")) as { MeshoptDecoder: MeshoptDecoderApi }
+    await MeshoptDecoder.ready
+    const quantised = new Uint16Array(vertexCount * 4)
+    MeshoptDecoder.decodeVertexBuffer(new Uint8Array(quantised.buffer), vertexCount, 8, new Uint8Array(buffer, 44, vbBytes))
+    const index = new Uint32Array(indexCount)
+    MeshoptDecoder.decodeIndexBuffer(new Uint8Array(index.buffer), indexCount, 4, new Uint8Array(buffer, 44 + vbBytes, ibBytes))
+    const positions = new Float32Array(vertexCount * 3)
+    for (let i = 0; i < vertexCount; i++) {
+        for (let k = 0; k < 3; k++) positions[i * 3 + k] = min[k] + quantised[i * 4 + k] * step[k]
+    }
+    const indexed = new THREE.BufferGeometry()
+    indexed.setAttribute("position", new THREE.BufferAttribute(positions, 3))
+    indexed.setIndex(new THREE.BufferAttribute(index, 1))
+    const geo = indexed.toNonIndexed()
+    indexed.dispose()
+    geo.computeVertexNormals()
+    return geo
+}
+
 async function loadSTL(url: string): Promise<THREE.BufferGeometry> {
     const res = await fetch(url)
     const buf = await res.arrayBuffer()
-    return parseSTL(buf)
+    return parseMesh(buf)
 }
 
 // Texture cover/contain/fill mapping for a face with a known aspect ratio
