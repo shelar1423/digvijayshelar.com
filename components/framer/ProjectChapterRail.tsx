@@ -4,7 +4,7 @@ import { createPortal } from "react-dom"
 import { RenderTarget, addPropertyControls, ControlType } from "@/lib/framer-compat"
 
 type Stop = { label: string; id?: string; text?: string; selector?: string }
-type Theme = "sync" | "hdfc" | "svaroots" | "hotwheels" | "conductor" | "matkarma" | "wada"
+type Theme = "sync" | "hdfc" | "svaroots" | "elitefit" | "hotwheels" | "conductor" | "matkarma" | "wada"
 const themes: Record<Theme, {name:string; color:string; soft:string; stops:Stop[]}> = {
     wada: {name:"Wada",color:"#713D30",soft:"#F4E7D3",stops:[
         {label:"Context",selector:".wada-context"},{label:"Design process",selector:".wada-process"},{label:"Research",selector:".wada-discover"},{label:"People",selector:".wada-personas"},{label:"The challenge",selector:".wada-problem"},{label:"Ideation",selector:".wada-ideate"},{label:"Heritage marathon",selector:".wada-marathon"},{label:"Key touchpoints",selector:".wada-key"},{label:"Reflection",selector:".wada-reflection"},
@@ -19,6 +19,10 @@ const themes: Record<Theme, {name:string; color:string; soft:string; stops:Stop[
     svaroots: {name:"Svaroots",color:"#B30100",soft:"#FCF0E9",stops:[
         {label:"Brand & context",text:"One sneaker, many identities"},{label:"The operator",text:"One person runs everything"},{label:"The system",text:"A patch is a product and a part"},{label:"Research",text:"I stopped assuming and opened Shopify"},{label:"The right metrics",text:"Three numbers I had to add"},{label:"Inventory",text:"Stock you own is not stock you can sell"},{label:"Actionable analytics",text:"Every chart ends in a button"},{label:"Iterations",text:"Three things I got wrong first"},{label:"The workspace",text:"Everything in one workspace"},{label:"The build",text:"I built it, not just designed it"},{label:"What comes next",text:"What I’d test with real operators"},
     ]},
+    // EliteFitCase.tsx: matched by section id. A runner jogs down a two-lane running track.
+    elitefit: {name:"EliteFit",color:"#0F8F62",soft:"#DDF3E8",stops:[
+        "The brief","Listening first","What kept coming up","Who I designed for","The problem","Choosing what to build","Flows and wireframes","Ideas I threw away","Onboarding","A normal morning","Then real life","No double logging","Am I getting fitter?","Wearables and AI","Calm at 6 am","What I learned",
+    ].map((label,i)=>({label,id:`ef-ch-${String(i+1).padStart(2,"0")}`}))},
     hotwheels: {name:"Hot Wheels",color:"#E3611B",soft:"#FFF2E5",stops:[
         "The spark","Why AR?","First prototype","Making it a race","Two modes","Why Blinkit?","Simplifying","Discovery","Platform fit","Final campaign","The build","Feedback","Intended impact","Lessons","Try it live",
     ].map((label,i)=>({label,id:`rh-ch-${String(i+1).padStart(2,"0")}`}))},
@@ -33,6 +37,8 @@ const themes: Record<Theme, {name:string; color:string; soft:string; stops:Stop[
 }
 
 export function ChapterMascot({theme}:{theme:Theme}) {
+    // A big-head runner seen from above, running down the track: arms and feet swing while the page scrolls.
+    if(theme === "elitefit") return <svg viewBox="0 0 48 52" fill="none" aria-hidden="true" className="efr"><ellipse cx="24" cy="27" rx="17" ry="13" fill="#0B3D2A" opacity=".12"/><g className="efr-foot efr-fl"><rect x="15.5" y="38" width="7" height="10" rx="3.5" fill="#FFFFFF" stroke="#1D2622" strokeWidth="1.3"/></g><g className="efr-foot efr-fr"><rect x="25.5" y="38" width="7" height="10" rx="3.5" fill="#FFFFFF" stroke="#1D2622" strokeWidth="1.3"/></g><g className="efr-arm efr-al"><rect className="efr-up" x="5.6" y="25" width="6" height="11" rx="3" fill="#E8B48F" stroke="#7A4A2E" strokeWidth="1.2"/><circle className="efr-hand" cx="8.6" cy="36" r="3.4" fill="#F1C3A0" stroke="#7A4A2E" strokeWidth="1.2"/></g><g className="efr-arm efr-ar"><rect className="efr-up" x="36.4" y="25" width="6" height="11" rx="3" fill="#E8B48F" stroke="#7A4A2E" strokeWidth="1.2"/><circle className="efr-hand" cx="39.4" cy="36" r="3.4" fill="#F1C3A0" stroke="#7A4A2E" strokeWidth="1.2"/></g><ellipse cx="24" cy="27" rx="16" ry="6.5" fill="#1D2622" stroke="#0E1412" strokeWidth="1.4"/><circle cx="24" cy="24" r="13" fill="#F1C3A0" stroke="#7A4A2E" strokeWidth="1.4"/><path d="M11.2 22.5a12.8 12.8 0 0 1 25.6 0c-2-1.6-4-2.3-6-2.4-2.3 1.4-5.2 2-8.4 1.4-2.8-.5-5-.1-7.2 1.2-1.4.2-2.8.1-4-.2z" fill="#3A2418"/><path d="M14 13.5c3-3 7-4.2 11.5-3.6M29 12.4c2 .9 3.7 2.3 4.9 4" stroke="#6B4630" strokeWidth="1.3" strokeLinecap="round"/><path d="M11.4 23.6c4 1.6 8.2 2.3 12.6 2.3s8.6-.7 12.6-2.3" stroke="#0F8F62" strokeWidth="3" strokeLinecap="round"/><circle cx="19.6" cy="30.2" r="1.35" fill="#2A1A12"/><circle cx="28.4" cy="30.2" r="1.35" fill="#2A1A12"/><path d="M22.2 33.4q1.8 1.3 3.6 0" stroke="#7A4A2E" strokeWidth="1.1" strokeLinecap="round"/><circle cx="16.6" cy="32.4" r="1.6" fill="#F08A7A" opacity=".45"/><circle cx="31.4" cy="32.4" r="1.6" fill="#F08A7A" opacity=".45"/></svg>
     if(theme === "wada") return <svg viewBox="0 0 48 52" fill="none" aria-hidden="true"><path d="M5 45V20l6-8 6 8v25M31 45V20l6-8 6 8v25" fill="#C99C61" stroke="#713D30" strokeWidth="2"/><path d="M15 23h18v22H15z" fill="#E6C898" stroke="#713D30" strokeWidth="2"/><path d="M19 45V33a5 5 0 0110 0v12" fill="#713D30"/><path d="M3 46h42M8 24h6m20 0h6M8 30h6m20 0h6M18 19h12" stroke="#713D30" strokeWidth="2"/></svg>
     if(theme === "sync") return <svg viewBox="0 0 48 52" fill="none" aria-hidden="true"><ellipse cx="24" cy="47" rx="15" ry="3" fill="#BCD1F1" opacity=".5"/><path d="M24 12V6" stroke="#0757C8" strokeWidth="3"/><circle cx="24" cy="5" r="3" fill="#7CAEFF" stroke="#0757C8" strokeWidth="1.5"/><rect x="5" y="14" width="38" height="30" rx="13" fill="#D9E9FF" stroke="#0757C8" strokeWidth="2"/><rect x="10" y="20" width="28" height="16" rx="8" fill="#125CC7"/><path d="M17 26v3m14-3v3" stroke="white" strokeWidth="3" strokeLinecap="round"/><path d="M21 32q3 2 6 0" stroke="#A9D7FF" strokeWidth="1.7" strokeLinecap="round"/><path d="M3 25v9m42-9v9M15 44v3m18-3v3" stroke="#0757C8" strokeWidth="3" strokeLinecap="round"/></svg>
     if(theme === "hdfc") return <svg viewBox="0 0 48 52" fill="none" aria-hidden="true"><ellipse cx="24" cy="46" rx="18" ry="3" fill="#C4D3E2" opacity=".45"/><g transform="rotate(-10 24 25)"><rect x="5" y="10" width="38" height="30" rx="5" fill="#FFF" stroke="#004C8F" strokeWidth="2"/><path d="M6 17h36v7H6z" fill="#004C8F"/><rect x="11" y="28" width="9" height="6" rx="1.5" fill="#DADDE0" stroke="#8296AA"/><path d="M25 32h10" stroke="#004C8F" strokeWidth="2" strokeLinecap="round"/><rect x="33" y="12" width="6" height="3" rx="1" fill="#ED1C24"/></g></svg>
@@ -49,6 +55,8 @@ const CSS = `
 .pcr-hotwheels .pcr-line{left:12px;width:23px;background:#F7DECA;border-left:2px solid #E3611B;border-right:2px solid #E3611B}.pcr-hotwheels .pcr-line:after{content:'';position:absolute;inset:0 9px;border-left:1px dashed #BF875E}.pcr-hotwheels .pcr-line-fill{width:19px;background:#FFC794;opacity:.7}
 .pcr-conductor .pcr-line{left:12px;width:21px;background:#6B7480;border-radius:6px}.pcr-conductor .pcr-line:after{content:'';position:absolute;top:6px;bottom:6px;left:9.5px;border-left:2px dashed #FFFFFF;opacity:.85}.pcr-conductor .pcr-line-fill{width:21px;background:#0D7A52;opacity:.6;border-radius:6px}.pcr-conductor .pcr-dot{position:relative;z-index:1;border-color:#0D7A52;opacity:1}.pcr-conductor .pcr-active .pcr-dot{box-shadow:0 0 0 5px #CFE9DB}
 .pcr-matkarma .pcr-line{left:18px;width:9px;background:radial-gradient(circle,#E7BFA9 2.2px,transparent 2.7px) 50% 0/9px 10px repeat-y;border-radius:0}.pcr-matkarma .pcr-line-fill{left:0;width:9px;background:radial-gradient(circle,#B24A2E 2.4px,transparent 2.9px) 50% 0/9px 10px repeat-y;opacity:.9;border-radius:0}.pcr-matkarma .pcr-dot{position:relative;z-index:1;border-radius:3px;rotate:45deg;opacity:1}.pcr-matkarma .pcr-active .pcr-dot{box-shadow:0 0 0 5px #F6D9C9}
+.pcr-elitefit .pcr-line{left:12px;width:23px;background:#E3F2EA;border-left:2px solid #0F8F62;border-right:2px solid #0F8F62;border-radius:12px}.pcr-elitefit .pcr-line:after{content:"";position:absolute;top:4px;bottom:4px;left:9.5px;border-left:1.5px dashed #FFFFFF}.pcr-elitefit .pcr-line-fill{left:-2px;width:23px;opacity:.35;background:#0F8F62;border-radius:12px}
+.efr .efr-arm,.efr .efr-foot,.efr .efr-up,.efr .efr-hand{transition:transform .25s ease-out}.efr .efr-al .efr-up{transform-origin:8.6px 26px;transform:scaleY(.35)}.efr .efr-ar .efr-up{transform-origin:39.4px 26px;transform:scaleY(.35)}.efr .efr-hand{transform:translateY(-6.5px)}.efr .efr-fl{transform:translateY(-2px)}.efr .efr-fr{transform:translateY(-2px)}.pcr-running .efr .efr-al .efr-up,.pcr-running .efr .efr-ar .efr-up{animation:efr-up .38s ease-in-out infinite alternate}.pcr-running .efr .efr-ar .efr-up{animation-delay:-.38s}.pcr-running .efr .efr-al .efr-hand,.pcr-running .efr .efr-ar .efr-hand{animation:efr-hand .38s ease-in-out infinite alternate}.pcr-running .efr .efr-ar .efr-hand{animation-delay:-.38s}.pcr-running .efr .efr-fl,.pcr-running .efr .efr-fr{animation:efr-foot .38s ease-in-out infinite alternate}.pcr-running .efr .efr-fl{animation-delay:-.38s}@keyframes efr-up{from{transform:scaleY(1)}to{transform:scaleY(-1)}}@keyframes efr-hand{from{transform:translateY(0)}to{transform:translateY(-21px)}}@keyframes efr-foot{from{transform:translateY(0)}to{transform:translateY(-32px)}}@media (prefers-reduced-motion:reduce){.pcr-running .efr *{animation:none!important}}
 .pcr-svaroots .pcr-line{background:none;border-left:2px dashed #DDB8A4;width:0}.pcr-svaroots .pcr-line-fill{left:-2px;width:2px}
 .pcr-stop{position:absolute;left:0;width:44px;transform:translateY(-50%)}.pcr-link{display:flex;align-items:center;position:relative;width:44px;height:34px;padding:0;border:0;background:transparent;color:inherit;cursor:pointer;text-decoration:none}
 .pcr-dot{width:11px;height:11px;margin-left:17px;border:2px solid var(--pcr-color);background:white;border-radius:50%;opacity:.45}.pcr-done .pcr-dot{background:var(--pcr-color);opacity:.75}.pcr-active .pcr-dot{opacity:1;box-shadow:0 0 0 5px var(--pcr-soft)}
@@ -56,7 +64,7 @@ const CSS = `
 .pcr-matkarma .pcr-label{rotate:0deg}
 .pcr-mascot{position:absolute;left:0;width:44px;height:48px;transform:translateY(-50%);pointer-events:none;filter:drop-shadow(0 3px 3px #20345220);transition:top .12s linear}.pcr-mascot svg{display:block;width:100%;height:100%}
 @media(max-width:1279px),(max-height:699px){.pcr{display:none}}
-@media(prefers-reduced-motion:reduce){.pcr *{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.pcr *{transition:none!important;animation:none!important}}
 `
 const norm=(s:string)=>s.replace(/[‘’]/g,"'").replace(/\s+/g," ").trim()
 function findStop(stop:Stop):HTMLElement | null {
@@ -78,6 +86,10 @@ export default function ProjectChapterRail({ownerRef,visibilityRef,theme="auto"}
         if(RenderTarget.current()===RenderTarget.canvas || typeof window==="undefined")return
         let raf=0
         let cached: {key:Theme; pairs:{stop:Stop;el:HTMLElement}[]} | null=null
+        let stop=0
+        // The EliteFit runner strides only while the page is scrolling.
+        const stride=()=>{mascot.current?.classList.add("pcr-running");window.clearTimeout(stop);stop=window.setTimeout(()=>mascot.current?.classList.remove("pcr-running"),180)}
+        const onScroll=()=>{stride();update()}
         const update=()=>{
             cancelAnimationFrame(raf)
             raf=requestAnimationFrame(()=>{
@@ -107,10 +119,10 @@ export default function ProjectChapterRail({ownerRef,visibilityRef,theme="auto"}
         }
         update()
         const refresh=()=>{cached=null;update()}
-        window.addEventListener("scroll",update,{passive:true});window.addEventListener("resize",refresh);window.addEventListener("load",refresh)
+        window.addEventListener("scroll",onScroll,{passive:true});window.addEventListener("resize",refresh);window.addEventListener("load",refresh)
         const ro=typeof ResizeObserver!=="undefined"?new ResizeObserver(refresh):null
         ro?.observe(document.body)
-        return()=>{cancelAnimationFrame(raf);ro?.disconnect();window.removeEventListener("scroll",update);window.removeEventListener("resize",refresh);window.removeEventListener("load",refresh)}
+        return()=>{cancelAnimationFrame(raf);window.clearTimeout(stop);ro?.disconnect();window.removeEventListener("scroll",onScroll);window.removeEventListener("resize",refresh);window.removeEventListener("load",refresh)}
     },[theme,ownerRef,visibilityRef])
     if(!current)return null
     const t=themes[current.theme]
@@ -157,4 +169,4 @@ export default function ProjectChapterRail({ownerRef,visibilityRef,theme="auto"}
         </ol>
     </nav>,document.body)
 }
-addPropertyControls(ProjectChapterRail,{theme:{type:ControlType.Enum,title:"Project",options:["auto","sync","hdfc","svaroots","hotwheels","conductor","matkarma","wada"],defaultValue:"auto"}})
+addPropertyControls(ProjectChapterRail,{theme:{type:ControlType.Enum,title:"Project",options:["auto","sync","hdfc","svaroots","elitefit","hotwheels","conductor","matkarma","wada"],defaultValue:"auto"}})

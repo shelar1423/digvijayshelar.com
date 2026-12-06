@@ -37,12 +37,13 @@
 /* Rolling text link: the label slides up to reveal a faded copy on hover. */
 .roll {
   display: block;
-  height: 18px;
+  /* Tall enough for descenders (the g in Playground); the label is still 18px. */
+  height: 24px;
   overflow: hidden;
   font-family: var(--font-nav);
   font-size: 18px;
   font-weight: 500;
-  line-height: 18px;
+  line-height: 24px;
   color: #000;
   white-space: nowrap;
 }
@@ -51,10 +52,10 @@
   flex-direction: column;
   transition: transform 0.35s cubic-bezier(0.44, 0, 0.56, 1);
 }
-.rollInner > span { display: block; height: 18px; }
+.rollInner > span { display: block; height: 24px; }
 .rollEcho { opacity: 0.6; }
 .roll:hover .rollInner,
-.roll:focus-visible .rollInner { transform: translateY(-18px); }
+.roll:focus-visible .rollInner { transform: translateY(-24px); }
 .roll:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
 
 /* Resume skew button */

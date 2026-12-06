@@ -9,7 +9,7 @@ const pages = [
     "", "origin", "broken-pots", "broken-pots-3", "svar", "wada", "emerald", "playground", "work",
     "hdfc-internship", "willow", "financial-literacy", "sync", "hdfc", "svaroots", "breezy",
     "hotwheels-safe", "test", "hotwheels-research", "hotwheels-workflow", "hotwheels", "home-v2",
-    "conductor-companion", "matkarma",
+    "conductor-companion", "matkarma", "elitefit",
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {

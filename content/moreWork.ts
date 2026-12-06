@@ -23,6 +23,17 @@ const card = {
         chipBg: "rgb(255, 255, 255)",
         chipText: "rgb(19, 64, 129)",
     },
+    elitefit: {
+        title: "EliteFit",
+        description: "Turns sleep, recovery and training into one clear call for today.",
+        tags: "Mobile App, UX Research",
+        image: { src: "/media/elitefit/thumb.webp" },
+        link: "/elitefit",
+        background: "rgb(230, 243, 235)",
+        textColor: "rgb(0, 0, 0)",
+        chipBg: "rgb(14, 122, 85)",
+        chipText: "rgb(255, 255, 255)",
+    },
     svaroots: {
         title: "Svaroots",
         description: "Aims to cut the time an operator spends working out what needs attention.",
@@ -41,6 +52,7 @@ export const moreWork = {
     sync: [card.breezy, card.svaroots],
     breezy: [{ ...card.svaroots, textColor: "rgb(255, 255, 255)" }, card.sync],
     svaroots: [card.breezy, card.sync],
-    hotwheels: [card.breezy, card.sync],
+    hotwheels: [card.elitefit, card.breezy],
+    elitefit: [card.breezy, card.sync],
     hotwheelsSafe: [card.svaroots, card.sync],
 }

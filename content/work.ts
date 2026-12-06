@@ -30,6 +30,20 @@ export const workProjects = [
         chipText: "rgb(255, 225, 103)",
     },
     {
+        title: "EliteFit",
+        description:
+            "A premium fitness tracker for a Revolut design task. It turns sleep, recovery and training into one clear call each morning: Train, Go easy or Rest.",
+        tags: "Mobile App, UX Research, Product Design",
+        image: { src: "/media/elitefit/thumb.webp" },
+        video: "/media/elitefit/thumb.mp4",
+        fileName: "Health and Fitness",
+        link: "/elitefit",
+        background: "rgb(230, 243, 235)",
+        textColor: "rgb(0, 0, 0)",
+        chipBg: "rgb(14, 122, 85)",
+        chipText: "rgb(255, 255, 255)",
+    },
+    {
         title: "When Breathing becomes play",
         description:
             "A breath-controlled game for children with asthma. A flute controller turns strength, duration, steadiness and pattern into four game mechanics.",
