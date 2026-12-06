@@ -273,24 +273,15 @@ const EF_CSS = `
 @container rh (min-width:1060px){.ef-rules{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .ef-rule{display:flex;flex-direction:column;gap:10px;padding:24px 24px 26px;border-radius:24px;background:var(--surf2);box-shadow:inset 0 0 0 1px rgba(120,90,50,.06)}
 .ef-rule img{order:-1;width:100%;aspect-ratio:1/1;object-fit:contain;object-position:bottom;margin-bottom:10px}
-/* The affinity map: the real research artifact, opens full size. */
-.ef-affinity{margin:0 0 var(--s-block);display:flex;flex-direction:column;gap:14px}
-.ef-affinity a{display:block;border-radius:20px;overflow:hidden;background:#1b1b1b;box-shadow:0 0 0 1px var(--line)}
-.ef-affinity img{display:block;width:100%;height:auto;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.ef-affinity a:hover img{transform:scale(1.015)}
-.ef-affinity figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font:400 var(--t6)/1.5 'Schibsted Grotesk',sans-serif;color:var(--body)}
-.ef-affinity figcaption a{background:none;box-shadow:none;border-radius:0;font-weight:600;color:var(--green);text-decoration:none;white-space:nowrap}
-/* What our AI won't do: screen + quote + what it does instead. */
-.ef-wont{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:var(--s-group)}
-@container rh (min-width:860px){.ef-wont{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
-.ef-wont-card{display:grid;grid-template-columns:clamp(110px,14cqi,150px) minmax(0,1fr);gap:20px;align-items:start;padding:20px;border-radius:24px;background:var(--surf2);box-shadow:inset 0 0 0 1px rgba(120,90,50,.06)}
-.ef-wont-shot{aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 0 0 3px #0b0b0d}
-.ef-wont-shot img{display:block;width:100%;height:100%;object-fit:cover}
-.ef-wont-copy{display:flex;flex-direction:column;gap:10px;min-width:0}
-.ef-wont-copy h3{display:flex;gap:10px;align-items:baseline}
-.ef-wont-copy h3 i{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#EAE3D8;color:var(--ink);font:700 12px/1 'Schibsted Grotesk',sans-serif;font-style:normal;transform:translateY(2px)}
-.ef-wont-copy q{font:italic 400 var(--t6)/1.5 'Schibsted Grotesk',sans-serif;color:var(--muted)}
-.ef-wont-copy .ef-ib b{color:var(--green);font-weight:600}
+.ef-wont .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ef-wont{list-style:none;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:var(--s-group)}
+@container rh (min-width:640px){.ef-wont{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+.ef-wont-card{display:flex;flex-direction:column;gap:18px;padding:24px;border-radius:24px;background:var(--surf2);box-shadow:inset 0 0 0 1px var(--line)}
+.ef-wont-no{display:flex;gap:12px;align-items:center;margin:0;font:600 var(--t4)/1.3 'Schibsted Grotesk',sans-serif;color:var(--ink)}
+.ef-wont-yes{display:flex;gap:12px;align-items:center;margin:0;padding-top:18px;border-top:1px solid var(--line);font:500 var(--t6)/1.45 'Schibsted Grotesk',sans-serif;color:var(--greenD)}
+.ef-wont i{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font:700 13px/1 'Schibsted Grotesk',sans-serif;font-style:normal}
+.ef-wont-no i{background:#F1E6DA;color:#8A4B2A}
+.ef-wont-yes i{background:var(--greenT);color:var(--green)}
 .ef-rule::before{counter-increment:r;content:"Rule " counter(r);font:700 12px/1.3 'Schibsted Grotesk',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
 .ef-scene{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center;padding:clamp(24px,4cqi,48px);border-radius:28px;background:var(--surf2)}
 @container rh (min-width:820px){.ef-scene{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px}}
@@ -485,12 +476,12 @@ const TURNS: [string, string, string, string, string, string][] = [
     ["Today", "first-rings", "wire-today", "My first Today screen was a dashboard of rings.", "People already understand their data. More charts wasn’t the answer.", "It became one word, with the reason one tap away."],
     ["AI", "first-chat", "wire-ai", "My first AI idea was a chatbot coach.", "People told me “more AI” is a reason they cancel.", "So the AI never starts a conversation. One suggestion, its reasons, and he decides."],
 ]
-// What the AI won't do: each line is a real quote from the affinity map, and the screen that answers it.
-const WONT: [string, string, string, string, string][] = [
-    ["It won’t nag him when he’s ill.", "Vague, unpersonalised or pushy AI is not useful and leads to drop-off (e.g. an AI coach nagging to exercise while sick)", "When his body needs rest, the call changes to Go easy and says why.", "today-goeasy", "20%"],
-    ["It won’t start a chat.", "I don’t want AI in everything (or anything).", "One suggestion card he can read in a second, or dismiss.", "plan-suggestion", "62%"],
-    ["It won’t guess without showing its working.", "The AI coach is awful. It has often given me incorrect information.", "Every suggestion lists its reasons and where the data came from.", "ai-insight", "35%"],
-    ["It won’t change his plan without a yes.", "The piling on of AI “features” that I can’t turn off or opt out of is already irritating.", "“Keep Sunday” is one tap, just like accepting.", "plan-move", "88%"],
+// What the AI won't do: four lines from the "AI that adds nothing" research cluster, each with what it does instead.
+const WONT: [string, string][] = [
+    ["Nag him when he’s ill", "Switches the call to Go easy"],
+    ["Start a chat", "Gives one suggestion he can dismiss"],
+    ["Hide its reasons", "Shows why, every time"],
+    ["Change his plan on its own", "Asks first, always"],
 ]
 
 // The EliteFit design system, straight from the Figma variables (collection "EliteFit", Dark).
@@ -717,12 +708,6 @@ export default function EliteFitCase(props: { style?: React.CSSProperties }) {
                             </Sec>
 
                             <Sec n="03" title="Four things kept coming up." lead="I sorted every answer and quote into groups. Four problems came up again and again.">
-                                <figure className="ef-affinity rv">
-                                    <a href="/media/elitefit/affinity-map.webp" target="_blank" rel="noopener" aria-label="Open the full affinity map in a new tab">
-                                        <img src={s("affinity-map")} alt="Affinity map: quotes from the survey, Reddit and app reviews, grouped into nine clusters such as Tell me what to do today, I don’t trust the numbers, and AI that adds nothing" loading="lazy" />
-                                    </a>
-                                    <figcaption><span>The affinity map: nine clusters from 40 survey answers, 18 Reddit threads and 50+ app reviews. Each colour is one source.</span><a href="/media/elitefit/affinity-map.webp" target="_blank" rel="noopener">Open full size ↗</a></figcaption>
-                                </figure>
                                 <div className="ef-insights ef-stagger">
                                     {[
                                         ["arjun-overwhelmed", "35%", "want one simple call each morning", "Data doesn’t say what to do", "Should I train hard or rest?"],
@@ -1041,21 +1026,15 @@ export default function EliteFitCase(props: { style?: React.CSSProperties }) {
                                     m={2}
                                     pw={300}
                                 />
-                                <Sub label="What our AI won’t do" title="The research drew four lines the AI never crosses.">
-                                    <p className="t-body">Each one comes from a real quote in the “AI that adds nothing” cluster of the affinity map.</p>
-                                </Sub>
-                                <div className="ef-wont ef-stagger">
-                                    {WONT.map(([title, quote, instead, img, pos]) => (
-                                        <div className="ef-wont-card" key={title}>
-                                            <div className="ef-wont-shot"><img src={s(img)} alt="" loading="lazy" style={{ objectPosition: "50% " + pos }} /></div>
-                                            <div className="ef-wont-copy">
-                                                <h3 className="ef-it"><i aria-hidden="true">✕</i>{title}</h3>
-                                                <q>{quote}</q>
-                                                <p className="ef-ib"><b>Instead:</b> {instead}</p>
-                                            </div>
-                                        </div>
+                                <Sub label="What our AI won’t do" title="Four lines it never crosses." />
+                                <ul className="ef-wont ef-stagger" role="list">
+                                    {WONT.map(([no, yes]) => (
+                                        <li className="ef-wont-card" key={no}>
+                                            <p className="ef-wont-no"><i aria-hidden="true">✕</i><span><span className="sr-only">Won’t: </span>{no}</span></p>
+                                            <p className="ef-wont-yes"><i aria-hidden="true">✓</i><span><span className="sr-only">Instead: </span>{yes}</span></p>
+                                        </li>
                                     ))}
-                                </div>
+                                </ul>
                                 <Sub label="When things go wrong" title="What happens when something goes wrong." />
                                 <div className="ef-edges ef-stagger">
                                     {[
