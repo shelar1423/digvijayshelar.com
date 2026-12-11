@@ -94,7 +94,8 @@ export const featuredProjects = [
         chipBg: "rgb(255, 255, 255)",
         chipText: "rgb(153, 55, 32)",
     },
-]
+// Keep these projects and their case studies available in /work, but off the homepage.
+].filter((project) => !["elitefit", "sync"].includes(project.id))
 
 export const teammates = [
     {
